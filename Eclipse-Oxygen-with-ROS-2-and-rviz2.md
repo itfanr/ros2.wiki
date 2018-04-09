@@ -89,4 +89,5 @@ We go to "C/C++ build"-section and put "ament" into "Build command"
 Before you can "Build Project" you need to close eclipse. Open a shell and source the ROS-2 setup.bash file, then cd into the directory of the eclipse project (here: /home/ubu/rviz2_ws/rviz2_ws) and start eclipse from inside this directory.
 ![eclipse-27](https://i.imgur.com/ZyPGJLa.png)
 
+Now you can use code-completion, egit annotations, eclipse C/C++ Tools, etc.
 ![eclipse-28](https://i.imgur.com/YUEH3lM.png)
