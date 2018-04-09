@@ -3,6 +3,8 @@ Eclipse Oxygen with ROS 2 and rviz2
 We have installed eclipse Oxygen and Egit (http://www.eclipse.org/egit/download/)
 
 We call the eclipse-workspace the same name as the ros2 package. This is not needed.
+
+HINT: We use nested projects and so using one eclipse-workspace for one ROS-2 package, because there are many projects inside even if its one ROS-2 project, it seemed more "clean".
 ![eclipse-launcher](https://i.imgur.com/ePQaXE3.png)
 
 We create a General Project
