@@ -39,40 +39,52 @@ IMPORTANT: Use as "Location" the folder we cloned the git repository in.
 Now we see the git-project and our project in the Project-Explorer view. We see the same files two times, but only one project is linked with Egit.
 ![eclipse-11](https://i.imgur.com/sSQ8ooN.png)
 
-
+We repeat this procedure again. Import git repository pluginlib
 ![eclipse-12](https://i.imgur.com/hnbscVx.png)
 
+IMPORTANT: As "Destination->Directory" we use a folder inside the src-folder.
 ![eclipse-13](https://i.imgur.com/8Z3hlFL.png)
 
+IMPORTANT: As location for our new project we use the folder we cloned the git repository in
 ![eclipse-14](https://i.imgur.com/xySYIQi.png)
 
+The same procedure again. Now with tinyxml2_vendor git repository.
 ![eclipse-15](https://i.imgur.com/izC5Hke.png)
 
+IMPORTANT: Again we use a folder inside the src-folder
 ![eclipse-16](https://i.imgur.com/UR8S3I8.png)
 
+IMPORTANT: Use as new project folder the location of the folder we cloned.
 ![eclipse-17](https://i.imgur.com/aMu1nNZ.png)
 
+Now we see all 4 Projects in the Project-Explorer view.
 ![eclipse-18](https://i.imgur.com/36zbuUx.png)
 
-Hirachical view
+If we click in the top-right-corner of the Project-Explorer view we can change the Project-Presentation to Hirachical view. Now it looks like a ROS-2 project as it is on hard-drive. But this view is not good, as the linkage to Egit gets lost. So use the Flat Project-Presentation. The Egit linkage is good if you want to see e.g. which author wrote which code-line, etc.
 ![eclipse-19](https://i.imgur.com/vOhRUGB.png)
 
+To use the indexer, which allows code completion or switch-to actions is enabled with New->Convert to C/C++ Project
 ![eclipse-20](https://i.imgur.com/osWSbGw.png)
 
+We only choose our "main" project. Unset "Specify Project Type".
 ![eclipse-21](https://i.imgur.com/1Vtcoer.png)
 
+We go to Project->Preferences and unselect the newly created builders.
 ![eclipse-22](https://i.imgur.com/vHE4WZV.png)
 
+We click on the New-Button and choose Program
 ![eclipse-23](https://i.imgur.com/PRTFHY2.png)
 
+We fill in the path to ament. Set "Working Dir" and put into "Arguments" the value "build" 
 ![eclipse-24](https://i.imgur.com/syhHzbx.png)
 
+We only select "Ament"
 ![eclipse-25](https://i.imgur.com/gmMARGf.png)
 
-
+We go to "C/C++ build"-section and put "ament" into "Build command"
 ![eclipse-26](https://i.imgur.com/vXhRwEb.png)
 
-Before you can "Build Project" you need to source the setup.bash file and start eclipse from inside the new eclipse-project.
+Before you can "Build Project" you need to source the ROS-2 setup.bash file and start eclipse from inside the new eclipse-project.
 ![eclipse-27](https://i.imgur.com/ZyPGJLa.png)
 
 ![eclipse-28](https://i.imgur.com/YUEH3lM.png)
