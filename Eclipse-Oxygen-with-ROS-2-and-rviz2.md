@@ -24,6 +24,8 @@ We put in the repository URL
 ![eclipse-6](https://i.imgur.com/HuPcPx9.png)
 
 IMPORTANT: As destination-folder for the git-repository we use the src-folder of our project we created before.
+
+HINT: If you got problems choosing the destination folder path, the eclipse-dialog needs a name in the name field.
 ![eclipse-7](https://i.imgur.com/arFZfa4.png)
 
 Import using the new project wizard
