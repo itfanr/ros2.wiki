@@ -11,6 +11,7 @@ We create a General Project
 Now we create a Project with the name of the ROS 2 package.
 ![eclipse-2](https://i.imgur.com/LSHzCbe.png)
 
+In the "Project explorer" we see our Project.
 ![eclipse-3](https://i.imgur.com/kYutC7W.png)
 
 Inside our Project we create a folder called "src"
@@ -19,18 +20,25 @@ Inside our Project we create a folder called "src"
 Now we import a git repository
 ![eclipse-5](https://i.imgur.com/pae8YOu.png)
 
+We put in the repository URL
 ![eclipse-6](https://i.imgur.com/HuPcPx9.png)
 
-
+IMPORTANT: As destination-folder for the git-repository we use the src-folder of our project we created before.
 ![eclipse-7](https://i.imgur.com/arFZfa4.png)
 
+Import using the new project wizard
 ![eclipse-8](https://i.imgur.com/ety2Lxf.png)
 
+We create a General->Project
 ![eclipse-9](https://i.imgur.com/rpAjqqW.png)
 
+Use as project name the same name as the git-repository. This is not needed.
+IMPORTANT: Use as "Location" the folder we cloned the git repository in.
 ![eclipse-10](https://i.imgur.com/nEoT0RB.png)
 
+Now we see the git-project and our project in the Project-Explorer view. We see the same files two times, but only one project is linked with Egit.
 ![eclipse-11](https://i.imgur.com/sSQ8ooN.png)
+
 
 ![eclipse-12](https://i.imgur.com/hnbscVx.png)
 
