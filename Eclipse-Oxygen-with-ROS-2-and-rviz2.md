@@ -1,3 +1,3 @@
 Eclipse Oxygen with ROS 2 and rviz2
 
-![](https://imgur.com/ePQaXE3)
+![eclipse](https://imgur.com/ePQaXE3)
