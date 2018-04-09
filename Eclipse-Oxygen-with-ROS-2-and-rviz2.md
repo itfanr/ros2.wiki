@@ -86,7 +86,7 @@ We only select "Ament"
 We go to "C/C++ build"-section and put "ament" into "Build command"
 ![eclipse-26](https://i.imgur.com/vXhRwEb.png)
 
-Before you can "Build Project" you need to source the ROS-2 setup.bash file and start eclipse from inside the new eclipse-project.
+Before you can "Build Project" you need to close eclipse. Open a shell and source the ROS-2 setup.bash file, then cd into the directory of the eclipse project (here: /home/ubu/rviz2_ws/rviz2_ws) and start eclipse from inside this directory.
 ![eclipse-27](https://i.imgur.com/ZyPGJLa.png)
 
 ![eclipse-28](https://i.imgur.com/YUEH3lM.png)
