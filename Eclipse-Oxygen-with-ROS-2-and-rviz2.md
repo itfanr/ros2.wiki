@@ -8,7 +8,7 @@ We call the eclipse-workspace the same name as the ros2 package. This is not nee
 We create a General Project
 ![eclipse-1](https://i.imgur.com/LuCJS1D.png)
 
-Now we create a Project with the name of the ROS 2 package.
+We choose as Project-name the name of the ROS 2 package.
 ![eclipse-2](https://i.imgur.com/LSHzCbe.png)
 
 In the "Project explorer" we see our Project.
