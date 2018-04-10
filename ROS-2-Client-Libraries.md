@@ -26,6 +26,7 @@ While the C++ and Python client libraries are maintained by the core ROS 2 team,
 - [C#](https://github.com/firesurfer/rclcs)
 - [Swift](https://github.com/younata/rclSwift)
 - [Node.js](https://www.npmjs.com/package/rclnodejs)
+- [Haskell](https://github.com/sonpeppers/rclhaskell)
 
 
 ## Common functionality: the RCL
