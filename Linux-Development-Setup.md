@@ -23,6 +23,12 @@ sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu `lsb_release -cs` main"
 sudo apt-key adv --keyserver ha.pool.sks-keyservers.net --recv-keys 421C365BD9FF1F717815A3895523BAEEB01FA116
 ```
 
+If you can not download key from keyserver, try again using below command.
+
+```
+sudo apt-key adv --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys 421C365BD9FF1F717815A3895523BAEEB01FA116
+```
+
 Install GCC, G++ CMake, Python 3 EmPy package (custom packages which don't collide) and setuptools:
 
 ```
