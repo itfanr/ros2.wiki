@@ -11,7 +11,7 @@ sudo pip3 install argcomplete flake8 flake8-blind-except flake8-builtins flake8-
 ```
 
 
-Create a eclipse workspace named ros2_ws. (This is not needed)
+Create a eclipse workspace named ros2_ws. (The name is not needed to be ros2_ws)
 ![eclipse-1](https://i.imgur.com/sdN8cab.png)
 
 Inside this eclipse-workspace we create a C++ Project.
