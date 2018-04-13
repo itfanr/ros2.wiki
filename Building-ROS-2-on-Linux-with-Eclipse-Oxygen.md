@@ -76,7 +76,7 @@ We enter environment var.
 
 ![eclipse-1](https://i.imgur.com/qZoNnYA.png)
 
-Then we go to Builders
+Then we go to Builders and click the "New" button.
 ![eclipse-1](https://i.imgur.com/GFZXHPb.png)
 
 We enter the amen.py settings
