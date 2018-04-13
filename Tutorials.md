@@ -15,6 +15,7 @@
 * [[Defining custom interfaces (msg/srv)]]
 * [[New features in ROS 2 interfaces (msg srv)]]
 * [[Eclipse Oxygen with ROS 2 and rviz2]]
+* [[Building ROS 2 on Linux with Eclipse Oxygen]]
 
 
 ### Advanced
