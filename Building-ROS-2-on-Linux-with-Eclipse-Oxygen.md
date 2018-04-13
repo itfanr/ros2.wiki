@@ -47,3 +47,41 @@ and the openssl package
 
 We now open in Eclipse the Project->Preferences and go to Environment
 ![eclipse-1](https://i.imgur.com/lzL0vra.png)
+
+We enter environment var.
+![eclipse-1](https://i.imgur.com/D30l1Ps.png)
+
+![eclipse-1](https://i.imgur.com/qZoNnYA.png)
+
+Then we go to Builders
+![eclipse-1](https://i.imgur.com/GFZXHPb.png)
+
+We enter the amen.py settings
+![eclipse-1](https://i.imgur.com/30mWuIF.png)
+
+Then we go to C++ Build and delete the build command make, because we use ament.py
+![eclipse-1](https://i.imgur.com/KiXiAPP.png)
+
+We now can right-click and run "Build Project"
+![eclipse-1](https://i.imgur.com/30xv4ka.png)
+
+We can then open two console, source ros2_ws/install/local_setup.bash in both consoles and run talker and listener
+![eclipse-1](https://i.imgur.com/5NDrDVL.png)
+
+We see our Project in eclipse, go to git-repositories-view and import local repo
+![eclipse-1](https://i.imgur.com/e0x2dnI.png)
+
+We select our directory and select the repository we are interresting in seeing e.g. git-infos like author of code-line, or switching to other branches, etc.
+![eclipse-1](https://i.imgur.com/RkXnmjr.png)
+
+After adding the git-repo to the git-repository-view, we can right-click on it and select "Import projects"
+![eclipse-1](https://i.imgur.com/KxS9x66.png)
+
+The import source is the directory of our project
+![eclipse-1](https://i.imgur.com/L4HSOEl.png)
+
+We see in the down-left side in the project-explorer view, that this project is beside our ros2_ws project. But they both use the same files.But one is linked with Egit and can show git-annotations, etc. the other not. So open files from the project which is linked to Egit.
+![eclipse-1](https://i.imgur.com/2jBRVlV.png)
+
+File linked with Egit. Right-click beside the line-number in the editor and choose "Show Revision information" from the pop-up dialog, then you could see e.g. the author, and other stuff like commit message if you hover over it with the mouse.
+![eclipse-1](https://i.imgur.com/TyOQFhl.png)
