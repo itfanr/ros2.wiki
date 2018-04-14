@@ -91,7 +91,8 @@ After that we unselect CDT-Builder
 ![eclipse-1](https://i.imgur.com/LuwaGBa.png)
 
 
-Then we go to C++ Build and delete the build command make, because we use ament.py
+Then we go to C++ Build and delete the build command make, because we use ament.py (Dont know really if this is needed
+as we disabled CDT-Builder before?)
 ![eclipse-1](https://i.imgur.com/KiXiAPP.png)
 
 We now can right-click and run "Build Project".
