@@ -87,6 +87,10 @@ Then we go to Builders and click the "New" button.
 We enter the amen.py settings
 ![eclipse-1](https://i.imgur.com/30mWuIF.png)
 
+After that we unselect CDT-Builder
+![eclipse-1](https://i.imgur.com/LuwaGBa.png)
+
+
 Then we go to C++ Build and delete the build command make, because we use ament.py
 ![eclipse-1](https://i.imgur.com/KiXiAPP.png)
 
