@@ -77,7 +77,7 @@ Close eclipse-IDE and open it from the shell we sourced all the scripts from abo
 ![eclipse-1](https://i.imgur.com/lzL0vra.png)
 
 We enter environment variables. We can get the vars, if we run "env > /tmp/out", then source the ROS 2 local_setup.bash, then "env > /tmp/out1" and "diff /tmp/out /tmp/out1".
-[//]: # ![eclipse-1](https://i.imgur.com/D30l1Ps.png)
+[comment]: # ![eclipse-1](https://i.imgur.com/D30l1Ps.png)
 ![eclipse-1](https://i.imgur.com/ydPADre.png)
 
 
