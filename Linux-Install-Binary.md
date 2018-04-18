@@ -30,7 +30,9 @@ Note: alpha versions 6 and earlier supported Ubuntu Trusty Tahr 14.04.
             libxaw7-dev \
             libgles2-mesa-dev \
             libglu1-mesa-dev \
+            python3-empy \
             python3-pip \
+            python3-pyparsing \
             python3-setuptools \
             python3-yaml \
             wget
