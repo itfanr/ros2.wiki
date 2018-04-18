@@ -96,10 +96,10 @@ Once these packages are downloaded, open an administrative shell and execute the
 
 Please replace `<PATH\TO\DOWNLOADS>` with the folder you downloaded the packages to.
 
-You must also install `pip` and one python package, `yaml`:
+You must also install `pip` and some python dependencies for command-line tools:
 
 ```
-python -m pip install -U pyyaml setuptools
+python -m pip install -U empy pyparsing pyyaml setuptools
 ```
  
 ## Downloading ROS 2
