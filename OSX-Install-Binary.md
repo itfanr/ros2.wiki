@@ -39,7 +39,7 @@ You need the following things installed before installing ROS 2.
 
 - Install additional runtime dependencies for command-line tools:
 
-        python3 -m pip install pyyaml setuptools argcomplete
+        python3 -m pip install empy pyparsing pyyaml setuptools argcomplete
 
 
 ## Disable System Integrity Protection (SIP)
