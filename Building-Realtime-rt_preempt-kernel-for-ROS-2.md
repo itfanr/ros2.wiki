@@ -50,7 +50,7 @@ and patch the kernel with the realtime patch
 patch -p1 < ../patch-4.9.84-rt62.patch
 ```
 
-![eclipse-1](https://i.imgur.com/u1VFptM)
+![eclipse-1](https://i.imgur.com/u1VFptM.png)
 
 
 
