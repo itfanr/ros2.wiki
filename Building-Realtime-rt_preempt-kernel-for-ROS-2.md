@@ -1,6 +1,9 @@
-This Tutorial begins with a clean ubuntu 16.04.2 install. 
+This Tutorial begins with a clean ubuntu 16.04.2 install. Actual kernel is 4.13.0-38-generic, but we will install another one.
 
 Check on https://wiki.linuxfoundation.org/realtime/start what the latest stable version is, at this time it is  Latest Stable Version 4.9-rt. If we click on the link, we get the exact version, it is patch-4.9.84-rt62.patch.gz 
+
+![eclipse-1](https://i.imgur.com/bAMOzbt.png)
+
 
 We create a directory in our home dir with 
 
@@ -47,6 +50,10 @@ and patch the kernel with the realtime patch
 patch -p1 < ../patch-4.9.84-rt62.patch
 ```
 
+![eclipse-1](https://i.imgur.com/u1VFptM)
+
+
+
 We simply wanna use the config of our ubuntu installation, so we use the ubuntu config with
 ```
 cp /boot/config-4.13.0-38-generic .config
@@ -69,6 +76,9 @@ make menuconfig
 
 and choose under “Processor Type and Features”  ---  “Preemption Model”  --- “Fully Preemptible kernel (RT)” 
 
+![eclipse-1](https://i.imgur.com/Jg5zX6G)
+
+
 Exit menuconfig and run
 ```
 make
@@ -85,5 +95,7 @@ Then we install the kernel to /boot and update grub with
 ```
 sudo make install
 ```
+
+![eclipse-1](https://i.imgur.com/Y5ihCXd)
 
 
