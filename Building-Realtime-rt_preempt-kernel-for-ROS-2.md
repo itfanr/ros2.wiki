@@ -76,7 +76,7 @@ make menuconfig
 
 and choose under “Processor Type and Features”  ---  “Preemption Model”  --- “Fully Preemptible kernel (RT)” 
 
-![eclipse-1](https://i.imgur.com/Jg5zX6G)
+![eclipse-1](https://i.imgur.com/Jg5zX6G.png)
 
 
 Exit menuconfig and run
@@ -96,6 +96,6 @@ Then we install the kernel to /boot and update grub with
 sudo make install
 ```
 
-![eclipse-1](https://i.imgur.com/Y5ihCXd)
+![eclipse-1](https://i.imgur.com/Y5ihCXd.png)
 
 
