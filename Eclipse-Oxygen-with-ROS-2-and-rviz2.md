@@ -96,8 +96,10 @@ Now you can use code-completion, egit annotations, eclipse C/C++ Tools, etc.
 
 
 If code completion does not completly work, use
-’’’
+´´´
 sudo find /home/ros/ros2_ws/ros2_ws/ -name include |awk '{print "<includepath>"$0"</includepath>"}' > /tmp/output.txt
-’’’
+´´´
 Go in eclipse to Project->Properties Dialog, there to C/C++-General->Paths and Symbols, to the includes-tab. There clic on "Export Settings" button and export to a file. Then copy the content of /tmp/output.txt into this new file after 
-<language name="C++ Source File">   Save the file and import it to eclipse.
+´´´
+<language name="C++ Source File">
+´´´   Save the file and import it to eclipse.
