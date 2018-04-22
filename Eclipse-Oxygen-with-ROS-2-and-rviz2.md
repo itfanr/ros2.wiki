@@ -95,7 +95,7 @@ Now you can use code-completion, egit annotations, eclipse C/C++ Tools, etc.
 ![eclipse-28](https://i.imgur.com/YUEH3lM.png)
 
 
-If code completion does not completly work, use
+If includes resolving does not completly work, use
 ```
 sudo find /home/ros/ros2_ws/ros2_ws/ -name include |awk '{print "<includepath>"$0"</includepath>"}' > /tmp/output.txt
 ```
