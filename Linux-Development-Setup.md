@@ -100,11 +100,11 @@ sudo apt-get update
 sudo apt-get install libopensplice67  # from repo.ros2.org
 ```
 
-### Build the prototype using the bootstrap script from ament_tools
+### Build the code in the workspace
 
 Note: to build the ROS 1 bridge, read the [ros1_bridge instructions](https://github.com/ros2/ros1_bridge/blob/master/README.md#build-the-bridge-from-source).
 
-More info on working with an ament workspace can be found in [this tutorial](Ament-Tutorial).
+More info on working with a ROS workspace can be found in [this tutorial](Ament-Tutorial).
 
 ```
 cd ~/ros2_ws/
@@ -245,7 +245,7 @@ TODO: using ThreadSanitizer, MemorySanitizer
 
 ### Internal compiler error
 
-If you experience an ICE when trying to compile on a memory constrained platform like a Raspberry PI you might want to build single threaded (append `--make-flags -j1` to the `ament.py` invocation).
+If you experience an ICE when trying to compile on a memory constrained platform like a Raspberry PI you might want to build single threaded (prefix the build invocation with `MAKEFLAGS=-j1`).
 
 ### Out of memory
 
