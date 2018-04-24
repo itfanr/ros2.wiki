@@ -1,4 +1,4 @@
-This section tries to give guidance about how to integrate ROS2 into a system that is intended to be copmliant with the MISRA (Motor Industry Software Reliability Association) guidelines.
+This section tries to give guidance about how to integrate ROS2 into a system that is intended to be compliant with the MISRA (Motor Industry Software Reliability Association) guidelines.
 
 **What this section is about:**
 - ROS2 core packages
@@ -25,7 +25,7 @@ MISRA publishes a set of guidelines for both C and C++ that define a subset of t
 
 ## Why is this important to ROS2 users?
 
-As robotics and autonomy grow, especially in the field of self-driving cars, users of ROS will need to be able to determine if the software is able to be used in a safety-critical environment. With suitable guidance and modification, it is expected that ROS2 could be integrated as part of a MISRA compliant system. This would enable users of ROS2 to take their work through multiple stages of the software lifecyce, from prototype through production.
+As robotics and autonomy grow, especially in the field of self-driving cars, users of ROS will need to be able to determine if the software is able to be used in a safety-critical environment. With suitable guidance and modification, it is expected that ROS2 could be integrated as part of a MISRA compliant system. This would enable users of ROS2 to take their work through multiple stages of the software lifecycle, from prototype through production.
 
 ## Claiming Compliance
 
