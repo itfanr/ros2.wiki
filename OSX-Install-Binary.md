@@ -60,6 +60,8 @@ So that SIP doesn't prevent processes from inheriting dynamic linker environment
 
 - If you downloaded a package that includes support for OpenSplice, you will need to install OpenSplice as it is not included in the package itself.
 Download the latest release from https://github.com/ADLINK-IST/opensplice/releases and unpack it.
+For ROS 2 releases up to and including Ardent, do not do anything else at this point.
+For ROS 2 releases later than Ardent, set the `OSPL_HOME` environment variable to the unpacked directory that contains the `release.com` script.
 
 ## Set up the ROS 2 environment
 
@@ -67,7 +69,7 @@ Source the ROS 2 setup file:
 
     . ~/ros2_install/ros2-osx/setup.bash
 
-If you downloaded a release with OpenSplice support you must additionally source the OpenSplice setup file.
+For ROS 2 releases up to and including Ardent, if you downloaded a release with OpenSplice support you must additionally source the OpenSplice setup file manually (this is done automatically for ROS 2 releases later than Ardent).
 Only do this **after** you have sourced the ROS 2 one:
 
     . <path_to_opensplice>/x86_64.darwin10_clang/release.com
