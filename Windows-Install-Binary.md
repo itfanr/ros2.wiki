@@ -69,7 +69,8 @@ The installer will install itself by default into `C:\local`. You will then need
 #### Adlink OpenSplice
 
 If you want to use OpenSplice, you will need to [download the latest version](https://github.com/ADLINK-IST/opensplice/releases/tag/OSPL_V6_7_171127OSS_RELEASE) (we require at least version 6.7.170912).
-Extract it but don't do anything else at this point.
+For ROS 2 releases up to and including Ardent, extract it but do not do anything else at this point.
+For ROS 2 releases later than Ardent, set the `OSPL_HOME` environment variable to the unpacked directory that contains the `release.bat` script.
 
 ### Install OpenCV
 
@@ -118,8 +119,9 @@ Start a command shell and source the ROS 2 setup file to set up the workspace:
 > call C:\dev\ros2\local_setup.bat
 ```
 
-If you downloaded a release with OpenSplice support and want to use it as a middleware you must additionally source the OpenSplice setup file (the previous command, if nothing else went wrong, will output "The system cannot find the path specified." exactly once).
-Only do this **after** you have sourced the ROS 2 one:
+For ROS 2 releases up to and including Ardent, if you downloaded a release with OpenSplice support you must additionally source the OpenSplice setup file manually (this is done automatically for ROS 2 releases later than Ardent; this step can be skipped).
+It is normal that the previous command, if nothing else went wrong, outputs "The system cannot find the path specified." exactly once.
+Only do this step **after** you have sourced the ROS 2 setup file:
 
 ```
 > call "C:\opensplice67\HDE\x86_64.win64\release.bat"
