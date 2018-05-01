@@ -102,7 +102,7 @@ IMPORTANT: If you have different eclipse-workspaces for ros2_ws and e.g. rviz2_w
 
 ![eclipse-28](https://i.imgur.com/mp9Pgzu.png)
 
-Goto tab "Source locations" and click on "Link folder". There choose the location of qt5 includes.
+Goto C/C++-General->Path-and-Symbols to tab "Source locations" and click on "Link folder". There choose the location of qt5 includes.
 
 ![eclipse-28](https://i.imgur.com/TYgDACE.png)
 
