@@ -1,6 +1,6 @@
 Eclipse Oxygen with ROS 2 and rviz2
 
-We have installed eclipse Oxygen and Egit (http://www.eclipse.org/egit/download/)
+We have installed eclipse Oxygen and git. eclipse-git (Egit) is already installed (http://www.eclipse.org/egit/download/)
 
 We call the eclipse-workspace the same name as the ros2 package. This is not needed.
 
