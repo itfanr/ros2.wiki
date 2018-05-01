@@ -118,7 +118,7 @@ Goto C++General->Preprocessor includes, select CDT-GCC-Built-in-compiler-setting
 
 ![eclipse-28](https://i.imgur.com/9DNXpDD.png)
 
-Then goto "C/C++-General->Indexer" and select the following
+Then goto "C/C++-General->Indexer" and select the following in the image. E.g "index unused headers as c files" is to resolve e.g. QApplication, because the QApplication headers content is only "#include "qapplication.h".
 
 ![eclipse-28](https://i.imgur.com/Wxeheak.png)
 
