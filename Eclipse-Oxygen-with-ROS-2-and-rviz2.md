@@ -140,4 +140,7 @@ Goto "C/C++-Build" and add to the build command
 ```
 ![eclipse-28](https://i.imgur.com/KXFYDHg.png)
 
+Then in eclipse goto "Run->Debug Configurations" and add the following and click on "Debug"
+
+![eclipse-28](https://i.imgur.com/ywzAxUP.png)
 
