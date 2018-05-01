@@ -95,6 +95,8 @@ Now you can use code-completion, egit annotations, eclipse C/C++ Tools, etc.
 ![eclipse-28](https://i.imgur.com/YUEH3lM.png)
 
 
+## Add locations for eclipse indexer
+
 If you open e.g. main.cpp of rviz2 you will perhaps see alot of "unresolved inclusion".You need todo the following that they disappear and that right-click->Open-Declaration will fully work. Goto Project->Properties->C++General->Path-and-Symbols and to tab References
 
 ![eclipse-28](https://i.imgur.com/mp9Pgzu.png)
@@ -110,9 +112,9 @@ then you see something like the next image. You could also add "excludes" (filte
 
 
 Goto C++General->Preprocessor includes, select CDT-GCC-Built-in-compiler-settings[shared] and enter into the text-box "command to get compiler specs" the following
-´´´
+```
 -std=c++14
-´´´
+```
 
 ![eclipse-28](https://i.imgur.com/9DNXpDD.png)
 
@@ -130,7 +132,7 @@ After that right-click on the rviz2 project and select "Indexer->Rebuild", after
 ![eclipse-28](https://i.imgur.com/uGZaHau.png)
 
 
-
+## Old hints
 If includes resolving does not completly work, use
 ```
 sudo find /home/ros/ros2_ws/ros2_ws/ -name include |awk '{print "<includepath>"$0"</includepath>"}' > /tmp/output.txt
