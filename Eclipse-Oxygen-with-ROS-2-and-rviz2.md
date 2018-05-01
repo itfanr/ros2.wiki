@@ -132,4 +132,12 @@ After that right-click on the rviz2 project and select "Indexer->Rebuild", after
 
 ![eclipse-28](https://i.imgur.com/uGZaHau.png)
 
+## Debugging with eclipse
+
+Goto "C/C++-Build" and add to the build command
+```
+-DCMAKE_BUILD_TYPE=Debug
+```
+![eclipse-28](https://i.imgur.com/KXFYDHg.png)
+
 
