@@ -82,7 +82,8 @@ We click on the New-Button and choose Program
 We fill in the path to ament. Set "Working Dir" and put into "Arguments" the value "build" 
 ![eclipse-24](https://i.imgur.com/syhHzbx.png)
 
-We only select "Ament"
+We only select "Ament". 
+IMPORTANT: thats not right, let minimum the scanner enabled for indexing
 ![eclipse-25](https://i.imgur.com/gmMARGf.png)
 
 We go to "C/C++ build"-section and put "ament" into "Build command"
