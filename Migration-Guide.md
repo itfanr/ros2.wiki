@@ -736,7 +736,7 @@ install(TARGETS talker RUNTIME DESTINATION bin)
 Putting it all together, the new `CMakeLists.txt` looks like this:
 
 ``` cmake
-cmake_minimum_required(VERSION 2.8.3)
+cmake_minimum_required(VERSION 3.5)
 project(talker)
 set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -std=c++11")
 #find_package(catkin REQUIRED COMPONENTS roscpp std_msgs)
