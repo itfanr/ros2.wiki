@@ -661,6 +661,13 @@ strictly speaking, orthogonal to ROS 2).**
 
 #### Changing the CMake code
 
+ROS 2 relies on a higher version of CMake:
+
+```
+#cmake_minimum_required(VERSION 2.8.3)
+cmake_minimum_required(VERSION 3.5)
+```
+
 ROS 2 relies on the C++11 standard.
 Depending on what compiler you're using, support for C++11 might not be enabled
 by default.
@@ -736,6 +743,7 @@ install(TARGETS talker RUNTIME DESTINATION bin)
 Putting it all together, the new `CMakeLists.txt` looks like this:
 
 ``` cmake
+#cmake_minimum_required(VERSION 2.8.3)
 cmake_minimum_required(VERSION 3.5)
 project(talker)
 set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -std=c++11")
