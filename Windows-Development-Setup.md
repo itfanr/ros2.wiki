@@ -173,6 +173,9 @@ You will need to add C:\Program Files\Cppcheck to the PATH.
 
 You can download a precompiled version of OpenCV from:
 
+- Visual Studio 2017:
+  - https://github.com/ros2/ros2/releases/download/opencv-archives/opencv-3.4.1-vc15.VS2017.zip
+#### For ardent and earlier
 - Visual Studio 2015:
   - https://github.com/ros2/ros2/releases/download/release-beta2/opencv-2.4.13.2-vc14.VS2015.zip
 - Visual Studio 2017:
