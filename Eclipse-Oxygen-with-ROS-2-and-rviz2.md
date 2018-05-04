@@ -13,11 +13,17 @@ We call the eclipse-workspace the same name as the ros2 package. This is not nee
 HINT: We use nested projects and so using one eclipse-workspace for one ROS-2 package, because there are many projects inside even if its one ROS-2 project, it seemed more "clean".
 ![eclipse-launcher](https://i.imgur.com/ePQaXE3.png)
 
-We create a General Project
-![eclipse-1](https://i.imgur.com/LuCJS1D.png)
+We create a C++ Project
+![eclipse-1](https://i.imgur.com/XIsATcN.png)
 
-We choose as Project-name the name of the ROS 2 package.
-![eclipse-2](https://i.imgur.com/LSHzCbe.png)
+![eclipse-2](https://i.imgur.com/PNVxEJN.png)
+
+We choose as Project-name the name of the ROS 2 package. Makefile Project and Other Toolchain.
+![eclipse-2](https://i.imgur.com/yt5WkkN.png)
+
+Then we click on Finish
+![eclipse-2](https://i.imgur.com/Ef0tLiP.png)
+
 
 In the "Project explorer" we see our Project.
 ![eclipse-3](https://i.imgur.com/kYutC7W.png)
@@ -73,27 +79,12 @@ Now we see all 4 Projects in the Project-Explorer view.
 If we click in the top-right-corner of the Project-Explorer view we can change the Project-Presentation to Hirachical view. Now it looks like a ROS-2 project as it is on hard-drive. But this view is not good, as the linkage to Egit gets lost. So use the Flat Project-Presentation. The Egit linkage is good if you want to see e.g. which author wrote which code-line, etc.
 ![eclipse-19](https://i.imgur.com/vOhRUGB.png)
 
-To use the indexer, which allows code completion or switch-to actions is enabled with New->Convert to C/C++ Project
-![eclipse-20](https://i.imgur.com/osWSbGw.png)
-
-We only choose our "main" project. Unset "Specify Project Type".
-![eclipse-21](https://i.imgur.com/1Vtcoer.png)
-
-We go to Project->Preferences and unselect the newly created builders.
-![eclipse-22](https://i.imgur.com/vHE4WZV.png)
-
-We click on the New-Button and choose Program
-![eclipse-23](https://i.imgur.com/PRTFHY2.png)
-
-We fill in the path to ament. Set "Working Dir" and put into "Arguments" the value "build" 
-![eclipse-24](https://i.imgur.com/syhHzbx.png)
-
-We only select "Ament". 
-IMPORTANT: thats not right, let minimum the scanner enabled for indexing
-![eclipse-25](https://i.imgur.com/gmMARGf.png)
 
 We go to "C/C++ build"-section and put "ament" into "Build command"
 ![eclipse-26](https://i.imgur.com/vXhRwEb.png)
+
+Go to "Behavior" tab and unselect "clean" and put "build" into Build textbox.
+![eclipse-26](https://i.imgur.com/4CegjkC.png)
 
 Before you can "Build Project" you need to close eclipse. Open a shell and source the ROS-2 setup.bash file, then cd into the directory of the eclipse project (here: /home/ubu/rviz2_ws/rviz2_ws) and start eclipse from inside this directory.
 ![eclipse-27](https://i.imgur.com/ZyPGJLa.png)
