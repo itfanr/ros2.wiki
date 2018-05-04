@@ -74,9 +74,15 @@ For ROS 2 releases later than Ardent, set the `OSPL_HOME` environment variable t
 
 ### Install OpenCV
 
-Some of the examples require OpenCV to be installed. You can download a precompiled version of OpenCV from:
+Some of the examples require OpenCV to be installed.
 
-https://github.com/ros2/ros2/releases/download/release-beta2/opencv-2.4.13.2-vc14.VS2015.zip
+You can download a precompiled version of OpenCV 3.4.1 from https://github.com/ros2/ros2/releases/download/opencv-archives/opencv-3.4.1-vc15.VS2017.zip
+
+Since you are using a precompiled ROS version, we have to tell it where to find the OpenCV libraries. Assuming you were extracting OpenCV to `c:\dev\` you have to extend the `PATH` variable to `c:\dev\opencv\x64\vc15\bin`
+
+#### In ardent and earlier
+
+These releases used OpenCV 2. You can download a precompiled version of OpenCV 2.4.13.2 from https://github.com/ros2/ros2/releases/download/release-beta2/opencv-2.4.13.2-vc14.VS2015.zip
 
 Since you are using a precompiled ROS version, we have to tell it where to find the OpenCV libraries. Assuming you were extracting OpenCV to `c:\dev\` you have to extend the `PATH` variable to `c:\dev\opencv-2.4.13.2-vc14.VS2015\x64\vc14\bin`
 
