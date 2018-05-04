@@ -1,5 +1,11 @@
 Eclipse Oxygen with ROS 2 and rviz2
 
+# Table of Content
+1. [Setup](#Setup)
+2. [Eclipse_indexer](#Eclipse_indexer)
+3. [Debugging_with_eclipse](#Debugging_with_eclipse)
+
+## Setup
 We have installed eclipse Oxygen and git. eclipse-git (Egit) is already installed (http://www.eclipse.org/egit/download/)
 
 We call the eclipse-workspace the same name as the ros2 package. This is not needed.
@@ -96,7 +102,7 @@ Now you can use code-completion, egit annotations, eclipse C/C++ Tools, etc.
 ![eclipse-28](https://i.imgur.com/YUEH3lM.png)
 
 
-## Add locations for eclipse indexer
+## Eclipse_indexer
 
 If you open e.g. main.cpp of rviz2 you will perhaps see alot of "unresolved inclusion".You need todo the following that they disappear and that right-click->Open-Declaration will fully work. Goto Project->Properties->C++General->Path-and-Symbols and to tab References and select "ros2_ws".
 IMPORTANT: If you have different eclipse-workspaces for ros2_ws and e.g. rviz2_ws, you can add your ros2_ws the same way as later the qt5 directory get added. Hint: Just add the src folder, e.g. /home/ros/ros2_ws/ros2_ws/src  not the build and install directories.
@@ -133,7 +139,7 @@ After that right-click on the rviz2 project and select "Indexer->Rebuild", after
 
 ![eclipse-28](https://i.imgur.com/uGZaHau.png)
 
-## Debugging with eclipse
+## Debugging_with_eclipse
 
 Goto "C/C++-Build" and add to the build command
 ```
