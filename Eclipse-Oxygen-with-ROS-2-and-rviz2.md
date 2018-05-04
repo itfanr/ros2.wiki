@@ -2,8 +2,8 @@ Eclipse Oxygen with ROS 2 and rviz2
 
 # Table of Content
 1. [Setup](#Setup)
-2. [Eclipse_indexer](#Eclipse-indexer)
-3. [Debugging_with_eclipse](#Debugging_with_eclipse)
+2. [Eclipse Indexer](#Eclipse_indexer)
+3. [Debugging with eclipse](#Debugging_with_eclipse)
 
 ## Setup
 We have installed eclipse Oxygen and git. eclipse-git (Egit) is already installed (http://www.eclipse.org/egit/download/)
@@ -140,7 +140,9 @@ After that right-click on the rviz2 project and select "Indexer->Rebuild", after
 
 ![eclipse-28](https://i.imgur.com/uGZaHau.png)
 
-## Debugging_with_eclipse
+<a name="Debugging_with_eclipse"/>
+
+## Debugging with eclipse
 
 Goto "C/C++-Build" and add to the build command
 ```
