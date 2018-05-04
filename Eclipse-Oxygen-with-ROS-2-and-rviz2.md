@@ -102,6 +102,7 @@ Now you can use code-completion, egit annotations, eclipse C/C++ Tools, etc.
 ![eclipse-28](https://i.imgur.com/YUEH3lM.png)
 
 <a name="Eclipse-indexer"/>
+
 ## Eclipse-indexer
 
 If you open e.g. main.cpp of rviz2 you will perhaps see alot of "unresolved inclusion".You need todo the following that they disappear and that right-click->Open-Declaration will fully work. Goto Project->Properties->C++General->Path-and-Symbols and to tab References and select "ros2_ws".
