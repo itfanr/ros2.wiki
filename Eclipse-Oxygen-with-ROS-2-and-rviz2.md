@@ -1,6 +1,6 @@
 Eclipse Oxygen with ROS 2 and rviz2
 
-# Table of Content
+##### Table of Content
 1. [Setup](#Setup)
 2. [Eclipse Indexer](#Eclipse_indexer)
 3. [Debugging with eclipse](#Debugging_with_eclipse)
