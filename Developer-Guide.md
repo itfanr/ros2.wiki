@@ -330,22 +330,18 @@ MyClass::MyClass(int var)
 
 #### Linters
 
-Most of these styles and restrictions can be checked with a combination of Google's [cpplint.py](http://google-styleguide.googlecode.com/svn/trunk/cpplint/) and [clang-format](http://clang.llvm.org/docs/ClangFormat.html), though we may need to modify them slightly for our above changes.
-Editor integration for `cpplint.py`:
+Most of these styles and restrictions can be checked with a combination of Google's [cpplint.py](http://google-styleguide.googlecode.com/svn/trunk/cpplint/) and [uncrustify](https://github.com/uncrustify/uncrustify), though we may need to modify them slightly for our above changes.
 
-- vim: https://github.com/funorpain/vim-cpplint
-- emacs: http://google-styleguide.googlecode.com/svn/trunk/google-c-style.el
-- Sublime Text: https://sublime.wbond.net/packages/SublimeLinter-cpplint
+We provide command line tools with custom configurations:
+- [`ament_cpplint`](https://github.com/ament/ament_lint/blob/master/ament_cpplint/doc/index.rst)
+- [`ament_uncrustify`](https://github.com/ament/ament_lint/blob/master/ament_uncrustify/doc/index.rst): [configuration](https://github.com/ament/ament_lint/blob/master/ament_uncrustify/ament_uncrustify/configuration/ament_code_style.cfg)
 
-`clang-format` can be configured to use preexisting styles:
+We also run other tools to detect and eliminate as many warnings as possible.
+Here's a non-exhaustive list of additional things we try to do on all of our packages:
 
-http://clang.llvm.org/docs/ClangFormatStyleOptions.html#configurable-format-style-options
+- use compiler flags like `-Wall -Wextra -Wpedantic`
+- run static code analysis like `cppcheck`, which we have integrated in [`ament_cppcheck`](https://github.com/ament/ament_lint/blob/master/ament_cppcheck/doc/index.rst)
 
-And can be integrated into many existing editors:
-
-- vim: http://clang.llvm.org/docs/ClangFormat.html#vim-integration
-- emacs: http://clang.llvm.org/docs/ClangFormat.html#emacs-integration
-- sublime text: https://llvm.org/svn/llvm-project/cfe/trunk/tools/clang-format/clang-format-sublime.py
 
 ### Python
 
