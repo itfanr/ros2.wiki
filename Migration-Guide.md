@@ -247,7 +247,7 @@ Alternatively you can switch to an internal proxy datatype temporarily while wai
 
 #### Usages of ros::Rate
 
-There is an equivalent type `rclcpp::rate::Rate` object which is basically a drop in replacement for `ros::Rate`.
+There is an equivalent type `rclcpp::Rate` object which is basically a drop in replacement for `ros::Rate`.
 
 #### ROS client library
 
@@ -461,7 +461,7 @@ the initialization, then pass the node name to the creation of the node object
 //  ros::init(argc, argv, "talker");
 //  ros::NodeHandle n;
     rclcpp::init(argc, argv);
-    auto node = rclcpp::node::Node::make_shared("talker");
+    auto node = rclcpp::Node::make_shared("talker");
 ```
 
 The creation of the publisher and rate objects looks pretty similar, with some
@@ -478,7 +478,7 @@ doesn't have namespaces).
 //  ros::Rate loop_rate(10);
   auto chatter_pub = node->create_publisher<std_msgs::msg::String>("chatter",
     rmw_qos_profile_default);
-  rclcpp::rate::Rate loop_rate(10);
+  rclcpp::Rate loop_rate(10);
 ```
 
 The creation of the outgoing message is different in both the namespace and the
@@ -546,11 +546,11 @@ int main(int argc, char **argv)
 //  ros::init(argc, argv, "talker");
 //  ros::NodeHandle n;
   rclcpp::init(argc, argv);
-  auto node = rclcpp::node::Node::make_shared("talker");
+  auto node = rclcpp::Node::make_shared("talker");
 //  ros::Publisher chatter_pub = n.advertise<std_msgs::String>("chatter", 1000);
 //  ros::Rate loop_rate(10);
   auto chatter_pub = node->create_publisher<std_msgs::msg::String>("chatter", rmw_qos_profile_default);
-  rclcpp::rate::Rate loop_rate(10);
+  rclcpp::Rate loop_rate(10);
   int count = 0;
 //  std_msgs::String msg;
   auto msg = std::make_shared<std_msgs::msg::String>();
