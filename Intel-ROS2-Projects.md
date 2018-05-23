@@ -13,4 +13,4 @@ We will work on below ROS2 projects and publish source code at https://github.co
 *  ROS2 Moving Object: ROS2 package to provide object motion information (like object velocity on x, y, z axis) based on information provided by ROS2 object analytics.
 
 ## Reference
-ROS components at: http://wiki.ros.org/IntelROSProject
+ROS components at: http://wiki.ros.org/IntelROSProject shows the relationship among those packages, which also applies to ROS2.
