@@ -14,18 +14,17 @@
 * [[Composing multiple nodes in a single process|Composition]]
 * [[Defining custom interfaces (msg/srv)]]
 * [[New features in ROS 2 interfaces (msg srv)]]
-* [[Eclipse Oxygen with ROS 2 and rviz2]]
-* [[Building ROS 2 on Linux with Eclipse Oxygen]]
-* [[Building Realtime rt_preempt kernel for ROS 2]]
-
+* [[Eclipse Oxygen with ROS 2 and rviz2]] [community-contributed]
+* [[Building ROS 2 on Linux with Eclipse Oxygen]] [community-contributed]
+* [[Building Realtime rt_preempt kernel for ROS 2]] [community-contributed]
 
 ### Advanced
 * [Implement a custom memory allocator](Allocator-Template-Tutorial)
 
 ### Docker
 
-* [Run 2 nodes in a single docker container](Run-2-nodes-in-a-single-docker-container)
-* [Run 2 nodes in two separate docker containers](Run-2-nodes-in-two-separate-docker-containers)
+* [Run 2 nodes in a single docker container](Run-2-nodes-in-a-single-docker-container) [community-contributed]
+* [Run 2 nodes in two separate docker containers](Run-2-nodes-in-two-separate-docker-containers) [community-contributed]
 
 ## ROS 2 Demos
 * [Use quality-of-service settings to handle lossy networks](Quality-Of-Service)
