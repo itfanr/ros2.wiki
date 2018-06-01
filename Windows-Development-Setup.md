@@ -8,7 +8,11 @@ As of beta-2 only Windows 10 is supported.
 
 ### Installing Visual Studio
 
-First you'll need Visual Studio 14.0 2015 Update 3 installed. With Visual C++ selected during the installation (It is not selected by default in Community Edition)
+First you'll need Visual Studio 14.0 2015 Update 3 installed. Be sure to select the following during installation:
+- Programming Languages > Visual C++ (fully checked)
+- Windows and Web Development > Universal Windows App Development Tools (partially checked)
+  - Tools (1.4.1) and Windows 10 SDK
+  - Windows 10 SDK (other versions)
 
 We are testing with VS2015 Update 3. You can get it from here: https://www.visualstudio.com/vs/older-downloads/ with an MSDN account or Free Dev Essential account.
 
