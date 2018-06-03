@@ -78,7 +78,7 @@ Close eclipse-IDE and open it from the shell we sourced all the scripts from abo
 
 ![eclipse-1](https://i.imgur.com/lzL0vra.png)
 
-We enter environment variables. We can get the vars, if we run "env > /tmp/out", then source the ROS 2 local_setup.bash, then "env > /tmp/out1" and "diff /tmp/out /tmp/out1".
+We enter environment variables. We can get the vars simply by opening a bash console, then we run "env > /tmp/out", then source the ROS 2 local_setup.bash, then "env > /tmp/out1" and "diff /tmp/out /tmp/out1". The output that diff is showing, is what we enter in eclipse environment vars, so that eclipse knows about e.g. the new PATH var.
 ![eclipse-1](https://i.imgur.com/D30l1Ps.png)
 
 ![eclipse-1](https://i.imgur.com/ydPADre.png)
