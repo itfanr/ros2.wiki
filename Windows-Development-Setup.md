@@ -363,6 +363,21 @@ If you would like to change which vendor is being used see: [Working with Multip
 
 If you run into the CMake error `file INSTALL cannot set modification time on ...` when installing files it is likely that an anti virus software or Windows Defender are interfering with the build. E.g. for Windows Defender you can list the workspace location to be excluded to prevent it from scanning those files.
 
+### 260 Character Path Limit
+
+```
+The input line is too long.
+The syntax of the command is incorrect.
+```
+
+You may see path length limit errors when building your own libraries, or maybe even in this guide as ROS2 matures.
+
+Run `regedit.exe`, navigate to `Computer\HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FileSystem`, and set `LongPathsEnabled` to 0x00000001 (1).
+
+Hit the windows key and type `Edit Group Policy`. Navigate to Local Computer Policy > Computer Configuration > Administrative Templates > System > Filesystem. Right click `Enable Win32 long paths`, click Edit. In the dialog, select Enabled and click OK.
+
+Close and open your terminal to reset the environment and try building again.
+
 ## Extra stuff for Debug mode
 
 If you want to be able to run all the tests in Debug mode, you'll need to install a few more things:
