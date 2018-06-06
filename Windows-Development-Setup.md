@@ -271,7 +271,7 @@ The source distribution of ROS 2 includes FastRTPS, so it will always build unle
 
 #### Adlink OpenSplice
 
-If you would like to also build against OpenSplice, you will need to first download the latest version of [OpenSplice 6.7.171127](https://github.com/ADLINK-IST/opensplice/releases/tag/OSPL_V6_7_171127OSS_RELEASE) (we require at least version 6.7.170912).
+If you would like to also build against OpenSplice, you will need to first download the latest version of [OpenSplice 6.7.180404](https://github.com/ADLINK-IST/opensplice/releases/tag/OSPL_V6_7_180404OSS_RELEASE%2BVS2017%2Bubuntu1804).
 Then run something like the following command before building ROS 2, to set up the OpenSplice environment:
 
 ```
