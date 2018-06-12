@@ -75,6 +75,20 @@ ros2 service call /config_logger logging_demo/ConfigLogger "{logger_name: '', le
 ```
 You should see debug output from any previously unset loggers in the process start to appear, including from the ROS 2 core.
 
+### Logger level configuration: command line
+
+As of the Bouncy ROS 2 release, the severity level for loggers that have not had their severity set explicitly can be configured from the command line.
+Restart the demo including the following command line argument:
+
+```
+ros2 run logging_demo logging_demo_main __log_level:=debug
+```
+
+This configures the default severity for any unset logger to the debug severity level.
+You should see debug output from loggers from the demo itself and from the ROS 2 core.
+
+The ability to configure specific loggers from the command line is forthcoming.
+
 ## Console output formatting
 
 If you would like more or less verbose formatting, you can use [the `RCUTILS_CONSOLE_OUTPUT_FORMAT` environment variable](Logging#console-output-configuration).
