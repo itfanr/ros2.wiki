@@ -29,7 +29,7 @@ You need the following things installed to build ROS 2:
 
 1. Use `brew` to install more stuff:
 
-        brew install python3 wget cmake cppcheck tinyxml eigen pcre
+        brew install python3 wget cmake cppcheck tinyxml eigen pcre poco
 
         # install dependencies for Fast-RTPS if you are using it
         brew install asio tinyxml2
