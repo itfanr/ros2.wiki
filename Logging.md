@@ -37,6 +37,19 @@ In Python:
 
 ## Logger configuration
 
+### Command line configuration of the default severity level
+
+As of the Bouncy ROS 2 release, the default severity level for loggers can be configured from the command line with the following, for example (the level string is not case sensitive):
+
+```
+ros2 run demo_nodes_cpp listener __log_level:=debug
+```
+
+This will affect all loggers that have not explicitly been configured to use a particular severity level.
+Configuration of specific loggers from the command line is forthcoming.
+
+### Programmatic configuration of individual loggers
+
 Logger configuration is still under development.
 For now, the severity level of individual loggers can be configured programmatically with, e.g.:
 
