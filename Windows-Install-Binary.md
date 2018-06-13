@@ -106,7 +106,7 @@ Please replace `<PATH\TO\DOWNLOADS>` with the folder you downloaded the packages
 You must also install some python dependencies for command-line tools:
 
 ```
-python -m pip install -U empy pyparsing pyyaml setuptools
+python -m pip install -U catkin_pkg empy pyparsing pyyaml setuptools
 ```
  
 ## Downloading ROS 2
