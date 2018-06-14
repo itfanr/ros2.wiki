@@ -26,7 +26,7 @@ You need the following things installed before installing ROS 2.
         brew install asio tinyxml2
 
         # install dependencies for robot state publisher
-        brew install tinyxml eigen pcre
+        brew install tinyxml eigen pcre poco
 
         # OpenCV isn't a dependency of ROS 2, but it is used by some demos.
         brew install opencv
