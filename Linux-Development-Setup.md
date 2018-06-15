@@ -44,6 +44,8 @@ sudo -H python3 -m pip install argcomplete
 sudo -H python3 -m pip install flake8 flake8-blind-except flake8-builtins flake8-class-newline flake8-comprehensions flake8-deprecated flake8-docstrings flake8-import-order flake8-quotes pytest pytest-cov pytest-runner
 # dependencies for FastRTPS
 sudo apt-get install libasio-dev libtinyxml2-dev
+# dependencies for RViz
+sudo apt-get install libcurl4-openssl-dev libqt5core5a libqt5gui5 libqt5opengl5 libqt5widgets5 libxaw7-dev libgles2-mesa-dev libglu1-mesa-dev qtbase5-dev
 ```
 
 If you are compiling **beta-1 or older** you also need to install boost for Fast-RTPS
@@ -58,10 +60,6 @@ Keeping these because we can't remember if they were required for Jessie or for 
 sudo apt-get install libbz2-dev libreadline-dev libsqlite3-dev
 ```
 -->
-```
-# dependencies for RViz
-sudo apt-get install libcurl4-openssl-dev libqt5core5a libqt5gui5 libqt5opengl5 libqt5widgets5 libxaw7-dev libgles2-mesa-dev libglu1-mesa-dev qtbase5-dev
-```
 
 ### Get ROS 2.0 code
 
