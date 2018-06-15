@@ -36,7 +36,7 @@ mv linux-4.9.84 linux-4.9.84-rt62
 download rt_preempt patch with
 
 ```
-wget http://cdn.kernel.org/pub/linux/kernel/projects/rt/4.9/patch-4.9.84-rt62.patch.gz
+wget ftp.ntu.edu.tw/linux/kernel/projects/rt/4.9/older/patch-4.9.84-rt62.patch.gz
 ```
 
 unpack it with
