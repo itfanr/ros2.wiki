@@ -88,10 +88,10 @@ Detailed instructions for installing other DDS vendors are provided in the "Alte
 
 **Note**: if you are trying to build the ROS 1 <-> ROS 2 bridge, follow instead these [modified instructions](https://github.com/ros2/ros1_bridge/blob/master/README.md#build-the-bridge-from-source).
 
-Run the `ament` tool to build everything (more on using `ament` in [[this tutorial|Colcon-Tutorial]]):
+Run the `colcon` tool to build everything (more on using `colcon` in [[this tutorial|Colcon-Tutorial]]):
 
     cd ~/ros2_ws/
-    src/ament/ament_tools/scripts/ament.py build --build-tests --symlink-install
+    colcon build --symlink-install
 
 ## Try some examples
 
