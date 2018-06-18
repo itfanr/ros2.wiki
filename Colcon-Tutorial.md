@@ -3,35 +3,36 @@
 This will provide you with a quick summary of how to get up and running using `colcon` and a ROS workspace.
 It will be a practical tutorial and is not designed to replace the core documentation.
 
-ROS 2 releases before Bouncy were using `ament_tools` describe in the [[ament tutorial|Ament-Tutorial]].
+ROS 2 releases before Bouncy were using `ament_tools` described in the [[ament tutorial|Ament-Tutorial]].
 
 ## Background
 
 colcon is an iteration on the ROS build tools catkin_make, catkin_make_isolated, catkin_tools and ament_tools.
 For more information on the design of colcon see [this document](http://design.ros2.org/articles/build_tool.html).
 
-The source can be found in the [colcon GitHub organization](https://github.com/colcon).
+The source code can be found in the [colcon GitHub organization](https://github.com/colcon).
 
 ## Prerequisites
 
 ## Development Environment
 
-Make sure that you have setup your development environment according to the building-from-source [[instruction|Installation]].
+Make sure that you have setup your development environment according to the building-from-source [[instructions|Installation]].
 
 ## Basics
 
 A ROS workspace is a directory with a particular structure.
 Commonly there is a `src` subdirectory.
-Inside that subdirectory is where the source code will be located.
+Inside that subdirectory is where the source code of ROS packages will be located.
 Typically the directory starts otherwise empty.
 
 colcon does out of source builds.
-By default it will create the following directories as peers of the `src` directory.
-The `build` directory will be where intermediate files are stored.
+By default it will create the following directories as peers of the `src` directory:
+
+- The `build` directory will be where intermediate files are stored.
 For each package a subfolder will be created in which e.g. CMake is being invoked.
-The `install` directory is where each package will be installed to.
+- The `install` directory is where each package will be installed to.
 By default each package will be installed into a separate subdirectory.
-The `log` directory contains various logging information about each colcon invocation.
+- The `log` directory contains various logging information about each colcon invocation.
 
 NB: Compared to catkin there is no `devel` directory.
 
@@ -55,7 +56,7 @@ This is the directory structure of `~/ros2_ws` that you can expect at this point
 
 ## Add some sources
 
-To start off we need to setup an underlay without any of ROS2 installed.
+To start off we need to setup an underlay workspace without any of ROS 2 installed.
 
 ```bash
 wget https://raw.githubusercontent.com/ros2/ros2/master/ros2.repos
@@ -94,7 +95,7 @@ This is the directory structure of `~/ros2_ws` that you can expect after adding 
 
 ## Run the build
 
-Since there is no `devel` space in ament_cmake and it requires installing each package it supports the option `--symlink-install`.
+Since there is intentionally no `devel` space in colcon and it requires installing each package, it supports the option `--symlink-install`.
 This allows the installed files to be changed by changing the files in the `source` space (e.g. Python files or other not compiled resourced) for faster iteration.
 
 ```bash
@@ -150,7 +151,7 @@ You can create your own package inside the `src` directory however it is recomme
 
 ## Create an overlay
 
-Lets make a new overlay directory `~/ros2_overlay_ws`.
+Let's make a new overlay directory `~/ros2_overlay_ws`.
 
 ```bash
 mkdir -p ~/ros2_overlay_ws/src
@@ -175,7 +176,7 @@ cd ~/ros2_overlay_ws
 colcon build --cmake-args -DCMAKE_BUILD_TYPE=Debug
 ```
 
-Now this overlay is on top of the existing overlay so you'll find that `which talker` currently refers to the one from the underlay.
+This overlay has not yet been setup to be on top of the existing underlay so you'll still find that `which talker` currently refers to the one from the underlay.
 
 If you source `~/ros2_overlay_ws/install/local_setup.bash` it will change to refer to talker in the overlay.
 
@@ -196,11 +197,16 @@ A package such as [`demo_nodes_cpp`](https://github.com/ros2/demos/tree/master/d
 
 ## Tips
 
-- If you do not want to build a specific package place an empty file named `AMENT_IGNORE` in the directory and it will not be indexed.
+- If you do not want to build a specific package place an empty file named `COLCON_IGNORE` in the directory and it will not be indexed.
 
 - If you want to avoid configuring and building tests in CMake packages you can pass: `--cmake-args -DBUILD_TESTING=0`.
 
 - If you want to run a single particular test from a package:
 ```
 colcon test --packages-select YOUR_PKG_NAME --ctest-args -R YOUR_TEST_IN_PKG
+```
+
+- "Catch all" options like --cmake-args should be placed after other options, or delimited with '--':
+```
+colcon build --cmake-args -DBUILD_TESTING=0 -- --packages-select YOUR_PKG_NAME
 ```
