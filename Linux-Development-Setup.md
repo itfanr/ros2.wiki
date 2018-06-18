@@ -106,33 +106,32 @@ More info on working with a ROS workspace can be found in [this tutorial](Colcon
 
 ```
 cd ~/ros2_ws/
-src/ament/ament_tools/scripts/ament.py build --build-tests --symlink-install
+colcon build --symlink-install
 ```
 
 Note: if you are having trouble compiling all examples and this is preventing you from completing a successful build, you can use `AMENT_IGNORE` in the same manner as [`CATKIN_IGNORE`](https://github.com/ros-infrastructure/rep/blob/master/rep-0128.rst) to ignore the subtree or remove the folder from the workspace.
 Take for instance: you would like to avoid installing the large OpenCV library.
 Well then simply `$ touch AMENT_IGNORE` in the `cam2image` demo directory to leave it out of the build process.
 
-Optionally build all packages in isolation:
+Optionally install all packages into a combined directory (rather than each package in a separate subdirectory).
+On Windows due to limitations of the length of environment variables you should use this option when building workspaces with many (~ >> 100 packages).
 
 ```
-src/ament/ament_tools/scripts/ament.py build --build-tests --symlink-install --isolated
+colcon build --build-tests --symlink-install --merge-install
 ```
 
-Afterwards source the `local_setup.*` from the `install` / `install_isolated` folder.
+Afterwards source the `local_setup.*` from the `install` folder.
 
 ### Try some examples
 
 In one terminal, source the setup file and then run a `talker`:
 ```
 . ~/ros2_ws/install/local_setup.bash
-# . ~/ros2_ws/install_isolated/local_setup.bash  # if you built in isolation, use this instead of the above line
 ros2 run demo_nodes_cpp talker
 ```
 In another terminal source the setup file and then run a `listener`:
 ```
 . ~/ros2_ws/install/local_setup.bash
-# . ~/ros2_ws/install_isolated/local_setup.bash  # if you built in isolation, use this instead of the above line
 ros2 run demo_nodes_py listener
 ```
 You should see the `talker` saying that it's `Publishing` messages and the `listener` saying `I heard` those messages.
@@ -234,7 +233,7 @@ To configure CMake to detect and use Clang:
 sudo apt-get install clang
 export CC=clang
 export CXX=clang++
-ament build --force-cmake-config
+colcon build --cmake-force-configure
 ```
 
 TODO: using ThreadSanitizer, MemorySanitizer
