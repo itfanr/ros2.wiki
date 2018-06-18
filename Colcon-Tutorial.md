@@ -95,7 +95,7 @@ This is the directory structure of `~/ros2_ws` that you can expect after adding 
 
 ## Run the build
 
-Since there is intentionally no `devel` space in colcon and it requires installing each package, it supports the option `--symlink-install`.
+Since build types such as `ament_cmake` do not support the concept of the `devel` space and require the package to be installed, colcon supports the option `--symlink-install`.
 This allows the installed files to be changed by changing the files in the `source` space (e.g. Python files or other not compiled resourced) for faster iteration.
 
 ```bash
