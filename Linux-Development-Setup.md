@@ -43,6 +43,8 @@ sudo apt install clang-format pydocstyle pyflakes python3-coverage python3-mock 
 sudo -H python3 -m pip install argcomplete
 # additional testing dependencies from pip (because not available on ubuntu 16.04)
 sudo -H python3 -m pip install flake8 flake8-blind-except flake8-builtins flake8-class-newline flake8-comprehensions flake8-deprecated flake8-docstrings flake8-import-order flake8-quotes pytest pytest-cov pytest-runner
+# additional pytest plugins unavailable from Debian
+sudo -H python3 -m pip install pytest-repeat pytest-rerunfailures
 # dependencies for FastRTPS
 sudo apt install libasio-dev libtinyxml2-dev
 # dependencies for RViz
