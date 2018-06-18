@@ -15,7 +15,6 @@ Note: Ardent and beta versions supported Ubuntu Xenial Xerus 16.04.
 1. Install runtime dependencies and wget:
 
         sudo apt-get update && sudo apt-get install -q -y \
-
             libopencv-core3.2 \
             libopencv-imgproc3.2 \
             libopencv-highgui3.2 \
