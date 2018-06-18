@@ -144,13 +144,13 @@ Next install the latest version of `setuptools` and `pip`:
 Then you can continue installing other Python dependencies:
 
 ```
-> pip install catkin_pkg EmPy pyparsing pyyaml
+> pip install catkin_pkg colcon-common-extensions EmPy pyparsing pyyaml
 ```
 
 Next install testing tools like `Nose` and others:
 
 ```
-> pip install nose coverage mock pytest pytest-cov pytest-runner
+> pip install nose coverage mock
 ```
 
 Next install linters and checkers like `flake8` and others:
