@@ -205,8 +205,3 @@ A package such as [`demo_nodes_cpp`](https://github.com/ros2/demos/tree/master/d
 ```
 colcon test --packages-select YOUR_PKG_NAME --ctest-args -R YOUR_TEST_IN_PKG
 ```
-
-- "Catch all" options like --cmake-args should be placed after other options, or delimited with '--':
-```
-colcon build --cmake-args -DBUILD_TESTING=0 -- --packages-select YOUR_PKG_NAME
-```
