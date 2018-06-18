@@ -94,7 +94,10 @@ The ability to configure specific loggers from the command line is forthcoming.
 If you would like more or less verbose formatting, you can use [the `RCUTILS_CONSOLE_OUTPUT_FORMAT` environment variable](Logging#console-output-configuration).
 For example, to additionally get the timestamp and location of the log calls, stop the demo and restart it with the environment variable set:
 ```
-RCUTILS_CONSOLE_OUTPUT_FORMAT="[{severity} {time}] [{name}]: {message} ({function_name}() at {file_name}:{line_number})" ros2 run logging_demo logging_demo_main
+export RCUTILS_CONSOLE_OUTPUT_FORMAT="[{severity} {time}] [{name}]: {message} ({function_name}() at {file_name}:{line_number})"
+# Or, on Windows:
+# set "RCUTILS_CONSOLE_OUTPUT_FORMAT=[{severity} {time}] [{name}]: {message} ({function_name}() at {file_name}:{line_number})"
+ros2 run logging_demo logging_demo_main
 ```
 
 You should see the timestamp in seconds and the function name, filename and line number additionally printed with each message.
