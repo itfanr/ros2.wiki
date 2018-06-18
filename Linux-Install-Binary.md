@@ -2,34 +2,40 @@
 
 This page explains how to install ROS 2 on Linux from a pre-built binary package.
 
-As of Beta 2 there are also [[Debian packages|Linux-Install-Debians]] for Ubuntu Xenial available.
+As of Beta 2 there are also [[Debian packages|Linux-Install-Debians]] available.
 
 ## System Requirements
 
-We support Ubuntu Linux Xenial Xerus 16.04 on 64-bit x86 and 64-bit ARM.
+We support Ubuntu Linux Bionic Beaver 18.04 on 64-bit x86 and 64-bit ARM.
 
-Note: alpha versions 6 and earlier supported Ubuntu Trusty Tahr 14.04.
+Note: Ardent and beta versions supported Ubuntu Xenial Xerus 16.04.
 
 ## Installing prerequisites
 
 1. Install runtime dependencies and wget:
 
         sudo apt-get update && sudo apt-get install -q -y \
-            libopencv-core2.4v5 \
-            libhighgui2.4 \
-            libopencv-imgproc2.4v5 \
+
+            libopencv-core3.2 \
+            libopencv-imgproc3.2 \
+            libopencv-highgui3.2 \
             libasio-dev \
             libeigen3-dev \
-            libtinyxml-dev \
-            libtinyxml2-dev \
-            libcurl4-openssl-dev \
+            libtinyxml2.6.2v5 \
+            libtinyxml2-6 \
+            libcurl4 \
+            libfreetype6 \
+            libgles2-mesa-dev \
+            libglu1-mesa-dev \
             libqt5core5a \
             libqt5gui5 \
             libqt5opengl5 \
             libqt5widgets5 \
-            libxaw7-dev \
-            libgles2-mesa-dev \
-            libglu1-mesa-dev \
+            libssl1.1 \
+            libx11-dev \
+            libxaw7 \
+            openssl \
+            python3-argcomplete \
             python3-catkin-pkg-modules \
             python3-empy \
             python3-pip \
@@ -37,15 +43,6 @@ Note: alpha versions 6 and earlier supported Ubuntu Trusty Tahr 14.04.
             python3-setuptools \
             python3-yaml \
             wget
-
-1.  If you are installing beta-1 or older, you also need boost:
-
-        sudo apt-get update && sudo apt-get install -q -y \
-            libboost-thread-dev
-
-1.  Install argcomplete from pip for argument completion.  Note that the version available through apt-get in Ubuntu 16.04 (Xenial) will not work due to a bug in argcomplete:
-
-        sudo pip3 install argcomplete
 
 1. *Optional*: if you want to use the ROS 1<->2 bridge, then you must also install ROS 1.
   Follow the normal install instructions: http://wiki.ros.org/kinetic/Installation/Ubuntu
