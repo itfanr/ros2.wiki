@@ -302,16 +302,10 @@ FastRTPS is bundled with the ROS 2 source and will always be built unless you pu
 To build the `\dev\ros2` folder tree:
 
 ```
-> python src\ament\ament_tools\scripts\ament.py build
+> colcon build
 ```
 
-You can additionally build the tests by adding the `--build-tests` option:
-
-```
-> python src\ament\ament_tools\scripts\ament.py build --build-tests
-```
-
-Note, if you are doing a debug build use `python_d` instead of `python`.
+Note, if you are doing a debug build use `python_d path\to\colcon_executable` `colcon`.
 See: https://github.com/ros2/ros2/wiki/Windows-Development-Setup#extra-stuff-for-debug-mode for more info on running Python code in debug builds on Windows.
 
 ### Testing and Running
@@ -321,13 +315,13 @@ Note that the first time you run any executable you will have to allow access to
 You can run the tests using this command:
 
 ```
-> python src\ament\ament_tools\scripts\ament.py test
+> colcon test
 ```
 
 Afterwards you can get a summary of the tests using this command:
 
 ```
-> python src\ament\ament_tools\scripts\ament.py test_results
+> colcon test-result
 ```
 
 To run the examples, first open a clean new `cmd.exe` and set up the workspace.
@@ -429,10 +423,10 @@ If you want to be able to run all the tests in Debug mode, you'll need to instal
 > import _ctypes
 ```
 
-* To create executables python scripts(.exe), python_d should be used to invoke ament_tools
+* To create executables python scripts(.exe), python_d should be used to invoke colcon
 
 ```
-> python_d src\ament\ament_tools\scripts\ament.py build 
+> python_d path\to\colcon_executable build
 ```
 
 * Hooray, you're done!
