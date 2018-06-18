@@ -112,9 +112,9 @@ cd ~/ros2_ws/
 colcon build --symlink-install
 ```
 
-Note: if you are having trouble compiling all examples and this is preventing you from completing a successful build, you can use `AMENT_IGNORE` in the same manner as [`CATKIN_IGNORE`](https://github.com/ros-infrastructure/rep/blob/master/rep-0128.rst) to ignore the subtree or remove the folder from the workspace.
+Note: if you are having trouble compiling all examples and this is preventing you from completing a successful build, you can use `COLCON_IGNORE` in the same manner as [`CATKIN_IGNORE`](https://github.com/ros-infrastructure/rep/blob/master/rep-0128.rst) to ignore the subtree or remove the folder from the workspace.
 Take for instance: you would like to avoid installing the large OpenCV library.
-Well then simply `$ touch AMENT_IGNORE` in the `cam2image` demo directory to leave it out of the build process.
+Well then simply `$ touch COLCON_IGNORE` in the `cam2image` demo directory to leave it out of the build process.
 
 Optionally install all packages into a combined directory (rather than each package in a separate subdirectory).
 On Windows due to limitations of the length of environment variables you should use this option when building workspaces with many (~ >> 100 packages).
@@ -250,7 +250,7 @@ If you experience an ICE when trying to compile on a memory constrained platform
 ### Out of memory
 
 The `ros1_bridge` in its current form requires 4Gb of free RAM to compile.
-If you don't have that amount of RAM available it's suggested to use `AMENT_IGNORE` in that folder and skip its compilation.
+If you don't have that amount of RAM available it's suggested to use `COLCON_IGNORE` in that folder and skip its compilation.
 
 ### Multiple Host Interference
 
