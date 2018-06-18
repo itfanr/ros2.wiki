@@ -102,7 +102,7 @@ sudo apt-get install libopensplice67  # from repo.ros2.org
 
 Note: to build the ROS 1 bridge, read the [ros1_bridge instructions](https://github.com/ros2/ros1_bridge/blob/master/README.md#build-the-bridge-from-source).
 
-More info on working with a ROS workspace can be found in [this tutorial](Ament-Tutorial).
+More info on working with a ROS workspace can be found in [this tutorial](Colcon-Tutorial).
 
 ```
 cd ~/ros2_ws/

@@ -39,4 +39,4 @@ Code contributions should be made via pull requests to [the appropriate ros2 rep
 
 We ask all contributors to follow the practices explained in [[the developer guide|Developer-Guide]].
 
-Please be sure to [run tests](https://github.com/ros2/ros2/wiki/Ament-Tutorial#run-the-tests) for your code changes because most packages have tests that check that the code complies with our style guidelines.
+Please be sure to [run tests](https://github.com/ros2/ros2/wiki/Colcon-Tutorial#run-the-tests) for your code changes because most packages have tests that check that the code complies with our style guidelines.

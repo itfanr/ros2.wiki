@@ -84,7 +84,7 @@ The usual workflow is (this list is a work in progress):
   - Please check out the [developer guide](https://github.com/ros2/ros2/wiki/Developer-Guide) for guidelines and best practices
 - Write tests
 - Enable and run linters
-- Run tests locally using ament test (see [ament tutorial](https://github.com/ros2/ros2/wiki/Ament-Tutorial))
+- Run tests locally using `colcon test` (see [colcon tutorial](https://github.com/ros2/ros2/wiki/Colcon-Tutorial))
 - Once everything builds locally without warnings and all tests are passing, run CI on your feature branch:
   - Go to ci.ros2.org
   - Log in (top right corner)
