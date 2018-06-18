@@ -32,32 +32,32 @@ sudo apt-key adv --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys 42
 Install GCC, G++ CMake, Python 3 EmPy package (custom packages which don't collide) and setuptools:
 
 ```
-sudo apt-get update
-sudo apt-get install git wget
-sudo apt-get install build-essential cppcheck cmake libopencv-dev python-empy python3-catkin-pkg-modules python3-dev python3-empy python3-nose python3-pip python3-pyparsing python3-setuptools python3-vcstool python3-yaml libtinyxml-dev libeigen3-dev libassimp-dev libpoco-dev
+sudo apt update
+sudo apt install git wget
+sudo apt install build-essential cppcheck cmake libopencv-dev python-empy python3-catkin-pkg-modules python3-dev python3-empy python3-nose python3-pip python3-pyparsing python3-setuptools python3-vcstool python3-yaml libtinyxml-dev libeigen3-dev libassimp-dev libpoco-dev
 # dependencies for testing
-sudo apt-get install clang-format pydocstyle pyflakes python3-coverage python3-mock python3-pep8 uncrustify
+sudo apt install clang-format pydocstyle pyflakes python3-coverage python3-mock python3-pep8 uncrustify
 # Install argcomplete for command-line tab completion from the ROS2 tools.
-# Install from pip rather than from apt-get because of a bug in the Ubuntu 16.04 version of argcomplete:
+# Install from pip rather than from apt because of a bug in the Ubuntu 16.04 version of argcomplete:
 sudo -H python3 -m pip install argcomplete
 # additional testing dependencies from pip (because not available on ubuntu 16.04)
 sudo -H python3 -m pip install flake8 flake8-blind-except flake8-builtins flake8-class-newline flake8-comprehensions flake8-deprecated flake8-docstrings flake8-import-order flake8-quotes pytest pytest-cov pytest-runner
 # dependencies for FastRTPS
-sudo apt-get install libasio-dev libtinyxml2-dev
+sudo apt install libasio-dev libtinyxml2-dev
 # dependencies for RViz
-sudo apt-get install libcurl4-openssl-dev libqt5core5a libqt5gui5 libqt5opengl5 libqt5widgets5 libxaw7-dev libgles2-mesa-dev libglu1-mesa-dev qtbase5-dev
+sudo apt install libcurl4-openssl-dev libqt5core5a libqt5gui5 libqt5opengl5 libqt5widgets5 libxaw7-dev libgles2-mesa-dev libglu1-mesa-dev qtbase5-dev
 ```
 
 If you are compiling **beta-1 or older** you also need to install boost for Fast-RTPS
 ```
-sudo apt-get install libboost-chrono-dev libboost-date-time-dev libboost-program-options-dev libboost-regex-dev libboost-system-dev libboost-thread-dev
+sudo apt install libboost-chrono-dev libboost-date-time-dev libboost-program-options-dev libboost-regex-dev libboost-system-dev libboost-thread-dev
 
 ```
 <!--
 Keeping these because we can't remember if they were required for Jessie or for another reason. Are very likely not needed at all
 ```
 # dependencies for turtlebot demo ?
-sudo apt-get install libbz2-dev libreadline-dev libsqlite3-dev
+sudo apt install libbz2-dev libreadline-dev libsqlite3-dev
 ```
 -->
 
@@ -94,8 +94,8 @@ On Linux you can use a Debian package built by OSRF.
 Set up the ROS 2 repository by following the [Setup Sources](https://github.com/ros2/ros2/wiki/Linux-Install-Debians#setup-sources) section of [this guide](https://github.com/ros2/ros2/wiki/Linux-Install-Debians#setup-sources).
 
 ```
-sudo apt-get update
-sudo apt-get install libopensplice67  # from repo.ros2.org
+sudo apt update
+sudo apt install libopensplice67  # from repo.ros2.org
 ```
 
 ### Build the code in the workspace
@@ -164,8 +164,8 @@ Choose one of the following options for PrismTech OpenSplice.
 ##### Debian packages built by OSRF (used in the default instruction sequence above)
 
 ```
-sudo apt-get update
-sudo apt-get install libopensplice67  # from repo.ros2.org
+sudo apt update
+sudo apt install libopensplice67  # from repo.ros2.org
 ```
 
 Add this to your `~/.bashrc`
@@ -203,7 +203,7 @@ export RTI_LICENSE_FILE=path/to/rti_license.dat
 You also need a Java runtime installed to run the RTI code generator:
 
 ```
-sudo apt-get install openjdk-7-jre
+sudo apt install openjdk-7-jre
 ```
 
 Finally, you can install the Connext 5.3 package for Linux provided by RTI from their [downloads page](https://www.rti.com/downloads).
@@ -230,7 +230,7 @@ Using a different compiler besides gcc to compile ROS 2 is easy. If you set the 
 To configure CMake to detect and use Clang:
 
 ```
-sudo apt-get install clang
+sudo apt install clang
 export CC=clang
 export CXX=clang++
 colcon build --cmake-force-configure

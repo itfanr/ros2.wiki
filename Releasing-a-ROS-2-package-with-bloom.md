@@ -1,5 +1,5 @@
 ## Introduction
-This page describes how to prepare a repository for release on the public ROS 2 buildfarm. After you've created a package, this is the next step towards getting your package in to the publicly-available Debian packages (i.e., you will be able to install the package via `apt-get`). This page includes the ROS 2-specific instructions that replace Part 2 of the [[Bloom release tutorial on the ROS Wiki|http://wiki.ros.org/bloom/Tutorials/FirstTimeRelease]].
+This page describes how to prepare a repository for release on the public ROS 2 buildfarm. After you've created a package, this is the next step towards getting your package in to the publicly-available Debian packages (i.e., you will be able to install the package via `apt`). This page includes the ROS 2-specific instructions that replace Part 2 of the [[Bloom release tutorial on the ROS Wiki|http://wiki.ros.org/bloom/Tutorials/FirstTimeRelease]].
 
 *Note: The release process for early ROS 2 releases primarily relied on the `git-bloom-release` subcommand rather than the full `bloom-release` workflow so there may be issues with it.*
 
@@ -27,7 +27,7 @@ Make a tag that matches the version number you just entered in your `package.xml
 ### Step 4: Ensure that you have the latest version of bloom and catkin_pkg
 See above version requirements. The following command should do the trick:
 ```
-sudo apt-get install python-catkin-pkg python-bloom
+sudo apt install python-catkin-pkg python-bloom
 ```
 
 ### Step 5: Setup ROS 2 Environment Variables

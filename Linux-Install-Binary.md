@@ -14,7 +14,7 @@ Note: Ardent and beta versions supported Ubuntu Xenial Xerus 16.04.
 
 1. Install runtime dependencies and wget:
 
-        sudo apt-get update && sudo apt-get install -q -y \
+        sudo apt update && sudo apt install -q -y \
             libopencv-core3.2 \
             libopencv-imgproc3.2 \
             libopencv-highgui3.2 \
@@ -50,7 +50,7 @@ Note: Ardent and beta versions supported Ubuntu Xenial Xerus 16.04.
 
         sudo apt-key adv --keyserver ha.pool.sks-keyservers.net --recv-keys D2486D2DD83DB69272AFE98867170598AF249743
         sudo bash -c 'echo "deb http://packages.osrfoundation.org/gazebo/ubuntu `lsb_release -cs` main" > /etc/apt/sources.list.d/gazebo-latest.list'
-        sudo apt-get update && sudo apt-get install -q -y \
+        sudo apt update && sudo apt install -q -y \
             libopensplice67
 
   To use OpenSplice you need to set the environment variable `RMW_IMPLEMENATION` accordingly (otherwise it will default to use FastRTPS):

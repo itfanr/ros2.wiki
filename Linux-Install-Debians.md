@@ -49,7 +49,7 @@ source /opt/ros/ardent/share/ros2cli/environment/ros2-argcomplete.bash
 
 ### (optional) Install argcomplete >= 0.8.5 on Ubuntu 16.04
 
-If you need to install `argcomplete` on Ubuntu 16.04 (Xenial), you'll need to use pip, because the version available through `apt-get` will not work due to a bug in that version of `argcomplete`:
+If you need to install `argcomplete` on Ubuntu 16.04 (Xenial), you'll need to use pip, because the version available through `apt` will not work due to a bug in that version of `argcomplete`:
 
 ```
 sudo apt install python3-pip

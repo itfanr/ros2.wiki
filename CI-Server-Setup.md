@@ -48,22 +48,22 @@ RewriteRule ^(.*)/packaging_windows_opensplice/(.*)$ $1/packaging_windows/$2 [R=
 ## Install stuff (needed on master and slaves)
 
 ```
-sudo apt-get update
-sudo apt-get install -y git
+sudo apt update
+sudo apt install -y git
 # Your java version will vary depending on your OS:
-#sudo apt-get install openjdk-7-jre-headless
-#sudo apt-get install openjdk-8-jre-headless
+#sudo apt install openjdk-7-jre-headless
+#sudo apt install openjdk-8-jre-headless
 # For ARM native servers, we need the tomcat native libs to support ssh-agent
 # (https://issues.jenkins-ci.org/browse/JENKINS-30746)
-#sudo apt-get install libtcnative-1
+#sudo apt install libtcnative-1
 # qemu and vcs are required for ARM builds
-sudo apt-get install -y qemu-user-static
+sudo apt install -y qemu-user-static
 sudo bash -c 'echo "deb http://repositories.ros.org/ubuntu/testing/ `lsb_release -cs` main" > /etc/apt/sources.list.d/ros-latest.list'
 sudo bash -c 'curl --silent http://repositories.ros.org/repos.key |sudo apt-key add -'
 # Or, on aarch64:
-#sudo apt-get install docker.io
-sudo apt-get update
-sudo apt-get install -y python-vcstool
+#sudo apt install docker.io
+sudo apt update
+sudo apt install -y python-vcstool
 curl -fsSL https://get.docker.com/ | sh
 sudo adduser --disabled-password jenkins
 sudo usermod -aG docker jenkins
@@ -144,7 +144,7 @@ git clone https://github.com/ros-infrastructure/ros_buildfarm.git
 I also install the `jenkinsapi` and `EmPy` Python packages:
 
 ```
-sudo apt-get install python3-pip
+sudo apt install python3-pip
 sudo -H python3 -m pip install -U pip
 sudo -H python3 -m pip install jenkinsapi EmPy
 ```
