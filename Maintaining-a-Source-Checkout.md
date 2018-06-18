@@ -104,14 +104,8 @@ vcs pull src
 ## Rebuild your workspace
 Now that the workspace is up to date with the latest sources, remove your previous install and rebuild your workspace with, for example:
 
-#### _Linux/OS X_
 ```
-src/ament/ament_tools/scripts/ament.py build --build-tests --symlink-install
-```
-
-#### _Windows_
-```
-python src\ament\ament_tools\scripts\ament.py build
+colcon build --symlink-install
 ```
 
 ## Inspecting your source checkout
