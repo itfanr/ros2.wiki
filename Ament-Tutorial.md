@@ -1,3 +1,5 @@
+**As of ROS 2 Bouncy the recommended build tool is `colcon` described in the [[colcon tutorial|Colcon-Tutorial]].**
+
 # Overview
 
 This will provide you with a quick summary of how to get up and running using an ament workspace.
