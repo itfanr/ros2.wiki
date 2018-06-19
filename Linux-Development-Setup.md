@@ -55,7 +55,7 @@ sudo apt install libasio-dev libtinyxml2-dev
 # dependencies for building poco from poco_vendor
 sudo apt install libexpat1-dev libpcre3-dev libsqlite3-dev zlib1g-dev
 # dependencies for RViz
-sudo apt install libcurl4-openssl-dev libqt5core5a libqt5gui5 libqt5opengl5 libqt5widgets5 libxaw7-dev libgles2-mesa-dev libglu1-mesa-dev qtbase5-dev libfreetyp6-dev libxrandr-dev
+sudo apt install libcurl4-openssl-dev libqt5core5a libqt5gui5 libqt5opengl5 libqt5widgets5 libxaw7-dev libgles2-mesa-dev libglu1-mesa-dev qtbase5-dev libfreetype6-dev libxrandr-dev
 ```
 
 If you are compiling **beta-1 or older** you also need to install boost for Fast-RTPS
