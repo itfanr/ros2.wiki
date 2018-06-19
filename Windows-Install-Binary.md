@@ -53,24 +53,34 @@ Ensure that the correct features will be installed:
 
 ![Summary](http://i.imgur.com/VxdbA7G.png)
 
-### Getting a DDS Vendor
+### Install additional DDS implementations (optional)
 
-The binary package bundles eProsima FastRTPS and Adlink OpenSplice as the middleware options.
-To use another DDS vendor, you will need to [build from source](Windows-Development-Setup).
+ROS 2 builds on top of DDS.
+It is compatible with multiple DDS or RTPS (the DDS wire protocol) vendors.
 
-#### eProsima FastRTPS & Boost (only for beta-1 and older releases)
-
-FastRTPS requires boost as a dependency. To install it, grab the appropriate installer from SourceForge [here](http://sourceforge.net/projects/boost/files/boost-binaries/1.61.0/). We test with [this](http://downloads.sourceforge.net/project/boost/boost-binaries/1.61.0/boost_1_61_0-msvc-14.0-64.exe) binary.
-
-The installer will install itself by default into `C:\local`. You will then need to add the following system environment variables for ROS to find the libraries.
-
-`PATH=C:\local\boost_1_61_0\lib64-msvc-14.0`
+The package you downloaded has been built with optional support for multiple vendors: eProsima FastRTPS, Adlink OpenSplice, and (as of ROS 2 Bouncy) RTI Connext as the middleware options.
+Run-time support for eProsima's Fast RTPS is included bundled by default.
+If you would like to use one of the other vendors you will need to install their software separately.
 
 #### Adlink OpenSplice
 
-If you want to use OpenSplice, you will need to [download the latest version](https://github.com/ADLINK-IST/opensplice/releases/tag/OSPL_V6_7_171127OSS_RELEASE) (we require at least version 6.7.170912).
+If you want to use OpenSplice, you will need to [download the latest version](https://github.com/ADLINK-IST/opensplice/releases) (for ROS 2 Bouncy we require at least version 6.7.180404OSS-HDE-x86_64.win-vs2017).
 For ROS 2 releases up to and including Ardent, extract it but do not do anything else at this point.
 For ROS 2 releases later than Ardent, set the `OSPL_HOME` environment variable to the unpacked directory that contains the `release.bat` script.
+
+#### RTI Connext
+
+To use RTI Connext (available as of ROS 2 Bouncy) you will need to have obtained a license from RTI.
+
+You can install the Windows package of Connext version 5.3.1 provided by RTI from their [downloads page](https://www.rti.com/downloads).
+
+After installing, run RTI launcher and point it to your license file.
+
+Set the `NDDSHOME` environment variable:
+
+```
+set "NDDSHOME=C:\Program Files\rti_connext_dds-5.3.1"
+```
 
 ### Install OpenCV
 
@@ -150,6 +160,7 @@ Start another command shell and run a `listener`:
 You should see the `talker` saying that it's `Publishing` messages and the `listener` saying `I heard` those messages.
 Hooray!
 
+If you have installed support for an optional vendor, see [this page](https://github.com/ros2/ros2/wiki/Working-with-multiple-RMW-implementations) for details on how to use that vendor.
 
 ### Troubleshooting
 * If at one point your example would not start because of missing dll's, please verify that all libraries from external dependencies such as OpenCV are located inside your `PATH` variable.
