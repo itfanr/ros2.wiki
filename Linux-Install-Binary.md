@@ -10,6 +10,10 @@ We support Ubuntu Linux Bionic Beaver 18.04 on 64-bit x86 and 64-bit ARM.
 
 Note: Ardent and beta versions supported Ubuntu Xenial Xerus 16.04.
 
+## Add the ROS apt repository
+
+See the [[development instructions|Linux-Development-Setup#add-the-ros-apt-repository]].
+
 ## Installing prerequisites
 
 1. Install runtime dependencies and wget:
