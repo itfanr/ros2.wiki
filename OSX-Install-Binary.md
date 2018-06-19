@@ -58,10 +58,40 @@ So that SIP doesn't prevent processes from inheriting dynamic linker environment
         cd ~/ros2_install
         tar xf ~/Downloads/ros2-package-osx-x86_64.tar.bz2
 
-- If you downloaded a package that includes support for OpenSplice, you will need to install OpenSplice as it is not included in the package itself.
+## Install additional DDS implementations (optional)
+
+ROS 2 builds on top of DDS.
+It is compatible with multiple DDS or RTPS (the DDS wire protocol) vendors.
+
+_For ROS 2 Bouncy and newer:_
+
+The package you downloaded has been built with _optional_ support for three vendors.
+Run-time support for eProsima's Fast RTPS is included bundled by default.
+If you would like to use one of the other vendors you will need to install their software separately.
+
+_For ROS 2 Ardent and older:_
+
+If you downloaded a package that includes support for OpenSplice, you must install OpenSplice as detailed below.
+
+### To enable OpenSplice support:
 Download the latest release from https://github.com/ADLINK-IST/opensplice/releases and unpack it.
 For ROS 2 releases up to and including Ardent, do not do anything else at this point.
 For ROS 2 releases later than Ardent, set the `OSPL_HOME` environment variable to the unpacked directory that contains the `release.com` script.
+
+### To enable Connext support:
+To use RTI Connext you will need to have obtained a license from RTI.
+
+You can install the OS X package of Connext version 5.3.1 provided by RTI from their [downloads page](https://www.rti.com/downloads).
+
+After installing, run RTI launcher and point it to your license file.
+
+Set the `NDDSHOME` environment variable:
+
+```
+export NDDSHOME=/Applications/rti_connext_dds-5.3.1/
+```
+
+You may need to increase shared memory resources following https://community.rti.com/kb/osx510.
 
 ## Set up the ROS 2 environment
 
@@ -89,5 +119,7 @@ _For Beta 1 releases and earlier, invoke the executables directly by calling "`t
 
 You should see the `talker` saying that it's `Publishing` messages and the `listener` saying `I heard` those messages.
 Hooray!
+
+If you have installed support for an optional vendor, see [this page](https://github.com/ros2/ros2/wiki/Working-with-multiple-RMW-implementations) for details on how to use that vendor.
 
 If you run into issues, see the troubleshooting section on the source installation page: https://github.com/ros2/ros2/wiki/OSX-Development-Setup#troubleshooting
