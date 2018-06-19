@@ -70,7 +70,14 @@ To use OpenSplice you can install a Debian package built by OSRF:
 
 ### RTI Connext
 
-To use RTI Connext you can install a Debian package built by OSRF.
+To use RTI Connext you will need to have obtained a license from RTI.
+Add the following line to your `.bashrc` file pointing to your copy of the license (and source it).
+
+```
+export RTI_LICENSE_FILE=path/to/rti_license.dat
+```
+
+You can install a Debian package of RTI Connext built by OSRF.
 You will need to accept a license from RTI.
 
         sudo apt-key adv --keyserver ha.pool.sks-keyservers.net --recv-keys D2486D2DD83DB69272AFE98867170598AF249743
