@@ -51,6 +51,9 @@ sudo -H python3 -m pip install flake8 flake8-blind-except flake8-builtins flake8
 sudo -H python3 -m pip install pytest-repeat pytest-rerunfailures
 # dependencies for FastRTPS
 sudo apt install libasio-dev libtinyxml2-dev
+# On Xenial you will need a newer version of poco provided by poco_vendor
+# dependencies for building poco from poco_vendor
+sudo apt install libexpat1-dev libpcre3-dev libsqlite3-dev zlib1g-dev
 # dependencies for RViz
 sudo apt install libcurl4-openssl-dev libqt5core5a libqt5gui5 libqt5opengl5 libqt5widgets5 libxaw7-dev libgles2-mesa-dev libglu1-mesa-dev qtbase5-dev
 ```
