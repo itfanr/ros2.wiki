@@ -1,7 +1,7 @@
 # Overview
 
 All ROS nodes take a set of arguments that allow various properties to be reconfigured.
-Examples include configuring the name/namespace of the node, topic/service names used and parameters on the node.
+Examples include configuring the name/namespace of the node, topic/service names used, and parameters on the node.
 
 ## Name remapping
 
@@ -42,7 +42,7 @@ For example, you can run the following:
 ros2 run demo_nodes_cpp talker __params:=demo_params.yaml
 ```
 
-And, although this node doesn't actually use the parameters that are set itself, other nodes will be able to retrieve their values:
+And, although this node doesn't actually use the parameters that are set itself, other nodes will be able to retrieve their values, e.g.:
 ```
 ros2 param list lidar_node
   driver1.bk_sensor_specs
@@ -56,3 +56,5 @@ ros2 param list lidar_node
   name
   ports
 ```
+
+[See here](https://github.com/ros2/rcl/tree/master/rcl_yaml_param_parser) for examples of the yaml file syntax.
