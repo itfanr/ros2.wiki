@@ -1,0 +1,58 @@
+# Overview
+
+All ROS nodes take a set of arguments that allow various properties to be reconfigured.
+Examples include configuring the name/namespace of the node, topic/service names used and parameters on the node.
+
+## Name remapping
+
+Names within a node (e.g. topics/services) can be remapped using the syntax `<old name>:=<new name>`.
+The name/namespace of the node itself can be remapped using `__node:=<new node name>` and `__ns:=<new node namespace>`.
+
+Note that these remappings are "static" remappings, in that they apply for the lifetime of the node.
+"Dynamic" remapping of names after nodes have been started is not yet supported.
+
+See [this design doc](http://design.ros2.org/articles/static_remapping.html) for more details on remapping arguments (not all functionality is available yet).
+
+### Example
+
+The following invocation will cause the `talker` node to be started under the node name `my_talker`, publishing on the topic named `my_topic` instead of the default of `chatter`.
+The namespace, which must start with a forward slash, is set to `/demo`, which means that topics are created in that namespace (`/demo/my_topic`), as opposed to globally (`/my_topic`).
+```
+ros2 run demo_nodes_cpp talker __ns:=/demo __node:=my_talker chatter:=my_topic
+```
+
+#### Passing remapping arguments to specific nodes
+
+If multiple nodes are being run within a single process (e.g. using [[Composition]]), remapping arguments can be passed to a specific node using its name as a prefix.
+For example, the following will pass the remapping arguments to the specified nodes:
+
+```
+ros2 run composition manual_composition talker:__node:=my_talker listener:__node:=my_listener
+```
+
+## Logger configuration
+
+See [the logging page](https://github.com/ros2/ros2/wiki/Logging#command-line-configuration-of-the-default-severity-level).
+
+## Parameters
+
+Setting parameters from the command-line is currently supported in the form of yaml files.
+For example, you can run the following:
+```
+ros2 run demo_nodes_cpp talker __params:=demo_params.yaml
+```
+
+And, although this node doesn't actually use the parameters that are set itself, other nodes will be able to retrieve their values:
+```
+ros2 param list lidar_node
+  driver1.bk_sensor_specs
+  driver1.dx
+  driver1.dy
+  driver1.fr_sensor_specs
+  driver2.dx
+  driver2.dy
+  id
+  is_front
+  name
+  ports
+```
