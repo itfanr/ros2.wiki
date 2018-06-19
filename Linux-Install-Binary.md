@@ -50,16 +50,32 @@ See the [[development instructions|Linux-Development-Setup#add-the-ros-apt-repos
 1. *Optional*: if you want to use the ROS 1<->2 bridge, then you must also install ROS 1.
   Follow the normal install instructions: http://wiki.ros.org/kinetic/Installation/Ubuntu
 
-1. *Optional*: install a Debian package of PrismTech OpenSplice built by OSRF:
+## Install additional DDS implementations (optional)
+
+ROS 2 builds on top of DDS.
+It is compatible with multiple DDS or RTPS (the DDS wire protocol) vendors.
+
+The package you downloaded has been built with optional support for multiple vendors: eProsima FastRTPS, Adlink OpenSplice, and (as of ROS 2 Bouncy) RTI Connext as the middleware options.
+Run-time support for eProsima's Fast RTPS is included bundled by default.
+If you would like to use one of the other vendors you will need to install their software separately.
+
+### Adlink OpenSplice
+
+To use OpenSplice you can install a Debian package built by OSRF:
 
         sudo apt-key adv --keyserver ha.pool.sks-keyservers.net --recv-keys D2486D2DD83DB69272AFE98867170598AF249743
         sudo bash -c 'echo "deb http://packages.osrfoundation.org/gazebo/ubuntu `lsb_release -cs` main" > /etc/apt/sources.list.d/gazebo-latest.list'
         sudo apt update && sudo apt install -q -y \
             libopensplice67
 
-  To use OpenSplice you need to set the environment variable `RMW_IMPLEMENATION` accordingly (otherwise it will default to use FastRTPS):
+### RTI Connext
 
-        export RMW_IMPLEMENATION=rmw_opensplice_cpp
+To use RTI Connext you can install a Debian package built by OSRF:
+
+        sudo apt-key adv --keyserver ha.pool.sks-keyservers.net --recv-keys D2486D2DD83DB69272AFE98867170598AF249743
+        sudo bash -c 'echo "deb http://packages.osrfoundation.org/gazebo/ubuntu `lsb_release -cs` main" > /etc/apt/sources.list.d/gazebo-latest.list'
+        sudo apt update && sudo apt install -q -y \
+            rti-connext-dds-5.3.1
 
 ## Downloading ROS 2
 
@@ -84,6 +100,8 @@ In another terminal source the setup file and then run a `listener`:
     ros2 run demo_nodes_cpp listener
 You should see the `talker` saying that it's `Publishing` messages and the `listener` saying `I heard` those messages.
 Hooray!
+
+If you have installed support for an optional vendor, see [this page](https://github.com/ros2/ros2/wiki/Working-with-multiple-RMW-implementations) for details on how to use that vendor.
 
 See the [demos](Tutorials) for other things to try, including how to [run the talker-listener example in Python](Python-Programming).
 
