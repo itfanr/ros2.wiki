@@ -3,6 +3,8 @@
 All ROS nodes take a set of arguments that allow various properties to be reconfigured.
 Examples include configuring the name/namespace of the node, topic/service names used, and parameters on the node.
 
+_Note: all features on this page are only available as of the ROS 2 Bouncy release._
+
 ## Name remapping
 
 Names within a node (e.g. topics/services) can be remapped using the syntax `<old name>:=<new name>`.
