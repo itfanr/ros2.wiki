@@ -14,7 +14,7 @@ sudo update-locale LC_ALL=en_US.UTF-8 LANG=en_US.UTF-8
 export LANG=en_US.UTF-8
 ```
 
-## How to setup the development environment?
+## Add the ROS apt repository
 
 First make sure you have the ROS apt repositories added to your system, if not:
 
@@ -28,6 +28,8 @@ If you can not download key from keyserver, try again using below command.
 ```
 sudo apt-key adv --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys 421C365BD9FF1F717815A3895523BAEEB01FA116
 ```
+
+## How to setup the development environment?
 
 Install GCC, G++ CMake, Python 3 EmPy package (custom packages which don't collide) and setuptools:
 
