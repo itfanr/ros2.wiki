@@ -201,7 +201,7 @@ export PTECH_LICENSE_FILE=path/to/prismtech.lic
 
 If you build OpenSplice from source, be sure to remember to following the INSTALL.txt instructions and manually replace the @@INSTALLDIR@@ placeholder in the OpenSplice install/HDE/x86_64.linux/release.com
 
-#### RTI Connext (version 5.3)
+#### RTI Connext (version 5.3.1)
 
 To use RTI Connext you will need to have obtained a license from RTI.
 Add the following line to your `.bashrc` file pointing to your copy of the license.
@@ -210,23 +210,39 @@ Add the following line to your `.bashrc` file pointing to your copy of the licen
 export RTI_LICENSE_FILE=path/to/rti_license.dat
 ```
 
-You also need a Java runtime installed to run the RTI code generator:
+#### Debian packages built by OSRF
+
+You can install a Debian package of RTI Connext built by OSRF.
+You will need to accept a license from RTI.
+
+Set up the ROS 2 repository by following the Setup Sources section of [this guide](https://github.com/ros2/ros2/wiki/Linux-Install-Debians#setup-sources).
 
 ```
-sudo apt install openjdk-7-jre
+sudo apt update && sudo apt install -q -y \
+    rti-connext-dds-5.3.1  # from repo.ros2.org
 ```
-
-Finally, you can install the Connext 5.3 package for Linux provided by RTI from their [downloads page](https://www.rti.com/downloads).
-
-After downloading, use `chmod +x` on the `.run` executable and then execute it.
-Note that if you're installing to a system directory use `sudo` as well.
-
-The default location is `~/rti_connext_dds-5.3.0`
 
 Source the setup file to set the `NDDSHOME` environment variable.
 
 ```
-source ~/rti_connext_dds-5.3.0/resource/scripts/rtisetenv_x64Linux3gcc4.8.2.bash
+source /opt/rti.com/rti_connext_dds-5.3.1/resource/scripts/rtisetenv_x64Linux3gcc5.4.0.bash 
+```
+
+Now you can build as normal and support for RTI will be built as well.
+
+##### Official binary packages from RTI
+
+You can install the Connext 5.3.1 package for Linux provided by RTI from their [downloads page](https://www.rti.com/downloads).
+
+After downloading, use `chmod +x` on the `.run` executable and then execute it.
+Note that if you're installing to a system directory use `sudo` as well.
+
+The default location is `~/rti_connext_dds-5.3.1`
+
+Source the setup file to set the `NDDSHOME` environment variable.
+
+```
+source ~/rti_connext_dds-5.3.1/resource/scripts/rtisetenv_x64Linux3gcc5.4.0.bash
 ```
 
 Now you can build as normal and support for RTI will be built as well.
