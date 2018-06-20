@@ -49,8 +49,8 @@ some packages.
 
 **Problem**
 
-Acknowledged data transmission mechanisms prevent from beeing able to provide
-up to data packages.
+Acknowledged data transmission mechanisms prevent from being able to provide
+up to date packages.
 
 **Solution**
 
