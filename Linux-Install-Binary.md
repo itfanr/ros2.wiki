@@ -61,10 +61,9 @@ If you would like to use one of the other vendors you will need to install their
 
 ### Adlink OpenSplice
 
-To use OpenSplice you can install a Debian package built by OSRF:
+To use OpenSplice you can install a Debian package built by OSRF.
+Set up the ROS 2 repository by following the Setup Sources section of [this guide](https://github.com/ros2/ros2/wiki/Linux-Install-Debians#setup-sources), and then install it with:
 
-        sudo apt-key adv --keyserver ha.pool.sks-keyservers.net --recv-keys D2486D2DD83DB69272AFE98867170598AF249743
-        sudo bash -c 'echo "deb http://packages.osrfoundation.org/gazebo/ubuntu `lsb_release -cs` main" > /etc/apt/sources.list.d/gazebo-latest.list'
         sudo apt update && sudo apt install -q -y \
             libopensplice67
 
@@ -80,8 +79,8 @@ export RTI_LICENSE_FILE=path/to/rti_license.dat
 You can install a Debian package of RTI Connext built by OSRF.
 You will need to accept a license from RTI.
 
-        sudo apt-key adv --keyserver ha.pool.sks-keyservers.net --recv-keys D2486D2DD83DB69272AFE98867170598AF249743
-        sudo bash -c 'echo "deb http://packages.osrfoundation.org/gazebo/ubuntu `lsb_release -cs` main" > /etc/apt/sources.list.d/gazebo-latest.list'
+Set up the ROS 2 repository by following the Setup Sources section of [this guide](https://github.com/ros2/ros2/wiki/Linux-Install-Debians#setup-sources), and then install the package with:
+
         sudo apt update && sudo apt install -q -y \
             rti-connext-dds-5.3.1
 
