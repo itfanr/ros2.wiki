@@ -1,0 +1,49 @@
+### ROS 2 Bouncy Bolson (codename 'bouncy'; June 2018)
+
+**This page is in progress - Bouncy has not been released yet.**
+
+Welcome to the latest release of ROS 2 software named *Bouncy Bolson*!
+
+### Supported Platforms
+
+This version of ROS 2 is supported on four platforms (see [REP 2000](http://www.ros.org/reps/rep-2000.html#bouncy-bolson-june-2018-june-2019)):
+- Ubuntu 18.04 (Bionic)
+  - Debian packages for amd64 as well as arm64
+- Ubuntu 16.04 (Xenial)
+  - no Debian packages but building from source is supported
+- Mac OS X 10.12 (Sierra)
+- Windows 10 with Visual Studio 2017
+
+Binary packages as well as instructions for how to compile from source are provided for all 3 platforms (see [install instructions](Installation) as well as [documentation](http://docs.ros2.org/bouncy/)).
+
+### Features
+
+- New launch system featuring a much more capable and flexible Python API.
+- Parameters can be passed as command line arguments to C++ executables.
+- Static remapping via command line arguments is supported for C++ executables.
+- Various improvements to the Python client library.
+- Support to publish and subscribe serialized data.
+- More command line tools, e.g. for working with parameters and lifecycle states.
+  This is the foundation for the upcoming work towards a native rosbag implementation.
+- Binary packages / fat archives support three RMW implementations by default (without the need to build from source):
+  - eProsima'sFastRTPS (default)
+  - RTI'sConnext
+  - ADLINK's OpenSplice
+
+For a more detailed description including features available since earlier releases please see the [[Features]] page.
+
+#### Changes since the Ardent release
+
+Changes since the [Ardent Apalone](Release-Ardent-Apalone) release:
+- The Python package `launch` has been redesigned.
+  The previous Python API has been moved into a submodule `launch.legacy`.
+  You can update existing launch files to continue to use the legacy API if a transition to the new Python API is not desired.
+- The ROS topic names containing namespaces are mapped to DDS topics including their namespaces.
+  DDS partitions are not being used anymore for this.
+- The recommended build tool is now `colcon` instead of `ament_tools`.
+  This switch has no [implications](http://design.ros2.org/articles/build_tool.html#implications) for the code in each ROS 2 package.
+  The install instructions have been updated and the [read-the-docs page](http://colcon.readthedocs.io/en/latest/migration/ament_tools.html) describes how to map an existing `ament_tools` call to `colcon`.
+
+### Known Issues
+
+None at the moment.
