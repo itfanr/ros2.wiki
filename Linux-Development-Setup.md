@@ -127,7 +127,7 @@ Optionally install all packages into a combined directory (rather than each pack
 On Windows due to limitations of the length of environment variables you should use this option when building workspaces with many (~ >> 100 packages).
 
 ```
-colcon build --build-tests --symlink-install --merge-install
+colcon build --symlink-install --merge-install
 ```
 
 Afterwards source the `local_setup.*` from the `install` folder.
