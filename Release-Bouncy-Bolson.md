@@ -26,8 +26,8 @@ Binary packages as well as instructions for how to compile from source are provi
 - More command line tools, e.g. for working with parameters and lifecycle states.
   This is the foundation for the upcoming work towards a native rosbag implementation.
 - Binary packages / fat archives support three RMW implementations by default (without the need to build from source):
-  - eProsima'sFastRTPS (default)
-  - RTI'sConnext
+  - eProsima's FastRTPS (default)
+  - RTI's Connext
   - ADLINK's OpenSplice
 
 For a more detailed description including features available since earlier releases please see the [[Features]] page.
