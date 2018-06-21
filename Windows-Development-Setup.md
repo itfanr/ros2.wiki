@@ -14,7 +14,6 @@ Stop and return here when you reach the "Downloading ROS 2" section.
 
 When building from source you'll need a few additional prerequisites installed.
 
-
 #### Install Additional Prerequisites from Chocolatey
 
 First install git:
@@ -52,6 +51,14 @@ Let's start with `vcstool`:
 
 You can test it out by just running `vcs` (you should be able to do this in the same cmd prompt).
 
+Next, install `colcon`:
+
+```
+> pip install -U colcon-common-extensions
+```
+
+You can test it out by just running `colcon` (you should be able to do this in the same cmd prompt).
+
 Also, you should install `curl`:
 
 ```
@@ -69,7 +76,7 @@ Next install the latest version of `setuptools` and `pip`:
 Then you can continue installing other Python dependencies:
 
 ```
-> pip install catkin_pkg colcon-common-extensions EmPy pyparsing pyyaml
+> pip install catkin_pkg EmPy pyparsing pyyaml
 ```
 
 Next install testing tools like `py.test` and others:
