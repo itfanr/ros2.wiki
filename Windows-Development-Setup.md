@@ -3,47 +3,19 @@
 This guide is about how to setup a development environment for ROS2 on Windows.
 
 ## Prerequisites
-Until beta-1 we supported Windows 8.1 and Windows 10.
-As of beta-2 only Windows 10 is supported.
 
-### Installing Visual Studio
+First follow the steps for Installing Prerequisites on the Binary Installation page:
 
-First you'll need Visual Studio 14.0 2015 Update 3 installed. Be sure to select the following during installation:
-- Programming Languages > Visual C++ (fully checked)
-- Windows and Web Development > Universal Windows App Development Tools (partially checked)
-  - Tools (1.4.1) and Windows 10 SDK
-  - Windows 10 SDK (other versions)
+https://github.com/ros2/ros2/wiki/Windows-Install-Binary#installing-prerequisites
 
-We are testing with VS2015 Update 3. You can get it from here: https://www.visualstudio.com/vs/older-downloads/ with an MSDN account or Free Dev Essential account.
+Stop and return here when you reach the "Downloading ROS 2" section.
 
-2017 is newer but is known to have some issues that have not been resolved.
+### Additional Prerequisites
 
-Windows 8.1:
-Press the windows key and type `visual studio tools`, which should find a folder called "Visual Studio Tools". Or type `cmd`.
-In that folder there will be a shortcut called "VS2015 x64 Native Tools Command Prompt".
-Right click on this shortcut and select "Run as administrator".
-
-Windows 10:
-Press the windows key and type `apps: vs2015 x64 native tools command prompt` then right click on the app with the same name and select "Run as administrator".
-
-This will open a cmd prompt with the Visual Studio tools on the `PATH` and running as administrator's permissions.
-Anytime you are doing anything you should use this command prompt so that, for example, CMake can find the C compiler and commands like `msbuild` are on the `PATH`.
-
-It is probably worth right clicking on the shortcut, selecting properties, then advanced and checking the run as administrator box so that it always opens as administrator.
-Then you can right click it again and say pin to taskbar so it's easy to get to.
+When building from source you'll need a few additional prerequisites installed.
 
 
-### Install Chocolatey
-
-Chocolatey is a package manager for Windows, install it by following their installation instructions:
-
-https://chocolatey.org/
-
-You'll use Chocolatey to install some other developer tools.
-
-### Installing some dependencies
-
-Next we can actually install some dependencies.
+#### Install Additional Prerequisites from Chocolatey
 
 First install git:
 
@@ -51,17 +23,7 @@ First install git:
 > choco install -y git
 ```
 
-If you are on Windows 8, you will need to append the git bin folder `C:\Program Files\Git\bin` to the PATH (this is not necessary on Windows 10).
-
-Then Python 3.5 or higher:
-
-```
-> choco install -y python
-```
-
-Add ```<PATH\TO\PYTHON>\Scripts``` to your PATH if choco's installer has not done it for you already.  
-
-Then CMake 3.5 or higher
+Then CMake:
 
 ```
 > choco install -y cmake
@@ -78,27 +40,7 @@ Then install `patch`:
 
 You may need to close the cmd prompt and open a new one, but at this point you should be able to run `git`, `python`, `cmake`, and `patch.exe --version`.
 
-### Installing Boost (only for beta-1 and older)
-
-Up until beta-1, FastRTPS required boost as a dependency.
-To install it grab the appropriate installer from SourceForge [here](http://sourceforge.net/projects/boost/files/boost-binaries/1.61.0/) We test with [this binary](http://downloads.sourceforge.net/project/boost/boost-binaries/1.61.0/boost_1_61_0-msvc-14.0-64.exe).
-
-The installer will by default install itself into `C:\local` 
-
-You will then need to add the following system environment variables.
-```
-BOOST_ROOT=C:\local\boost_1_61_0
-BOOST_LIBRARYDIR=C:\local\boost_1_61_0\lib64-msvc-14.0
-```
-
-You will also need to make sure the Boost DLLs are listed in the PATH environment variable.
-For example,
-
-```
-PATH=C:\local\boost_1_61_0\lib64-msvc-14.0
-```
-
-### Installing Developer Tools
+#### Installing Developer Tools
 
 Now we are ready to install some our tools that we use to help in developing ROS 2.
 
@@ -118,23 +60,6 @@ Also, you should install `curl`:
 
 ### Install dependencies
 
-In order to install the packages for the robot state publisher correctly, you need to install a few external dependencies.
-In order to ease the manual installation process, we provide the necessary chocolatey packages.
-
-Please download these packages from [this](https://github.com/ros2/choco-packages/releases/latest) GitHub repository. 
- * asio.1.12.1.nupkg
- * eigen-3.3.4.nupkg
- * tinyxml-usestl.2.6.2.nupkg
- * tinyxml2.6.0.0.nupkg
-
-Once these packages are downloaded, open an administrative shell and execute the following command:
-
-```
-> choco install -y -s <PATH\TO\DOWNLOADS\> asio eigen tinyxml-usestl tinyxml2
-```
-
-Please replace `<PATH\TO\DOWNLOADS>` with the folder you downloaded the packages to.
-
 Next install the latest version of `setuptools` and `pip`:
 
 ```
@@ -147,22 +72,16 @@ Then you can continue installing other Python dependencies:
 > pip install catkin_pkg colcon-common-extensions EmPy pyparsing pyyaml
 ```
 
-Next install testing tools like `Nose` and others:
+Next install testing tools like `py.test` and others:
 
 ```
-> pip install nose coverage mock
+> pip install pytest coverage mock
 ```
 
 Next install linters and checkers like `flake8` and others:
 
 ```
-> pip install flake8 flake8-blind-except flake8-builtins flake8-class-newline flake8-comprehensions flake8-deprecated flake8-docstrings flake8-import-order flake8-quotes pep8 pydocstyle pyflakes
-```
-
-Also install `trollius` now so that it uses the wheel rather than trying to install from source:
-
-```
-> pip install trollius
+> pip install flake8 flake8-blind-except flake8-builtins flake8-class-newline flake8-comprehensions flake8-deprecated flake8-docstrings flake8-import-order flake8-quotes pep8 pydocstyle
 ```
 
 Next install cppcheck:
@@ -171,38 +90,7 @@ Next install cppcheck:
 > choco install -y cppcheck
 ```
 
-You will need to add C:\Program Files\Cppcheck to the PATH.
-
-### Install a binary distribution of OpenCV
-
-You can download a precompiled version of OpenCV from:
-
-- Visual Studio 2017:
-  - https://github.com/ros2/ros2/releases/download/opencv-archives/opencv-3.4.1-vc15.VS2017.zip
-#### For ardent and earlier
-- Visual Studio 2015:
-  - https://github.com/ros2/ros2/releases/download/release-beta2/opencv-2.4.13.2-vc14.VS2015.zip
-- Visual Studio 2017:
-  - https://github.com/ros2/ros2/releases/download/release-beta1/opencv-2.4.13.2-vc15update.zip
-
-Assuming you unpacked it to `C:\opencv`, type the following on a Command Prompt (requires Admin privileges):
-
-```
-setx -m OpenCV_DIR C:\opencv
-```
-
-You will also need to add the OpenCV bin directory (in this case `C:\opencv\x64\vc14\bin` for VS2015 or `C:\opencv\x64\vc15\bin` for VS2017) to the `PATH`.
-
-You will need to open a new command prompt for this environment variable to take effect.
-
-### Install OpenSSL
-
-Download an OpenSSL installer from [this page](https://slproweb.com/products/Win32OpenSSL.html). Scroll to the bottom of and download *Win64 OpenSSL v1.0.2*. Don't download the Win32 or Light versions.
-
-Run the installer with default parameters. Then, define environment variables (the following commands assume you used the default installation directory):
-
-- `setx -m OPENSSL_CONF C:\OpenSSL-Win64\bin\openssl.cfg`
-- Add `C:\OpenSSL-Win64\bin\` to your PATH
+You will need to add `C:\Program Files\Cppcheck` to the `PATH`.
 
 ### Install Qt5
 
