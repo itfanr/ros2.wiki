@@ -74,7 +74,7 @@ vcs-import src < ros2.repos
 
 > Note: if you want to get all of the latest bug fixes then you can try the "tip" of development by replacing `release-latest` in the URL above with `master`. The `release-latest` is preferred by default because it goes through more rigorous testing on release than changes to master do. See also [Maintaining a Source Checkout](https://github.com/ros2/ros2/wiki/Maintaining-a-Source-Checkout).
 
-### Install one or more DDS implementations
+### Install more DDS implementations (Optional)
 
 ROS 2.0 builds on top of DDS.
 It is compatible with multiple DDS or RTPS (the DDS wire protocol) vendors.
@@ -82,75 +82,12 @@ The repositories you downloaded for ROS 2.0 includes eProsima's Fast RTPS, which
 If you would like to use one of the other vendors you will need to install their software separately before building.
 The ROS 2.0 build will automatically build support for vendors that have been installed and sourced correctly.
 
-By default we include eProsima's FastRTPS in the workspace and it is the default middleware. Detailed instructions for installing other DDS vendors are provided in the "Alternative DDS sources" section below.
+By default we include eProsima's FastRTPS in the workspace and it is the default middleware. Detailed instructions for installing other DDS vendors are provided below.
 
 #### PrismTech OpenSplice Debian Packages built by OSRF
 
 
 Set up the ROS 2 repository by following the [Setup Sources](https://github.com/ros2/ros2/wiki/Linux-Install-Debians#setup-sources) section of [this guide](https://github.com/ros2/ros2/wiki/Linux-Install-Debians#setup-sources).
-
-```
-sudo apt update
-sudo apt install libopensplice67  # from repo.ros2.org
-```
-
-### Build the code in the workspace
-
-Note: to build the ROS 1 bridge, read the [ros1_bridge instructions](https://github.com/ros2/ros1_bridge/blob/master/README.md#build-the-bridge-from-source).
-
-More info on working with a ROS workspace can be found in [this tutorial](Colcon-Tutorial).
-
-```
-cd ~/ros2_ws/
-colcon build --symlink-install
-```
-
-Note: if you are having trouble compiling all examples and this is preventing you from completing a successful build, you can use `COLCON_IGNORE` in the same manner as [`CATKIN_IGNORE`](https://github.com/ros-infrastructure/rep/blob/master/rep-0128.rst) to ignore the subtree or remove the folder from the workspace.
-Take for instance: you would like to avoid installing the large OpenCV library.
-Well then simply `$ touch COLCON_IGNORE` in the `cam2image` demo directory to leave it out of the build process.
-
-Optionally install all packages into a combined directory (rather than each package in a separate subdirectory).
-On Windows due to limitations of the length of environment variables you should use this option when building workspaces with many (~ >> 100 packages).
-
-```
-colcon build --symlink-install --merge-install
-```
-
-Afterwards source the `local_setup.*` from the `install` folder.
-
-### Try some examples
-
-In one terminal, source the setup file and then run a `talker`:
-```
-. ~/ros2_ws/install/local_setup.bash
-ros2 run demo_nodes_cpp talker
-```
-In another terminal source the setup file and then run a `listener`:
-```
-. ~/ros2_ws/install/local_setup.bash
-ros2 run demo_nodes_py listener
-```
-You should see the `talker` saying that it's `Publishing` messages and the `listener` saying `I heard` those messages.
-Hooray!
-
-See the [demos](Tutorials) for other things to try.
-
-### Alternative DDS sources
-
-The demos will attempt to build against any detected DDS vendor.
-The only bundled vendor is eProsima's Fast RTPS, which is included in the default set of sources for ROS 2.0.
-If you would like to switch out the vendor below are the instructions.
-When you run the build make sure that your chosen DDS vendor(s) are exposed in your environment.
-
-When multiple vendors are present, you can choose the used RMW implementation by setting the environment variable `RMW_IMPLEMENTATION` to the package providing the RMW implementation.
-If the environment variable is not set the "default" vendor will be used (for now this is `rmw_fastrtps_cpp` if available, otherwise the first in alphabetical order).
-For example, the `talker` binary will use the "default" vendor, but it can be invoked with different vendors, e.g. `RMW_IMPLEMENTATION=rmw_connext_cpp talker`.
-
-#### PrismTech OpenSplice (version 6.7.170912 or higher)
-
-Choose one of the following options for PrismTech OpenSplice.
-
-##### Debian packages built by OSRF (used in the default instruction sequence above)
 
 ```
 sudo apt update
@@ -229,6 +166,47 @@ source ~/rti_connext_dds-5.3.1/resource/scripts/rtisetenv_x64Linux3gcc5.4.0.bash
 
 Now you can build as normal and support for RTI will be built as well.
 -->
+
+### Build the code in the workspace
+
+Note: to build the ROS 1 bridge, read the [ros1_bridge instructions](https://github.com/ros2/ros1_bridge/blob/master/README.md#build-the-bridge-from-source).
+
+More info on working with a ROS workspace can be found in [this tutorial](Colcon-Tutorial).
+
+```
+cd ~/ros2_ws/
+colcon build --symlink-install
+```
+
+Note: if you are having trouble compiling all examples and this is preventing you from completing a successful build, you can use `COLCON_IGNORE` in the same manner as [`CATKIN_IGNORE`](https://github.com/ros-infrastructure/rep/blob/master/rep-0128.rst) to ignore the subtree or remove the folder from the workspace.
+Take for instance: you would like to avoid installing the large OpenCV library.
+Well then simply `$ touch COLCON_IGNORE` in the `cam2image` demo directory to leave it out of the build process.
+
+Optionally install all packages into a combined directory (rather than each package in a separate subdirectory).
+On Windows due to limitations of the length of environment variables you should use this option when building workspaces with many (~ >> 100 packages).
+
+```
+colcon build --symlink-install --merge-install
+```
+
+Afterwards source the `local_setup.*` from the `install` folder.
+
+### Try some examples
+
+In one terminal, source the setup file and then run a `talker`:
+```
+. ~/ros2_ws/install/local_setup.bash
+ros2 run demo_nodes_cpp talker
+```
+In another terminal source the setup file and then run a `listener`:
+```
+. ~/ros2_ws/install/local_setup.bash
+ros2 run demo_nodes_py listener
+```
+You should see the `talker` saying that it's `Publishing` messages and the `listener` saying `I heard` those messages.
+Hooray!
+
+See the [demos](Tutorials) for other things to try.
 
 ## Alternate compilers
 
