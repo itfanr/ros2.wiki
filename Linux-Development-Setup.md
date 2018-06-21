@@ -84,10 +84,6 @@ The ROS 2.0 build will automatically build support for vendors that have been in
 
 By default we include eProsima's FastRTPS in the workspace and it is the default middleware. Detailed instructions for installing other DDS vendors are provided in the "Alternative DDS sources" section below.
 
-As of Beta 3 using PrismTech OpenSplice is also supported again.
-On Linux you can use a Debian package built by OSRF.
-
-
 #### PrismTech OpenSplice Debian Packages built by OSRF
 
 
@@ -167,6 +163,7 @@ Add this to your `~/.bashrc`
 export OSPL_URI=file:///usr/etc/opensplice/config/ospl.xml
 ```
 
+<!--
 ##### Official binary packages from PrismTech
 
 Install the packages provided by [OpenSplice](https://github.com/ADLINK-IST/opensplice/releases/tag/OSPL_V6_7_180404OSS_RELEASE%2BVS2017%2Bubuntu1804).
@@ -183,6 +180,7 @@ export PTECH_LICENSE_FILE=path/to/prismtech.lic
 ##### Building OpenSplice from source
 
 If you build OpenSplice from source, be sure to remember to following the INSTALL.txt instructions and manually replace the @@INSTALLDIR@@ placeholder in the OpenSplice install/HDE/x86_64.linux/release.com
+-->
 
 #### RTI Connext (version 5.3.1)
 
