@@ -150,13 +150,6 @@ When multiple vendors are present, you can choose the used RMW implementation by
 If the environment variable is not set the "default" vendor will be used (for now this is `rmw_fastrtps_cpp` if available, otherwise the first in alphabetical order).
 For example, the `talker` binary will use the "default" vendor, but it can be invoked with different vendors, e.g. `RMW_IMPLEMENTATION=rmw_connext_cpp talker`.
 
-#### In beta 1 and earlier
-
-In the beta 1 and earlier releases the `RMW_IMPLEMENTATION` environment variable was not yet supported.
-Instead multiple binaries were being provided.
-For example, the `talker` binary will use the "default" vendor, but for each vendor there will also be a vendor specific binary for `talker`, e.g. `talker__rmw_connext_cpp`.
-That way you can ensure you're using the right vendor for each binary by including the suffix when you run the program.
-
 #### PrismTech OpenSplice (version 6.7.170912 or higher)
 
 Choose one of the following options for PrismTech OpenSplice.
