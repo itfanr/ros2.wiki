@@ -193,9 +193,9 @@ Add the following line to your `.bashrc` file pointing to your copy of the licen
 export RTI_LICENSE_FILE=path/to/rti_license.dat
 ```
 
-#### Debian packages built by OSRF
+#### Debian packages provided in the ROS 2 apt repositories
 
-You can install a Debian package of RTI Connext built by OSRF.
+You can install a Debian package of RTI Connext availabel on the ROS 2 apt repositories.
 You will need to accept a license from RTI.
 
 Set up the ROS 2 repository by following the Setup Sources section of [this guide](https://github.com/ros2/ros2/wiki/Linux-Install-Debians#setup-sources).
@@ -213,6 +213,7 @@ source /opt/rti.com/rti_connext_dds-5.3.1/resource/scripts/rtisetenv_x64Linux3gc
 
 Now you can build as normal and support for RTI will be built as well.
 
+<!--
 ##### Official binary packages from RTI
 
 You can install the Connext 5.3.1 package for Linux provided by RTI from their [downloads page](https://www.rti.com/downloads).
@@ -229,6 +230,7 @@ source ~/rti_connext_dds-5.3.1/resource/scripts/rtisetenv_x64Linux3gcc5.4.0.bash
 ```
 
 Now you can build as normal and support for RTI will be built as well.
+-->
 
 ## Alternate compilers
 
