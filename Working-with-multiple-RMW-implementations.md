@@ -36,9 +36,20 @@ To have multiple RMW implementations available for use you must have built from 
 
 The ROS 2 C++ demos ([demo_nodes_cpp](https://github.com/ros2/demos/tree/master/demo_nodes_cpp/src)) are building a set of executables, e.g. `talker`.
 By default these will use the default RMW implementation.
-To choose a different RMW implemenation you can set the environment variable `RMW_IMPLEMENTATION` to a specific implementation identifier, e.g.:
+To choose a different RMW implemenation you can set the environment variable `RMW_IMPLEMENTATION` to a specific implementation identifier.
 
-- `RMW_IMPLEMENTATION=rmw_connext_cpp ros2 run demo_nodes_cpp talker` which will run the talker demo with the C++ RMW implementation for Connext.
+To run the talker demo using the C++ RMW implementation for connext:
+
+*Bash*
+```
+RMW_IMPLEMENTATION=rmw_connext_cpp ros2 run demo_nodes_cpp talker
+```
+
+*Windows cmd.exe*
+```
+set RMW_IMPLEMENTATION=rmw_connext_cpp
+ros2 run demo_nodes_cpp talker
+```
 
 #### In beta 1 and earlier
 
