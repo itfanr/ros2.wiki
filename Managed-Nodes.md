@@ -130,7 +130,7 @@ At the same time, every lifecycle node has by default 5 different communication 
 * Service `<node_name>__get_available_transitions`: Same as above, meant to an introspection tool. It returns a list of all possible transitions this node can execute.
 
 ### lifecycle_service_client_py.py
-The `lifecycle_service_client` application is a fixed order script for this demo purpose only. I explains the use and the API calls made for this lifecycle implementation, but may be inconvenient to use otherwise. For this reason, we implemented a separate python script, which lets you dynamically change states or various nodes.
+The `lifecycle_service_client` application is a fixed order script for this demo purpose only. It explains the use and the API calls made for this lifecycle implementation, but may be inconvenient to use otherwise. For this reason, we implemented a separate python script, which lets you dynamically change states or various nodes.
 ```
 $ ros2 run lifecycle lifecycle_service_client_py.py
 usage: lifecycle_service_client_py.py [-h]
