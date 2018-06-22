@@ -30,7 +30,7 @@ See the [[development instructions|Linux-Development-Setup#add-the-ros-apt-repos
             libfreetype6 \
             libgles2-mesa-dev \
             libglu1-mesa-dev \
-            libpocofoundation9 \
+            libpocofoundation50 \
             libqt5core5a \
             libqt5gui5 \
             libqt5opengl5 \
