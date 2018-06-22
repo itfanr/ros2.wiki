@@ -85,6 +85,8 @@ Set up the ROS 2 repository by following the Setup Sources section of [this guid
         sudo apt update && sudo apt install -q -y \
             rti-connext-dds-5.3.1
 
+If you want to install the Connext DDS-Security plugins please refer to [this page](https://github.com/ros2/ros2/wiki/Install-Connext-Security-Plugins)
+
 ## Downloading ROS 2
 
 * Go the releases page: https://github.com/ros2/ros2/releases

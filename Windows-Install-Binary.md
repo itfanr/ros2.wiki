@@ -101,6 +101,8 @@ Set the `NDDSHOME` environment variable:
 set "NDDSHOME=C:\Program Files\rti_connext_dds-5.3.1"
 ```
 
+If you want to install the Connext DDS-Security plugins please refer to [this page](https://github.com/ros2/ros2/wiki/Install-Connext-Security-Plugins)
+
 ### Install OpenCV
 
 Some of the examples require OpenCV to be installed.

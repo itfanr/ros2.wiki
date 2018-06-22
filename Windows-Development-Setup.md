@@ -186,7 +186,9 @@ call "C:\Program Files\rti_connext_dds-5.3.0\resource\scripts\rtisetenv_x64Win64
 ```
 
 Note that this path might need to be slightly altered depending on where you selected to install RTI Connext DDS.
-The path above is the current default path as of version 5.3.0, but will change as the version numbers increment in the future.
+The path above is the current default path as of version 5.3.1, but will change as the version numbers increment in the future.
+
+If you want to install the Connext DDS-Security plugins please refer to [this page](https://github.com/ros2/ros2/wiki/Install-Connext-Security-Plugins)
 
 If you don't install any additional DDS vendors, ROS 2 will default to using eProsima's Fast-RTPS as the middleware.
 

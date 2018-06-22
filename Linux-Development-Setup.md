@@ -148,6 +148,7 @@ source /opt/rti.com/rti_connext_dds-5.3.1/resource/scripts/rtisetenv_x64Linux3gc
 
 Now you can build as normal and support for RTI will be built as well.
 
+If you want to install the Connext DDS-Security plugins please refer to [this page](https://github.com/ros2/ros2/wiki/Install-Connext-Security-Plugins)
 <!--
 ##### Official binary packages from RTI
 
