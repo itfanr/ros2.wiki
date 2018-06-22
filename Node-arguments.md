@@ -38,25 +38,30 @@ See [the logging page](https://github.com/ros2/ros2/wiki/Logging#command-line-co
 
 ## Parameters
 
-Setting parameters from the command-line is currently supported in the form of yaml files.
-For example, you can run the following:
+Setting parameters from the command-line is currently supported in the form of yaml files on C++ nodes.
+
+[See here](https://github.com/ros2/rcl/tree/master/rcl_yaml_param_parser) for examples of the yaml file syntax. As an example, save the following as `demo_params.yaml`
+
+```yaml
+talker:
+    ros__parameters:
+        some_int: 42
+        a_string: "Hello world"
+        some_lists:
+            some_integers: [1, 2, 3, 4]
+            some_doubles : [3.14, 2.718]
+```
+
+Then run the following:
 ```
 ros2 run demo_nodes_cpp talker __params:=demo_params.yaml
 ```
 
-And, although this node doesn't actually use the parameters that are set itself, other nodes will be able to retrieve their values, e.g.:
+Other nodes will be able to retrieve the parameter values, e.g.:
 ```
-ros2 param list lidar_node
-  driver1.bk_sensor_specs
-  driver1.dx
-  driver1.dy
-  driver1.fr_sensor_specs
-  driver2.dx
-  driver2.dy
-  id
-  is_front
-  name
-  ports
+$ ros2 param list talker
+  a_string
+  some_int
+  some_lists.some_doubles
+  some_lists.some_integers
 ```
-
-[See here](https://github.com/ros2/rcl/tree/master/rcl_yaml_param_parser) for examples of the yaml file syntax.
