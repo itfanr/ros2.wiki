@@ -141,7 +141,7 @@ After installing, run RTI launcher and point it to your license file.
 Source the setup file to set the `NDDSHOME` environment variable before building your workspace:
 
 ```
-source /Applications/rti_connext_dds-5.3.0/resource/scripts/rtisetenv_x64Darwin15clang7.0.bash
+source /Applications/rti_connext_dds-5.3.1/resource/scripts/rtisetenv_x64Darwin16clang8.0.bash
 ```
 
 You may need to increase shared memory resources following https://community.rti.com/kb/osx510.

@@ -182,7 +182,7 @@ After installing, use the RTI Launcher to load your license file.
 Then before building ROS 2, set up the Connext environment:
 
 ```
-call "C:\Program Files\rti_connext_dds-5.3.0\resource\scripts\rtisetenv_x64Win64VS2015.bat"
+call "C:\Program Files\rti_connext_dds-5.3.1\resource\scripts\rtisetenv_x64Win64VS2017.bat"
 ```
 
 Note that this path might need to be slightly altered depending on where you selected to install RTI Connext DDS.
