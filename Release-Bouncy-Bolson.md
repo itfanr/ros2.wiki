@@ -23,8 +23,8 @@ Binary packages as well as instructions for how to compile from source are provi
 - Static remapping via command line arguments is supported for C++ executables.
 - Various improvements to the Python client library.
 - Support to publish and subscribe serialized data.
-- More command line tools, e.g. for working with parameters and lifecycle states.
   This is the foundation for the upcoming work towards a native rosbag implementation.
+- More command line tools, e.g. for working with parameters and lifecycle states.
 - Binary packages / fat archives support three RMW implementations by default (without the need to build from source):
   - eProsima's FastRTPS (default)
   - RTI's Connext
