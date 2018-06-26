@@ -5,11 +5,14 @@ This page explains the default RMW implementation and how to specify an alternat
 You should have already read the [[DDS and ROS middleware implementations]] page.
 
 ## Multiple RMW implementations
-The current ROS 2 binary releases only support one implementation at a time (FastRTPS, indicated by their file name) since none of the other supported RMW implementations can be distributed freely.
 
-While the ROS 2 binary releases only include one RMW implementation each, a ROS 2 workspace that has been built from source may build and install multiple RMW implementations simultaneously.
-While the core ROS 2 code is being compiled, any RMW implementation that is found will be built if the relevant DDS implementation has been installed properly and the relevant environment variables configured.
-For example, if the code for the [RMW package for Fast RTPS](https://github.com/ros2/rmw_fastrtps_cpp) is in the workspace, it will be built if a Fast RTPS installation can also be found.
+The current ROS 2 binary releases have built-in support for several RMW implementations out of the box (Fast RTPS, RTI Connext Pro, and ADLink OpenSplice at the time of writing), but only Fast RTPS (the default) works without any additional installation steps, because it is the only one we distribute with our binary packages.
+
+Others like OpenSplice or Connext can be enabled by installing additional packages, but without having to rebuild anything or replace any existing packages.
+
+Also, a ROS 2 workspace that has been built from source may build and install multiple RMW implementations simultaneously.
+While the core ROS 2 code is being compiled, any RMW implementation that is found will be built if the relevant DDS/RTPS implementation has been installed properly and the relevant environment variables have been configured.
+For example, if the code for the [RMW package for RTI Connext](https://github.com/ros2/rmw_connext_cpp) is in the workspace, it will be built if an installation of RTI's Connext Pro can also be found.
 For many cases you will find that nodes using different RMW implementations are able to communicate, however this is not true under all circumstances.
 A list of supported inter-vendor communication configurations is forthcoming.
 
@@ -22,13 +25,11 @@ For example, if both `rmw_opensplice_cpp` and `rmw_connext_cpp` ROS packages are
 If `rmw_fastrtps_cpp` is ever installed, it would be the default.
 See below for how to specify which RMW implementation is to be used when running the ROS 2 examples.
 
-*Note:* for ROS 2 alpha releases up to and including alpha 8, only the 'alphabetical order' rule explained above is used, and so the RMW implementation for Fast RTPS does not have any explicit priority over other RMW implementations.
-
 ## Specifying RMW implementations
 
 ---
 
-To have multiple RMW implementations available for use you must have built from source (see above).
+To have multiple RMW implementations available for use you must have installed our binaries and any additional dependencies for specific RMW implementations, or built ROS 2 from source with multiple RMW implementations in the workspace (they are included by default) and their dependencies are met (for example see the Linux install instructions: https://github.com/ros2/ros2/wiki/Linux-Development-Setup#install-more-dds-implementations-optional).
 
 ---
 
@@ -63,12 +64,10 @@ To run the talker demo using the C++ and listener using python with the RMW impl
 
 *Bash*
 ```bash
-RMW_IMPLEMENTATION=rmw_connext_cpp
-ros2 run demo_nodes_cpp talker
+RMW_IMPLEMENTATION=rmw_connext_cpp ros2 run demo_nodes_cpp talker
 
 # Run in another terminal
-RMW_IMPLEMENTATION=rmw_connext_cpp
-ros2 run demo_nodes_py listener
+RMW_IMPLEMENTATION=rmw_connext_cpp ros2 run demo_nodes_py listener
 ```
 
 *Windows cmd.exe*
