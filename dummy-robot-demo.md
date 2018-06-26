@@ -28,7 +28,7 @@ In the next step, we actually start the demo. We therefore execute the demo brin
 Terminal 3:
 ```
 source ~/ros2_ws/install/setup.bash
-launch ~/ros2_ws/install/share/dummy_robot_bringup/launch/dummy_robot_bringup.py
+ros2 launch dummy_robot_bringup dummy_robot_bringup.launch.py
 ```
 
 You should see some prints inside your terminal:
