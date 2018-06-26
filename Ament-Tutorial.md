@@ -57,7 +57,7 @@ To start off we need to setup an underlay without any of ROS2 installed.
 
 ```bash
 wget https://raw.githubusercontent.com/ros2/ros2/master/ros2.repos
-vcs import ~/ros2_ws/src < ros2.repos
+vcs import src < ros2.repos
 ```
 
 This is the directory structure of `~/ros2_ws` that you can expect after adding sources (note the exact structure and number of directories/files may change over time):
