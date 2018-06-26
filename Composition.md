@@ -19,7 +19,7 @@ By making the process layout a deploy-time decision the user can choose between:
 * running multiple nodes in separate processes with the benefits of process/fault isolation as well as easier debugging of individual nodes and
 * running multiple nodes in a single process with the lower overhead and optionally more efficient communication (see [Intra-Process-Communication]).
 
-The vision is that a future version of `roslaunch` will support making these different deployments easily configurable.
+The vision is that a future version of `ros2 launch` will support making these different deployments easily configurable.
 
 ## Writing a Component
 
