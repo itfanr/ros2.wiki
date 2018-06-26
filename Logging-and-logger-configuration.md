@@ -13,7 +13,7 @@ Over time you will see output from various log calls with different properties.
 To start with you will only see output from log calls with severity `INFO` and above (`WARN`, `ERROR`, `FATAL`).
 Note that the first message will only be logged once, though the line is reached on each iteration, as that is a property of the log call used for that message.
 
-### Logger level configuration: locally
+### Logger level configuration: progammatically
 
 After 10 iterations the level of the logger will be set to `DEBUG`, which will cause additional messages to be logged.
 
