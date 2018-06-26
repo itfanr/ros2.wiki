@@ -282,7 +282,7 @@ It seems that uninstalling the chocolatey packages (with `-n` if the uninstall f
 
 This will also cause the build of packages which need to use patch to fail, even you allow it to use administrator rights.
 
-The solution, for now, is to make sure you're building in a Visual Studio command prompt which has been run as administrator.
+The solution, for now, is to make sure you're building in a Visual Studio command prompt which has been run as administrator. On some machines canceling the prompt without selecting "Yes" will also work.
 
 ## Extra stuff for Debug mode
 
