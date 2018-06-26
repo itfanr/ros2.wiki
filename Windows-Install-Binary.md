@@ -109,6 +109,12 @@ Some of the examples require OpenCV to be installed.
 
 You can download a precompiled version of OpenCV 3.4.1 from https://github.com/ros2/ros2/releases/download/opencv-archives/opencv-3.4.1-vc15.VS2017.zip
 
+Assuming you unpacked it to `C:\opencv`, type the following on a Command Prompt (requires Admin privileges):
+
+```
+setx -m OpenCV_DIR C:\opencv
+```
+
 Since you are using a precompiled ROS version, we have to tell it where to find the OpenCV libraries. Assuming you were extracting OpenCV to `c:\dev\` you have to extend the `PATH` variable to `c:\dev\opencv\x64\vc15\bin`
 
 #### In ardent and earlier
