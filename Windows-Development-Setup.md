@@ -272,6 +272,18 @@ Hit the windows key and type `Edit Group Policy`. Navigate to Local Computer Pol
 
 Close and open your terminal to reset the environment and try building again.
 
+### CMake Packages Unable to Find asio, tinyxml2, tinyxml, or eigen
+
+We've seen, but been unable to identify the root cause, that sometimes the chocolatey packages for `asio`, `tinyxml2`, etc. do not add important registry entries and that will cause CMake to be unable to find them when building ROS 2.
+
+It seems that uninstalling the chocolatey packages (with `-n` if the uninstall fails the first time) and then reinstalling them will fix the issue.
+
+### patch.exe Opens a New Command Window and Asks for Administrator
+
+This will also cause the build of packages which need to use patch to fail, even you allow it to use administrator rights.
+
+The solution, for now, is to make sure you're building in a Visual Studio command prompt which has been run as administrator.
+
 ## Extra stuff for Debug mode
 
 If you want to be able to run all the tests in Debug mode, you'll need to install a few more things:
