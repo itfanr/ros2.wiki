@@ -7,8 +7,8 @@ This page describes how to prepare a repository for release on the public ROS 2 
 If you've bloomed packages before in ROS 1, ROS 2's requirements will look familiar. However, ROS 2 does not yet have the tooling in place to automatically do tagging and versioning for you (i.e., there is no equivalent to `catkin_create_changelog`). 
 ### Required Tools
 
-For ROS 2 Ardent:
-* `bloom` >= 0.6.2
+For ROS 2 Bouncy:
+* `bloom` >= 0.6.5
 * `catkin_pkg` >= 0.4.0
 
 ## Procedure
