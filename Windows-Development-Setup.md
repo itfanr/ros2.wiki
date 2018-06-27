@@ -320,6 +320,10 @@ If you want to be able to run all the tests in Debug mode, you'll need to instal
 > build.bat -p x64 -d
 ```
 
+If this still fails with a message about the Windows SDK version, then you can try to fix it with Visual Studio itself by opening the solution file and retargeting it.
+You can do this with `devenv pcbuild.sln`, wait for VS to open, right-click the solution in the "Solution Explorer" pane, then selecting "Retarget".
+Now you can close the Visual Studio window and run `build.bat -p x64 -d`.
+
 * Finally, copy the build products into the Python36 installation directories, next to the Release-mode Python executable and DLL's:
 
 ```
