@@ -305,9 +305,9 @@ If you want to be able to run all the tests in Debug mode, you'll need to instal
 ```
 
 * You'll need to quit and restart the command prompt after installing the above.
-* Get and extract the Python 3.6.4 source from the `tgz`:
-  * https://www.python.org/ftp/python/3.6.4/Python-3.6.4.tgz
-  * To keep these instructions concise, please extract it to `C:\dev\Python-3.6.4`
+* Get and extract the Python 3.6.5 source from the `tgz`:
+  * https://www.python.org/ftp/python/3.6.5/Python-3.6.5.tgz
+  * To keep these instructions concise, please extract it to `C:\dev\Python-3.6.5`
 * Next you'll have to patch the python build files for Windows:
   * https://bugs.python.org/issue32423
   * https://github.com/isuruf/cpython/commit/9432a2c7f63b3bb55e8066e91eade81321154476
@@ -315,7 +315,7 @@ If you want to be able to run all the tests in Debug mode, you'll need to instal
 * Now, build the Python source in debug mode from a Visual Studio command prompt:
 
 ```
-> cd C:\dev\Python-3.6.4\PCbuild
+> cd C:\dev\Python-3.6.5\PCbuild
 > get_externals.bat
 > build.bat -p x64 -d
 ```
@@ -323,7 +323,7 @@ If you want to be able to run all the tests in Debug mode, you'll need to instal
 * Finally, copy the build products into the Python36 installation directories, next to the Release-mode Python executable and DLL's:
 
 ```
-> cd C:\dev\Python-3.6.4\PCbuild\amd64
+> cd C:\dev\Python-3.6.5\PCbuild\amd64
 > copy python_d.exe C:\Python36 /Y
 > copy python36_d.dll C:\Python36 /Y
 > copy python3_d.dll C:\Python36 /Y
