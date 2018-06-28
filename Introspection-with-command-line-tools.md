@@ -11,9 +11,19 @@ To see all available sub-commands run:
 ros2 --help
 ```
 
-```
-ros2 run demo_nodes_cpp talker -t chatter2
-```
+Examples of sub-commands that are available include:
+- daemon: Introspect/configure the ROS 2 daemon
+- launch: Run a launch file
+- lifecycle: Introspect/manage nodes with managed lifecycles
+- msg: Introspect `msg` types
+- node: Introspect ROS nodes
+- param: Introspect/configure parameters on a node
+- pkg: Introspect ROS packages
+- run: Run ROS nodes
+- security: Configure security settings
+- service: Introspect/call ROS services
+- srv: Introspect `srv` types
+- topic: Introspect/publish ROS topics
 
 ## Example
 
