@@ -51,7 +51,7 @@ source /opt/ros/$ROS_DISTRO/setup.bash
 If you have installed the Python package `argcomplete` (version 0.8.5 or higher, see below for Xenial instructions) you can source the following file to get completion for command line tools like `ros2`:
 
 ```
-source /opt/ros/ardent/share/ros2cli/environment/ros2-argcomplete.bash
+source /opt/ros/$ROS_DISTRO/share/ros2cli/environment/ros2-argcomplete.bash
 ```
 
 ### (optional) Install argcomplete >= 0.8.5 on Ubuntu 16.04
