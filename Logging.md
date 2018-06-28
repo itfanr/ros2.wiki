@@ -4,12 +4,11 @@ The logging functionality currently supported is:
 - Client libraries (`rclcpp` and `rclpy`) using a common logging library to provide:
   - Log calls with a variety of filters.
   - Hierarchy of loggers.
-  - Loggers associated with nodes that automatically use the node's name.
-    - Automatic use of the node's namespace is forthcoming.
+  - Loggers associated with nodes that automatically use the node's name and namespace.
 - Console output.
   - File output and functionality akin to [`rosout`](http://wiki.ros.org/rosout) for remote consumption of messages is forthcoming.
 - Programmatic configuration of logger levels.
-  - Config files and runtime configuration is forthcoming.
+  - Launch-time configuration of the default logger level is supported; config files and external configuration at run-time is forthcoming.
 
 ## Logger concepts
 
@@ -17,9 +16,8 @@ Log messages have a severity level associated with them: `DEBUG`, `INFO`, `WARN`
 
 A logger will only process log messages with severity at or higher than a specified level chosen for the logger.
 
-Each node (in `rclcpp` and `rclpy`) has a logger associated with it that automatically includes the node's name.
+Each node (in `rclcpp` and `rclpy`) has a logger associated with it that automatically includes the node's name and namespace.
 If the node's name is externally remapped to something other than what is defined in the source code, it will be reflected in the logger name.
-Automatic use of the node's namespace is forthcoming.
 Non-node loggers can also be created that use a specific name.
 
 Logger names represent a hierarchy.
@@ -30,10 +28,11 @@ When the level of logger "abc" is changed, all of its descendants (e.g. "abc.def
 
 In C++:
 - See the [logging demo](Logging-and-logger-configuration) for example usage.
-- See the [`rclcpp` documentation](http://docs.ros2.org/ardent/api/rclcpp/logging_8hpp.html) for an extensive list of functionality.
+- See the [`rclcpp` documentation](http://docs.ros2.org/latest/api/rclcpp/logging_8hpp.html) for an extensive list of functionality.
 
 In Python:
-- See the [`rclpy` tests](https://github.com/ros2/rclpy/blob/master/rclpy/test/test_logging.py) for example usage.
+- See the [`rclpy` examples](https://github.com/ros2/examples/blob/master/rclpy/services/minimal_client/client.py) for example usage of a node's logger.
+- See the [`rclpy` tests](https://github.com/ros2/rclpy/blob/master/rclpy/test/test_logging.py) for example usage of keyword arguments (e.g. `skip_first`, `once`).
 
 ## Logger configuration
 
@@ -70,5 +69,5 @@ The [logging demo](Logging-and-logger-configuration) provides an example of manu
 
 By default, console output will be formatted to include the message severity, logger name, and the message.
 Information such as the file name, function name and line number of the log call are also available.
-Custom console output format can be configured with the `RCUTILS_CONSOLE_OUTPUT_FORMAT` environment variable: see the [`rcutils` documentation for details](http://docs.ros2.org/ardent/api/rcutils/logging_8h.html#a27340ac73188b1cf8d9cb96d86c76694).
+Custom console output format can be configured with the `RCUTILS_CONSOLE_OUTPUT_FORMAT` environment variable: see the [`rcutils` documentation for details](http://docs.ros2.org/latest/api/rcutils/logging_8h.html#a27340ac73188b1cf8d9cb96d86c76694).
 As `rclpy` and `rclcpp` both use `rcutils` for logging, this will effect all Python and C++ nodes.
