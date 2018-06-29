@@ -505,13 +505,11 @@ Inside the publishing loop, we use the `->` operator to access the `data` field
     msg->data = ss.str();
 ```
 
-To print a console message, instead of using `ROS_INFO()`, we use `printf()`
-(this is temporary, because we don't yet have an equivalent of the `rosconsole`
-package):
+To print a console message, instead of using `ROS_INFO()`, we use `RCLCPP_INFO()` and its various cousins. The key difference is that `RCLCPP_INFO()` takes a Logger object as the first argument. 
 
 ``` cpp
 //    ROS_INFO("%s", msg.data.c_str());
-    printf("%s\n", msg->data.c_str());
+    RCLCPP_INFO(node->getLogger(), "%s\n", msg->data.c_str());
 ```
 
 Publishing the message is very similar, the only noticeable difference being
@@ -562,7 +560,7 @@ int main(int argc, char **argv)
 //    msg.data = ss.str();
     msg->data = ss.str();
 //    ROS_INFO("%s", msg.data.c_str());
-    printf("%s\n", msg->data.c_str());
+    RCLCPP_INFO(node->getLogger(), "%s\n", msg->data.c_str());
 //    chatter_pub.publish(msg);
     chatter_pub->publish(msg);
 //    ros::spinOnce();
