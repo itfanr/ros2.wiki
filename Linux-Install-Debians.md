@@ -33,13 +33,20 @@ First set an environment variable for the ROS 2 release you want to install so i
 export ROS_DISTRO=bouncy  # or ardent
 ```
 
-The following commands install all ROS 2 packages except `ros-$ROS_DISTRO-ros1-bridge` and `ros-$ROS_DISTRO-turtlebot2-*`, since those packages will bring in ROS 1 dependencies.
-See below for how to also install those.
+The following commands install all ROS 2 packages with a few exceptions
+* `ros-$ROS_DISTRO-ros1-bridge` and `ros-$ROS_DISTRO-turtlebot2-*`.
+These packages will bring in ROS 1 dependencies.
+* `ros-$ROS_DISTRO-*connext*` and `ros-$ROS_DISTRO-*opensplice*`.
+These packages provide support for [[alternative RMW implementations|Working with multiple RMW implementations]] and are not required.
+Installing the connext packages requires agreeing the RTI non-commercial license.
+
+See specific sections below for how to also install the ros1_bridge, TurtleBot packages, or alternative RMW packages.
 
 ```
 sudo apt update
-sudo apt install `apt list "ros-$ROS_DISTRO-*" 2> /dev/null | grep "/" | awk -F/ '{print $1}' | grep -v -e ros-$ROS_DISTRO-ros1-bridge -e ros-$ROS_DISTRO-turtlebot2- | tr "\n" " "`
+sudo apt install `apt list "ros-$ROS_DISTRO-*" 2> /dev/null | grep "/" | awk -F/ '{print $1}' | grep -v -e ros-$ROS_DISTRO-ros1-bridge -e ros-$ROS_DISTRO-turtlebot2- -e ros-$ROS_DISTRO.*-dbgsym -e ros-$ROS_DISTRO-.*opensplice -e ros-$ROS_DISTRO-.*connext | tr "\n" " "`
 ```
+
 
 ## Environment setup
 
@@ -63,11 +70,20 @@ sudo apt install python3-pip
 sudo pip3 install argcomplete
 ```
 
-## Choose RMW implementation
+## Installing additional RMW implementations
 
-By default the RMW implementation `FastRTPS` is being used.
+By default the RMW implementation `FastRTPS` is used.
+If using Ardent OpenSplice is also installed.
+
+To install support for OpenSplice or RTI Connext on Bouncy:
+```
+sudo apt update
+sudo apt install ros-$ROS_DISTRO-rmw-opensplice-cpp # for OpenSplice
+sudo apt install ros-$ROS_DISTRO-rmw-connext-cpp # for RTI Connext (requires license agreement)
+```
+
 By setting the environment variable `RMW_IMPLEMENTATION=rmw_opensplice_cpp` you can switch to use OpenSplice instead.
-For ROS 2 releases Bouncy and newer, `rmw_connext_cpp` can also be selected to use RTI Connext.
+For ROS 2 releases Bouncy and newer, `RMW_IMPLEMENTATION=rmw_connext_cpp` can also be selected to use RTI Connext.
 
 If you want to install the Connext DDS-Security plugins please refer to [this page](https://github.com/ros2/ros2/wiki/Install-Connext-Security-Plugins)
 
