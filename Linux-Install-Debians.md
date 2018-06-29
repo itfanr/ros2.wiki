@@ -39,6 +39,8 @@ These packages will bring in ROS 1 dependencies.
 * `ros-$ROS_DISTRO-*connext*` and `ros-$ROS_DISTRO-*opensplice*`.
 These packages provide support for [[alternative RMW implementations|Working with multiple RMW implementations]] and are not required.
 Installing the connext packages requires agreeing the RTI non-commercial license.
+* `ros-$ROS_DISTRO-*-dbgsym`.
+These packages provide the debugging symbols stripped from binaries.
 
 See specific sections below for how to also install the ros1_bridge, TurtleBot packages, or alternative RMW packages.
 
