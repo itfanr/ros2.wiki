@@ -46,8 +46,12 @@ See specific sections below for how to also install the ros1_bridge, TurtleBot p
 
 ```
 sudo apt update
-# (note: for zsh, prefix the next line with `noglob` due to use of `*`)
-sudo apt install `apt list "ros-$ROS_DISTRO-*" 2> /dev/null | grep "/" | awk -F/ '{print $1}' | grep -v -e ros-$ROS_DISTRO-ros1-bridge -e ros-$ROS_DISTRO-turtlebot2- -e ros-$ROS_DISTRO.*-dbgsym -e ros-$ROS_DISTRO-.*opensplice -e ros-$ROS_DISTRO-.*connext | tr "\n" " "`
+sudo apt install `apt list "ros-$ROS_DISTRO-*" 2> /dev/null | grep '/' | awk -F/ '{print $1}' | \
+  grep -v -e ros-$ROS_DISTRO-ros1-bridge \
+  -e ros-$ROS_DISTRO-turtlebot2- \
+  -e "ros-$ROS_DISTRO.*-dbgsym" \
+  -e "ros-$ROS_DISTRO-.*opensplice" \
+  -e "ros-$ROS_DISTRO-.*connext" | tr '\n' ' '`
 ```
 
 
