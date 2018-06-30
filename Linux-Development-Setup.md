@@ -69,7 +69,7 @@ Create a workspace and clone all repos:
 mkdir -p ~/ros2_ws/src
 cd ~/ros2_ws
 wget https://raw.githubusercontent.com/ros2/ros2/release-latest/ros2.repos
-vcs-import src < ros2.repos
+vcs import src < ros2.repos
 ```
 
 > Note: if you want to get all of the latest bug fixes then you can try the "tip" of development by replacing `release-latest` in the URL above with `master`. The `release-latest` is preferred by default because it goes through more rigorous testing on release than changes to master do. See also [Maintaining a Source Checkout](https://github.com/ros2/ros2/wiki/Maintaining-a-Source-Checkout).
