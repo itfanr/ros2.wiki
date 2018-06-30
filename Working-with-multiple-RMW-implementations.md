@@ -33,31 +33,7 @@ To have multiple RMW implementations available for use you must have installed o
 
 ---
 
-<details>
-<summary>In beta 1 and earlier choosing an RMW implementation differs for c++ and python</summary>
-
-### C++
-
-In the beta 1 and earlier releases the ROS 2 C++ demos ([demo_nodes_cpp](https://github.com/ros2/demos/tree/master/demo_nodes_cpp/src)) are configured to build a version of each executable for all RMW implementations that have been built.
-For example, for the simple "talker" publisher demo, if you have both Fast RTPS and Connext RMW implementations installed, the following executables are created:
-
-- a C++ executable named `talker__rmw_fastrtps_cpp` which uses a C++ RMW implementation for Fast RTPS
-- a C++ executable named `talker__rmw_connext_cpp` which uses a C++ RMW implementation for Connext
-- a C++ executable named `talker` which uses the default RMW implementation
-
-### Python
-
-In the beta 1 and earlier releases the "talker" demo can be configured to use a particular RMW implementation through the use of the `RCLPY_IMPLEMENTATION` environment variable.
-For example, to specify that the `rmw_fastrtps_cpp` RMW implementation is to be used, on Linux you can run:
-
-```bash
-RCLPY_IMPLEMENTATION=rmw_fastrtps_cpp talker_py
-```
-</details>
-
-### Beta 2 and Later
-
-Starting in Beta 2 and above both C++ and python nodes support an environment variable `RMW_IMPLEMENTATION`.
+Starting in Beta 2 and above both C++ and Python nodes support an environment variable `RMW_IMPLEMENTATION`.
 To choose a different RMW implemenation you can set the environment variable `RMW_IMPLEMENTATION` to a specific implementation identifier.
 
 To run the talker demo using the C++ and listener using python with the RMW implementation for connext:
