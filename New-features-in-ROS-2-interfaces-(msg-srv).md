@@ -10,4 +10,5 @@ There are use cases in which it's important to be able to place an upper bound o
 * **bounded strings**: Whereas the ROS 1 IDL allows unbounded strings (e.g., `string foo`), the ROS 2 IDL further allows bounded strings (e.g., `string<=5 bar`).
 * **default values**: Whereas the ROS 1 IDL allows constant fields (e.g., `int32 X=123`), the ROS 2 IDL further allows default values to be specified (e.g., `int32 X 123`).
 The default value is used when constructing a message/service object and can be subsequently overridden by assigning to the field.
-*Note: as of Beta 1, default values are supported only for numeric types, arrays of numeric types and strings (with no escaping or encoding).*
+*Note: in ROS Ardent, default values are not supported for complex types or string arrays or strings with encoding.
+*Note: in ROS Bouncy, default values are not supported for complex types or string with encoding.

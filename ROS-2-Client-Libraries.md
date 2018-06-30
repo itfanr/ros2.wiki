@@ -40,7 +40,7 @@ In addition to making the client libraries light-weight, an advantage of having 
 If any changes are made to the logic/behavior of the functionality in the core RCL -- namespaces, for example -- all client libraries that use the RCL will have these changes reflected.
 Furthermore, having the common core means that maintaining multiple client libraries becomes less work when it comes to bug fixes.
 
-[The API documentation for the RCL can be found here.](http://docs.ros2.org/beta1/api/rcl/)
+[The API documentation for the RCL can be found here.](http://docs.ros2.org/latest/api/rcl/)
 
 
 ## Language-specific functionality

@@ -107,12 +107,3 @@ Error getting RMW implementation identifier / RMW implementation not installed (
 ```
 
 If this occurs, double check that your ROS 2 installation includes support for the RMW implementation that you have specified in the `RMW_IMPLEMENTATION` environment variable.
-
-#### ROS 2 beta 2 and later
-
-In ROS 2 beta 2 / beta 3, specifying an invalid RMW implementation does not cause an error if support for only one implementation is installed.
-If you want to be certain that a particular RMW implementation is being used, you can set the `RCL_ASSERT_RMW_ID_MATCHES` environment variable, which will only allow nodes to be created with that RMW implementation.
-
-```
-RCL_ASSERT_RMW_ID_MATCHES=rmw_connext_cpp RMW_IMPLEMENTATION=rmw_connext_cpp ros2 run demo_nodes_cpp talker
-```

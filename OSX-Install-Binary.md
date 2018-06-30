@@ -117,8 +117,6 @@ In another terminal, set up the ROS 2 environment and then run a `listener`:
 
     ros2 run demo_nodes_cpp listener
 
-_For Beta 1 releases and earlier, invoke the executables directly by calling "`talker`" and "`listener`"._
-
 You should see the `talker` saying that it's `Publishing` messages and the `listener` saying `I heard` those messages.
 Hooray!
 
