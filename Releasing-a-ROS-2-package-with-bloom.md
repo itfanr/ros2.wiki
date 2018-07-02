@@ -8,13 +8,19 @@ For ROS 2 Bouncy:
 * `bloom` >= 0.6.6
 * `catkin_pkg` >= 0.4.5
 
-### Step 4: Ensure that you have the latest version of bloom and catkin_pkg
-See above version requirements. The following command should do the trick:
+#### Ensure that you have the latest version of bloom and catkin_pkg
+
+See above version requirements.
+
+* Make sure you have the ros repositories in your sources (see [Instructions](https://github.com/ros2/ros2/wiki/Linux-Install-Debians#setup-sources))
+
+* Install the latest version of bloom and catkin_pkg:
 ```
 sudo apt install python-catkin-pkg python-bloom
 ```
 
 ### Differences from ROS 1 Bloom
+
 If you've bloomed packages before in ROS 1, ROS 2's requirements will look familiar.
 
 ROS 2 uses a forked rosdistro index located at https://github.com/ros2/rosdistro.
@@ -25,4 +31,5 @@ export ROSDISTRO_INDEX_URL='https://raw.githubusercontent.com/ros2/rosdistro/ros
 ```
 
 ## Procedure
+
 Same as in ROS 1: [[Following this tutorial| http://wiki.ros.org/bloom/Tutorials/FirstTimeRelease]]
