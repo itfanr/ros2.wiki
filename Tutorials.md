@@ -30,7 +30,7 @@
 
 ## ROS 2 Demos
 * [Use quality-of-service settings to handle lossy networks](Quality-Of-Service)
-* [Managed Nodes](Managed-Nodes)
+* [Management of nodes with managed lifecycles](Managed-Nodes)
 * [Efficient intra-process communication](Intra-Process-Communication)
 * [Bridge communication between ROS 1 and ROS 2](https://github.com/ros2/ros1_bridge/blob/master/README.md)
 * [Recording and playback of topic data with rosbag using the ROS 1 bridge](Rosbag-with-ROS1-Bridge)
