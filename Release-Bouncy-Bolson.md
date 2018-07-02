@@ -18,13 +18,13 @@ Binary packages as well as instructions for how to compile from source are provi
 
 ### Features
 
-- New launch system featuring a much more capable and flexible Python API.
-- Parameters can be passed as command line arguments to C++ executables.
-- Static remapping via [command line arguments](https://github.com/ros2/ros2/wiki/Node-arguments).
+- [[New launch system|Launch-system]] featuring a much more capable and flexible Python API.
+- Parameters can be passed as [[command line arguments|Node-arguments]] to C++ executables.
+- Static remapping via [[command line arguments|Node-arguments]].
 - Various improvements to the Python client library.
 - Support to publish and subscribe serialized data.
   This is the foundation for the upcoming work towards a native rosbag implementation.
-- More command line tools, e.g. for working with parameters and lifecycle states.
+- More [[command line tools|Introspection-with-command-line-tools]], e.g. for working with parameters and lifecycle states.
 - Binary packages / fat archives support three RMW implementations by default (without the need to build from source):
   - eProsima's FastRTPS (default)
   - RTI's Connext
