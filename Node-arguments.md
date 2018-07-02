@@ -38,7 +38,9 @@ See [the logging page](https://github.com/ros2/ros2/wiki/Logging#command-line-co
 
 ## Parameters
 
-Setting parameters from the command-line is currently supported in the form of yaml files on C++ nodes.
+_Parameters are currently only supported for C++ nodes._
+
+Setting parameters from the command-line is currently supported in the form of yaml files.
 
 [See here](https://github.com/ros2/rcl/tree/master/rcl_yaml_param_parser) for examples of the yaml file syntax. As an example, save the following as `demo_params.yaml`
 
