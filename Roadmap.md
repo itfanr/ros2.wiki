@@ -11,17 +11,10 @@ This is a list of the features targeted for development in the future.
 
 *Subject to change.*
 
-### Next release (Summer 2018)
+### Next release (Winter 2018)
 
-The feature list for this release will be filled out after the *Ardent* release.
 
-- Command line parameters and parameters from a yaml file
-- Static remapping, a la ROS Names: http://wiki.ros.org/Names
-- Launch system using components and life-cycle
-- rosbag native in ROS 2
-- Reconsider mapping of namespaces to DDS partitions
-
-Additional items can be added during the cycle if the progress and/or resources permit.
+The feature list for this release will be filled out after the *Bouncy* release.
 
 ### Future (in no specific order)
 
@@ -37,17 +30,13 @@ Additional items can be added during the cycle if the progress and/or resources 
 #### Infrastructure and tools
 
 - Building
-  - Work towards a [[universal build tool|http://design.ros2.org/articles/build_tool.html]]
-  - Support for `devel` and `pull request` jobs on the [[ROS 2 buildfarm|http://build.ros2.org]]
+  - Support for `pull request` jobs on the [[ROS 2 buildfarm|http://build.ros2.org]]
   - Support to generate "fat" packages / archives
   - Windows and Mac OS packages
-- Release
-  - Future releases of ROS 2 (as of summer 2018) will likely target the next Ubuntu LTS 18.04
-  - Allow releasing packages into ROS 2 using ready-to-use tools
 - Documentation
   - Platform for documentation (like wiki.ros.org), allow easy contributions as well as optionally facilitate a review process
   - Support for `doc` jobs on the [[ROS 2 buildfarm|http://build.ros2.org]]
-  - Consider consolidating with design.ros.org
+  - Consider consolidating with design.ros2.org
   - Provide three different kinds of content:
     - "demos" to show features and cover them with tests
     - "examples" to show a simple/minimalistic usage which might have multiple ways to do something
@@ -55,6 +44,7 @@ Additional items can be added during the cycle if the progress and/or resources 
 
 #### New features
 
+- Native rosbag implementation
 - Expose matched publisher / subscriber count (rather than only based on the topic name)
 - Actions in ROS 2
   - Add pre-emption for services
