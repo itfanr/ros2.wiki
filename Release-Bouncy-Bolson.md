@@ -20,7 +20,7 @@ Binary packages as well as instructions for how to compile from source are provi
 
 - New launch system featuring a much more capable and flexible Python API.
 - Parameters can be passed as command line arguments to C++ executables.
-- Static remapping via command line arguments is supported for C++ executables.
+- Static remapping via [command line arguments](https://github.com/ros2/ros2/wiki/Node-arguments).
 - Various improvements to the Python client library.
 - Support to publish and subscribe serialized data.
   This is the foundation for the upcoming work towards a native rosbag implementation.
