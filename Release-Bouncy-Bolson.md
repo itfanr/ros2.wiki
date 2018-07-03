@@ -14,15 +14,17 @@ This version of ROS 2 is supported on four platforms (see [REP 2000](http://www.
 - Mac OS X 10.12 (Sierra)
 - Windows 10 with Visual Studio 2017
 
-Binary packages as well as instructions for how to compile from source are provided for all 3 platforms (see [install instructions](Installation) as well as [documentation](http://docs.ros2.org/bouncy/)).
+Binary packages as well as instructions for how to compile from source are provided (see [install instructions](Installation) as well as [documentation](http://docs.ros2.org/bouncy/)).
 
 ### Features
+
+#### New features in this ROS 2 release
 
 - [[New launch system|Launch-system]] featuring a much more capable and flexible Python API.
 - Parameters can be passed as [[command line arguments|Node-arguments]] to C++ executables.
 - Static remapping via [[command line arguments|Node-arguments]].
 - Various improvements to the Python client library.
-- Support to publish and subscribe serialized data.
+- Support for publishing and subscribing to serialized data.
   This is the foundation for the upcoming work towards a native rosbag implementation.
 - More [[command line tools|Introspection-with-command-line-tools]], e.g. for working with parameters and lifecycle states.
 - Binary packages / fat archives support three RMW implementations by default (without the need to build from source):
@@ -30,7 +32,7 @@ Binary packages as well as instructions for how to compile from source are provi
   - RTI's Connext
   - ADLINK's OpenSplice
 
-For a more detailed description including features available since earlier releases please see the [[Features]] page.
+For an overview of all features available, including those from earlier releases, please see the [[Features]] page.
 
 #### Changes since the Ardent release
 
