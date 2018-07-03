@@ -1,7 +1,5 @@
 ### ROS 2 Bouncy Bolson (codename 'bouncy'; June 2018)
 
-**This page is in progress - Bouncy has not been released yet.**
-
 Welcome to the latest release of ROS 2 software named *Bouncy Bolson*!
 
 ### Supported Platforms
@@ -49,4 +47,6 @@ Changes since the [Ardent Apalone](Release-Ardent-Apalone) release:
 
 ### Known Issues
 
-None at the moment.
+- New-style launch files [may hang on shutdown](https://github.com/ros2/launch/issues/89) for some combinations of platform and RMW implementation.
+- Static remapping of namespaces [not working correctly](https://github.com/ros2/rcl/issues/262) when addressed to a particular node.
+- [Opensplice error messages may be printed](https://github.com/ros2/rmw_opensplice/issues/237) when using `ros2 param` and `ros2 lifecycle` command-line tools.
