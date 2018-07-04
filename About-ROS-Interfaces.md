@@ -87,7 +87,7 @@ Currently default values are not supported for string arrays and complex types (
 
 Defining a default value is done by adding a third element to the field definition line, i.e:
 ```
-fieldname fieldtype fielddefaultvalue
+fieldtype fieldname fielddefaultvalue
 ```
 
 For example:
