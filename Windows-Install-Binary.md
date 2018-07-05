@@ -38,7 +38,7 @@ Run the installer with default parameters. Then, define environment variables (t
 
 If you already have a paid version of Visual Studio 2015 (Professional, Enterprise), skip this step.
 
-Microsoft provides a free of charge version of Visual Studio 2015, named Community, which can be used to build applications that use ROS2:
+Microsoft provides a free of charge version of Visual Studio 2015, named Community, which can be used to build applications that use ROS 2:
 
 https://www.visualstudio.com/vs/older-downloads/
 
@@ -60,7 +60,7 @@ Ensure that the correct features will be installed:
 
 If you already have a paid version of Visual Studio 2017 (Professional, Enterprise), skip this step.
 
-Microsoft provides a free of charge version of Visual Studio 2017, named Community, which can be used to build applications that use ROS2:
+Microsoft provides a free of charge version of Visual Studio 2017, named Community, which can be used to build applications that use ROS 2:
 
 https://visualstudio.microsoft.com/downloads/
 
@@ -149,7 +149,9 @@ python -m pip install -U catkin_pkg empy pyparsing pyyaml setuptools
 
 * Go the releases page: https://github.com/ros2/ros2/releases
 * Download the latest package for Windows, e.g., `ros2-package-windows-AMD64.zip`.
-  * Note: there may be more than one binary download option which might cause the file name to differ.
+  * Notes:
+    * there may be more than one binary download option which might cause the file name to differ.
+    * [ROS Bouncy only] To download the ROS 2 debug libraries you'll need to download `ros2-bouncy-windows-Debug-AMD64.zip`
 * Unpack the zip file somewhere (we'll assume `C:\dev\ros2`).
   * Note: There seems to be an issue where extracting the zip file with 7zip causes RViz to crash on startup. Extract the zip file using the Windows explorer to prevent this.
 
