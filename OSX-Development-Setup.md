@@ -4,7 +4,7 @@
 
 We support OS X 10.12.x.
 
-However, some older versions like 10.11.x and 10.10.x are known to work as well.
+However, some new versions like 10.13.x and some older versions like 10.11.x and 10.10.x are known to work as well.
 
 ## Install prerequisites
 
