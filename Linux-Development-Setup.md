@@ -14,51 +14,47 @@ sudo update-locale LC_ALL=en_US.UTF-8 LANG=en_US.UTF-8
 export LANG=en_US.UTF-8
 ```
 
-## Add the ROS apt repository
+## System setup
 
-First make sure you have the ROS apt repositories added to your system, if not:
+### Add the ROS 2 apt repository
 
-```
-sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu `lsb_release -cs` main" > /etc/apt/sources.list.d/ros-latest.list'
-sudo apt-key adv --keyserver ha.pool.sks-keyservers.net --recv-keys 421C365BD9FF1F717815A3895523BAEEB01FA116
-```
+First make sure you have the ROS 2 apt repositories added to your system, if not refer to the Setup Sources section of [this guide](https://github.com/ros2/ros2/wiki/Linux-Install-Debians#setup-sources)
 
-If you can not download key from keyserver, try again using below command.
+### Install development tools and ROS tools
 
-```
-sudo apt-key adv --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys 421C365BD9FF1F717815A3895523BAEEB01FA116
-```
-
-## How to setup the development environment?
-
-Install GCC, G++ CMake, Python 3 EmPy package (custom packages which don't collide) and setuptools:
-
-```
-sudo apt update
-sudo apt install git wget
-sudo apt install build-essential cppcheck cmake libopencv-dev python-empy python3-catkin-pkg-modules python3-dev python3-empy python3-nose python3-pip python3-pyparsing python3-setuptools python3-vcstool python3-yaml libtinyxml-dev libeigen3-dev libassimp-dev libpoco-dev
-# [Ubuntu 16.04] you will need a newer setuptools version than the one available from Debian
-sudo -H python3 -m pip install -U setuptools
-sudo apt install python3-colcon-common-extensions
-# dependencies for testing
-sudo apt install clang-format pydocstyle pyflakes python3-coverage python3-mock python3-pep8 uncrustify
-# Install argcomplete for command-line tab completion from the ROS2 tools.
-# Install from pip rather than from apt the version in Ubuntu is too old:
-sudo -H python3 -m pip install argcomplete
-# additional testing dependencies from pip (because not available on Ubuntu)
-sudo -H python3 -m pip install flake8 flake8-blind-except flake8-builtins flake8-class-newline flake8-comprehensions flake8-deprecated flake8-docstrings flake8-import-order flake8-quotes
-# [Ubuntu 18.04] Install pytest and pytest plugins
-sudo apt install python3-pytest python3-pytest-cov python3-pytest-runner
-# [Ubuntu 16.04] Install pytest and pytest plugins from pip
-sudo -H python3 -m pip install pytest pytest-cov pytest-runner
-# additional pytest plugins unavailable from Debian
-sudo -H python3 -m pip install pytest-repeat pytest-rerunfailures
-# dependencies for FastRTPS
-sudo apt install libasio-dev libtinyxml2-dev
-# [Ubuntu 16.04] install dependencies for building poco
-sudo apt install libexpat1-dev libpcre3-dev libsqlite3-dev zlib1g-dev
-# dependencies for RViz
-sudo apt install libcurl4-openssl-dev libfreetype6-dev libgles2-mesa-dev libglu1-mesa-dev libqt5core5a libqt5gui5 libqt5opengl5 libqt5widgets5 libxaw7-dev libxrandr-dev qtbase5-dev
+```bash
+sudo apt update && sudo apt install -y \
+  build-essential \
+  git \
+  python3-colcon-common-extensions \
+  python3-pip \
+  python3-rosdep \
+  python3-vcstool \
+  wget
+# install some pip packages needed for testing
+sudo -H python3 -m pip install -U \
+  argcomplete \
+  flake8 \
+  flake8-blind-except \
+  flake8-builtins \
+  flake8-class-newline \
+  flake8-comprehensions \
+  flake8-deprecated \
+  flake8-docstrings \
+  flake8-import-order \
+  flake8-quotes \
+  pytest-repeat \
+  pytest-rerunfailures
+# [Ubuntu 16.04] install extra packages not available or recent enough on Xenial
+python3 -m pip install -U \
+  pytest \
+  pytest-cov \
+  pytest-runner \
+  setuptools
+# install Fast-RTPS dependencies
+sudo apt install --no-install-recommends -y \
+  libasio-dev \
+  libtinyxml2-dev
 ```
 
 ### Get ROS 2.0 code
@@ -74,6 +70,15 @@ vcs import src < ros2.repos
 
 > Note: if you want to get all of the latest bug fixes then you can try the "tip" of development by replacing `release-latest` in the URL above with `master`. The `release-latest` is preferred by default because it goes through more rigorous testing on release than changes to master do. See also [Maintaining a Source Checkout](https://github.com/ros2/ros2/wiki/Maintaining-a-Source-Checkout).
 
+### Install dependencies using rosdep
+
+```bash
+export ROSDISTRO_INDEX_URL='https://raw.githubusercontent.com/ros2/rosdistro/ros2/index.yaml'
+sudo rosdep init
+rosdep update
+rosdep install --from-paths src --ignore-src --rosdistro bouncy -y --skip-keys "console_bridge fastcdr fastrtps libopensplice67 rti-connext-dds-5.3.1 urdfdom_headers"
+```
+
 ### Install more DDS implementations (Optional)
 
 ROS 2.0 builds on top of DDS.
@@ -87,10 +92,7 @@ By default we include eProsima's FastRTPS in the workspace and it is the default
 #### PrismTech OpenSplice Debian Packages built by OSRF
 
 
-Set up the ROS 2 repository by following the [Setup Sources](https://github.com/ros2/ros2/wiki/Linux-Install-Debians#setup-sources) section of [this guide](https://github.com/ros2/ros2/wiki/Linux-Install-Debians#setup-sources).
-
 ```
-sudo apt update
 sudo apt install libopensplice67  # from repo.ros2.org
 ```
 
@@ -133,10 +135,8 @@ export RTI_LICENSE_FILE=path/to/rti_license.dat
 You can install a Debian package of RTI Connext availabel on the ROS 2 apt repositories.
 You will need to accept a license from RTI.
 
-Set up the ROS 2 repository by following the Setup Sources section of [this guide](https://github.com/ros2/ros2/wiki/Linux-Install-Debians#setup-sources).
-
 ```
-sudo apt update && sudo apt install -q -y \
+sudo apt install -q -y \
     rti-connext-dds-5.3.1  # from repo.ros2.org
 ```
 
