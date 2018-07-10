@@ -11,16 +11,28 @@ This is a list of the features targeted for development in the future.
 
 *Subject to change.*
 
-### Next release (Winter 2018)
+### Next release - Crystal Clemmys (December 2018)
 
+The [meta ticket](https://github.com/ros2/ros2/issues/529) on GitHub contains an up-to-date state of the ongoing high level tasks as well as references specific tickets with more details.
 
-The feature list for this release will be filled out after the *Bouncy* release.
+- Support parameters in rclpy
+- Time: support for simtime, clock / time in Python, rates / timers using specific clocks, using same clock in tf2
+- Port image_transport to ROS 2
+- Launch: support life cycle, support components, nesting, launch in containers, pass parameters
+- Rosbag: record / playback binary messages, C++ API, Python CLI
+- Port gazebo_ros_pkgs to ROS 2: the "main" plugins
+- Port robot_web_tools
+- Actions: code generation, server / client API
+- IDL format: using `IDL 4.2` to specify ROS interfaces (msgs, srvs, actions), leverage new features like grouping and various annotations (comments, units)
+- Improve MISRA compliance, audit memory management
+- Buildfarm: keep non-latest .deb files, "incremental" CI job building of fat archive, CI jobs testing branches across repos, support nvidia-docker for testing with e.g. Gazebo
+- Documentation infrastructure: rosindex-like page to browse/search metadata of ROS 2 packages, support generating docs from e.g. `.rst` files
+- Performance testing
 
 ### Future (in no specific order)
 
 #### Design / Concept
 
-- Revise IDL file format, consider desired features (grouping, comments, etc.), suitability of existing formats like `IDL 4.2`
 - Support for non-ASCII strings in messages / services
 - Progress on migration plan
 - Reconsider 1-to-1 mapping of ROS nodes to DDS participants
@@ -30,7 +42,6 @@ The feature list for this release will be filled out after the *Bouncy* release.
 #### Infrastructure and tools
 
 - Building
-  - Support for `pull request` jobs on the [[ROS 2 buildfarm|http://build.ros2.org]]
   - Support to generate "fat" packages / archives
   - Windows and Mac OS packages
 - Documentation
@@ -44,19 +55,12 @@ The feature list for this release will be filled out after the *Bouncy* release.
 
 #### New features
 
-- Native rosbag implementation
 - Expose matched publisher / subscriber count (rather than only based on the topic name)
-- Actions in ROS 2
-  - Add pre-emption for services
-- Feature parity across languages
-  - Parameters in C and Python
-  - ROS Time concepts in Python
 - Logging improvements
   - Configuration specified in a file
   - Log to file
   - Log to `rosout` topic
   - C++ stream operators
-- Provide standard way to create and use components
 - Additional Graph API features
   - a la ROS 1 Master API: http://wiki.ros.org/ROS/Master_API
 - Remapping
@@ -74,7 +78,7 @@ The feature list for this release will be filled out after the *Bouncy* release.
 - Support more DDS / RTPS implementations:
   - Connext dynamic
   - RTI's micro implementation
-- Gazebo support
+  - Eclipse Cyclone DDS (former ADLINK OpenSplice)
 - robot_pose_ekf or robot_localization
 - move_base
 - security improvements:
