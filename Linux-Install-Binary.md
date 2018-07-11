@@ -36,11 +36,11 @@ See the [[development instructions|Linux-Development-Setup#add-the-ros-2-apt-rep
 
         rosdep install --from-paths ros2-linux/share --ignore-src --rosdistro bouncy -y --skip-keys "console_bridge fastcdr fastrtps libopensplice67 osrf_testing_tools_cpp poco_vendor rti-connext-dds-5.3.1 tinyxml_vendor tinyxml2_vendor urdfdom urdfdom_headers"
 
-### Installing the python3 libraries (Xenial only)
-        sudo apt install -y libpython3-dev
-
 1. *Optional*: if you want to use the ROS 1<->2 bridge, then you must also install ROS 1.
   Follow the normal install instructions: http://wiki.ros.org/kinetic/Installation/Ubuntu
+
+### Installing the python3 libraries (Xenial only)
+        sudo apt install -y libpython3-dev
 
 ## Install additional DDS implementations (optional)
 
