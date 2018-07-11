@@ -6,47 +6,38 @@ As of Beta 2 there are also [[Debian packages|Linux-Install-Debians]] available.
 
 ## System Requirements
 
-We support Ubuntu Linux Bionic Beaver 18.04 on 64-bit x86 and 64-bit ARM.
+We support Ubuntu Linux Bionic Beaver (18.04) and Ubuntu Xenial Xerus (16.04) on 64-bit x86 and 64-bit ARM.
 
 Note: Ardent and beta versions supported Ubuntu Xenial Xerus 16.04.
 
-## Add the ROS apt repository
+## Add the ROS 2 apt repository
 
-See the [[development instructions|Linux-Development-Setup#add-the-ros-apt-repository]].
+See the [[development instructions|Linux-Development-Setup#add-the-ros-2-apt-repository]].
 
-## Installing prerequisites
+## Downloading ROS 2
 
-1. Install runtime dependencies and wget:
+* Go the releases page: https://github.com/ros2/ros2/releases
+* Download the latest package for Linux; let's assume that it ends up at `~/Downloads/ros2-bouncy-linux-x86_64.tar.bz2`.
+  * Note: there may be more than one binary download option which might cause the file name to differ.
+* Unpack it:
 
-        sudo apt update && sudo apt install -q -y \
-            libopencv-core3.2 \
-            libopencv-imgproc3.2 \
-            libopencv-highgui3.2 \
-            libasio-dev \
-            libeigen3-dev \
-            libtinyxml2.6.2v5 \
-            libtinyxml2-6 \
-            libcurl4 \
-            libfreetype6 \
-            libgles2-mesa-dev \
-            libglu1-mesa-dev \
-            libpocofoundation50 \
-            libqt5core5a \
-            libqt5gui5 \
-            libqt5opengl5 \
-            libqt5widgets5 \
-            libssl1.1 \
-            libx11-dev \
-            libxaw7 \
-            openssl \
-            python3-argcomplete \
-            python3-catkin-pkg-modules \
-            python3-empy \
-            python3-pip \
-            python3-pyparsing \
-            python3-setuptools \
-            python3-yaml \
-            wget
+        mkdir -p ~/ros2_install
+        cd ~/ros2_install
+        tar xf ~/Downloads/ros2-bouncy-linux-x86_64.tar.bz2
+
+## Installing and initializing rosdep
+
+        sudo apt install -y python3-rosdep
+        export ROSDISTRO_INDEX_URL='https://raw.githubusercontent.com/ros2/rosdistro/ros2/index.yaml'
+        rosdep init
+        rosdep update
+
+## Installing the missing dependencies
+
+        rosdep install --from-paths ros2-linux/share --ignore-src --rosdistro bouncy -y --skip-keys "console_bridge fastcdr fastrtps libopensplice67 osrf_testing_tools_cpp poco_vendor rti-connext-dds-5.3.1 tinyxml_vendor tinyxml2_vendor urdfdom urdfdom_headers"
+
+### Installing the python3 libraries (Xenial only)
+        sudo apt install -y libpython3-dev
 
 1. *Optional*: if you want to use the ROS 1<->2 bridge, then you must also install ROS 1.
   Follow the normal install instructions: http://wiki.ros.org/kinetic/Installation/Ubuntu
@@ -63,7 +54,6 @@ If you would like to use one of the other vendors you will need to install their
 ### Adlink OpenSplice
 
 To use OpenSplice you can install a Debian package built by OSRF.
-Set up the ROS 2 repository by following the Setup Sources section of [this guide](https://github.com/ros2/ros2/wiki/Linux-Install-Debians#setup-sources), and then install it with:
 
         sudo apt update && sudo apt install -q -y \
             libopensplice67
@@ -80,23 +70,10 @@ export RTI_LICENSE_FILE=path/to/rti_license.dat
 You can install a Debian package of RTI Connext built by OSRF.
 You will need to accept a license from RTI.
 
-Set up the ROS 2 repository by following the Setup Sources section of [this guide](https://github.com/ros2/ros2/wiki/Linux-Install-Debians#setup-sources), and then install the package with:
-
         sudo apt update && sudo apt install -q -y \
             rti-connext-dds-5.3.1
 
 If you want to install the Connext DDS-Security plugins please refer to [this page](https://github.com/ros2/ros2/wiki/Install-Connext-Security-Plugins)
-
-## Downloading ROS 2
-
-* Go the releases page: https://github.com/ros2/ros2/releases
-* Download the latest package for Linux; let's assume that it ends up at `~/Downloads/ros2-package-linux-x86_64.tar.bz2`.
-  * Note: there may be more than one binary download option which might cause the file name to differ.
-* Unpack it:
-
-        mkdir -p ~/ros2_install
-        cd ~/ros2_install
-        tar xf ~/Downloads/ros2-package-linux-x86_64.tar.bz2
 
 ## Try some examples
 
