@@ -74,7 +74,7 @@ Then you can continue installing other Python dependencies:
 > pip install -U catkin_pkg EmPy pyparsing pyyaml
 ```
 
-Next install testing tools like `py.test` and others:
+Next install testing tools like `pytest` and others:
 
 ```
 > pip install -U pytest coverage mock
