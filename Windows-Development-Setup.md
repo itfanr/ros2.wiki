@@ -40,7 +40,7 @@ Now we are ready to install some our tools that we use to help in developing ROS
 Let's start with `vcstool`:
 
 ```
-> pip install vcstool
+> pip install -U vcstool
 ```
 
 You can test it out by just running `vcs` (you should be able to do this in the same cmd prompt).
@@ -70,19 +70,19 @@ Next install the latest version of `setuptools` and `pip`:
 Then you can continue installing other Python dependencies:
 
 ```
-> pip install catkin_pkg EmPy pyparsing pyyaml
+> pip install -U catkin_pkg EmPy pyparsing pyyaml
 ```
 
 Next install testing tools like `py.test` and others:
 
 ```
-> pip install pytest coverage mock
+> pip install -U pytest coverage mock
 ```
 
 Next install linters and checkers like `flake8` and others:
 
 ```
-> pip install flake8 flake8-blind-except flake8-builtins flake8-class-newline flake8-comprehensions flake8-deprecated flake8-docstrings flake8-import-order flake8-quotes pep8 pydocstyle
+> pip install -U flake8 flake8-blind-except flake8-builtins flake8-class-newline flake8-comprehensions flake8-deprecated flake8-docstrings flake8-import-order flake8-quotes pep8 pydocstyle
 ```
 
 Next install cppcheck:
