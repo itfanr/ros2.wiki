@@ -64,8 +64,9 @@ Also, you should install `curl`:
 Next install the latest version of `setuptools` and `pip`:
 
 ```
-> pip install -U setuptools pip
+> <PATH_TO_PYTHON_EXECUTABLE> -m pip install -U setuptools pip
 ```
+Where `PATH_TO_PYTHON_EXECUTABLE` looks like: `c:\python36\python.exe`
 
 Then you can continue installing other Python dependencies:
 
