@@ -114,13 +114,13 @@ Assuming you unpacked it to `C:\opencv`, type the following on a Command Prompt 
 setx -m OpenCV_DIR C:\opencv
 ```
 
-Since you are using a precompiled ROS version, we have to tell it where to find the OpenCV libraries. Assuming you were extracting OpenCV to `c:\dev\` you have to extend the `PATH` variable to `c:\dev\opencv\x64\vc15\bin`
+Since you are using a precompiled ROS version, we have to tell it where to find the OpenCV libraries. You have to extend the `PATH` variable to `c:\opencv\x64\vc15\bin`
 
 #### In ardent and earlier
 
 These releases used OpenCV 2. You can download a precompiled version of OpenCV 2.4.13.2 from https://github.com/ros2/ros2/releases/download/release-beta2/opencv-2.4.13.2-vc14.VS2015.zip
 
-Since you are using a precompiled ROS version, we have to tell it where to find the OpenCV libraries. Assuming you were extracting OpenCV to `c:\dev\` you have to extend the `PATH` variable to `c:\dev\opencv-2.4.13.2-vc14.VS2015\x64\vc14\bin`
+Since you are using a precompiled ROS version, we have to tell it where to find the OpenCV libraries. Assuming you were extracting OpenCV to `c:\` you have to extend the `PATH` variable to `c:\opencv-2.4.13.2-vc14.VS2015\x64\vc14\bin`
 
 ### Install dependencies
 There are a few dependencies not available in the Chocolatey package database. In order to ease the manual installation process, we provide the necessary Chocolatey packages.
