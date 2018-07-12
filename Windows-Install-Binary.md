@@ -125,6 +125,15 @@ Since you are using a precompiled ROS version, we have to tell it where to find 
 ### Install dependencies
 There are a few dependencies not available in the Chocolatey package database. In order to ease the manual installation process, we provide the necessary Chocolatey packages.
 
+As some chocolatey packages rely on it, we start by installing CMake
+
+```
+> choco install -y cmake
+```
+
+You will need to append the CMake bin folder `C:\Program Files\CMake\bin` to the PATH (you can do this by clicking the Windows icon, typing "Environment Variables", then clicking on "Edit the system environment variables".
+In the resulting dialog, click "Environment Variables", the click "Path" on the bottom pane, then click "Edit" and add the path).
+
 Please download these packages from [this](https://github.com/ros2/choco-packages/releases/latest) GitHub repository. 
  * asio.1.12.1.nupkg
  * eigen-3.3.4.nupkg
