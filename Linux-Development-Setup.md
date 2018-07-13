@@ -28,7 +28,7 @@ sudo apt update && sudo apt install -y \
   git \
   python3-colcon-common-extensions \
   python3-pip \
-  python3-rosdep \
+  python-rosdep \
   python3-vcstool \
   wget
 # install some pip packages needed for testing
@@ -73,7 +73,6 @@ vcs import src < ros2.repos
 ### Install dependencies using rosdep
 
 ```bash
-export ROSDISTRO_INDEX_URL='https://raw.githubusercontent.com/ros2/rosdistro/ros2/index.yaml'
 sudo rosdep init
 rosdep update
 rosdep install --from-paths src --ignore-src --rosdistro bouncy -y --skip-keys "console_bridge fastcdr fastrtps libopensplice67 rti-connext-dds-5.3.1 urdfdom_headers"
