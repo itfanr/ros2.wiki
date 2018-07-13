@@ -142,8 +142,10 @@ sudo apt install -q -y \
 Source the setup file to set the `NDDSHOME` environment variable.
 
 ```
-source /opt/rti.com/rti_connext_dds-5.3.1/resource/scripts/rtisetenv_x64Linux3gcc5.4.0.bash 
+cd /opt/rti.com/rti_connext_dds-5.3.1/resource/scripts && source ./rtisetenv_x64Linux3gcc5.4.0.bash; cd -
 ```
+
+Note: when using `zsh` you need to be in the directory of the script when sourcing it to have it work properly
 
 Now you can build as normal and support for RTI will be built as well.
 
