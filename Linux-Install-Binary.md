@@ -27,8 +27,7 @@ See the [[development instructions|Linux-Development-Setup#add-the-ros-2-apt-rep
 
 ## Installing and initializing rosdep
 
-        sudo apt install -y python3-rosdep
-        export ROSDISTRO_INDEX_URL='https://raw.githubusercontent.com/ros2/rosdistro/ros2/index.yaml'
+        sudo apt install -y python-rosdep
         rosdep init
         rosdep update
 
