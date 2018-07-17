@@ -153,6 +153,12 @@ If you want to install the Connext DDS-Security plugins please refer to [this pa
 
 ## Troubleshooting
 
+### Segmentation Fault when using `pyenv`
+
+`pyenv` seems to default to building Python with `.a` files, but that causes issues with `rclpy`, so it's recommended to build Python with Frameworks enabled on macOS when using `pyenv`:
+
+https://github.com/pyenv/pyenv/wiki#how-to-build-cpython-with-framework-support-on-os-x
+
 ### Library not loaded; image not found
 
 If you are seeing library loading issues at runtime (either running tests or running nodes), such as the following:
