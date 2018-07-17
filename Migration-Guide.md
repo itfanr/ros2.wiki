@@ -22,7 +22,7 @@ Before being able to migrate a ROS 1 package to ROS 2 all of its dependencies mu
 ### Package manifests
 
 ROS 2 only support the format 2 of the package specification which is defined in [REP 140](http://www.ros.org/reps/rep-0140.html).
-Therefore the `package.xml` file must be update to format 2 if it uses format 1.
+Therefore the `package.xml` file must be updated to format 2 if it uses format 1.
 Since ROS 1 support both formats (1 as well as 2) it is safe to perform that conversion in the ROS 1 package.
 
 Some packages might have different names in ROS 2 so the dependencies might need to be updated accordingly.
