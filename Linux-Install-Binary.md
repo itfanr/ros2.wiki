@@ -38,7 +38,7 @@ See the [[development instructions|Linux-Development-Setup#add-the-ros-2-apt-rep
 1. *Optional*: if you want to use the ROS 1<->2 bridge, then you must also install ROS 1.
   Follow the normal install instructions: http://wiki.ros.org/kinetic/Installation/Ubuntu
 
-### Installing the python3 libraries (Xenial only)
+### Installing the python3 libraries
         sudo apt install -y libpython3-dev
 
 ## Install additional DDS implementations (optional)
