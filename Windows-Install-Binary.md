@@ -20,7 +20,7 @@ You'll use Chocolatey to install some other developer tools.
 Open a Command Prompt and type the following to install Python via Chocolatey:
 
 ```
-> choco install -y python --version 3.6.5
+> choco install -y python
 ```
 
 ### Install OpenSSL

@@ -32,7 +32,7 @@ You need the following things installed to build ROS 2:
         # Currently brew ships Python 3.7 which is incompatible with some dependencies, we have to install Python 3.6.5 here.
         brew install https://raw.githubusercontent.com/Homebrew/homebrew-core/f2a764ef944b1080be64bd88dca9a1d80130c558/Formula/python.rb
 
-        brew install wget cmake cppcheck tinyxml eigen pcre poco
+        brew install cmake cppcheck eigen pcre poco python3 tinyxml wget
 
         # install dependencies for Fast-RTPS if you are using it
         brew install asio tinyxml2

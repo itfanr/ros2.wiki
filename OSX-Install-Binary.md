@@ -20,8 +20,7 @@ You need the following things installed before installing ROS 2.
 
 - Use `brew` to install more stuff:
 
-        # Currently brew ships Python 3.7 which is incompatible with some dependencies, we have to install Python 3.6.5 here.
-        brew install https://raw.githubusercontent.com/Homebrew/homebrew-core/f2a764ef944b1080be64bd88dca9a1d80130c558/Formula/python.rb
+        brew install python3
 
         # install asio and tinyxml2 for Fast-RTPS
         brew install asio tinyxml2
