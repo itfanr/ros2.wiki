@@ -161,8 +161,8 @@ https://github.com/pyenv/pyenv/wiki#how-to-build-cpython-with-framework-support-
 If you are seeing library loading issues at runtime (either running tests or running nodes), such as the following:
 
 ```
-ImportError: dlopen(.../ros2_install/ros2-osx/lib/python3.6/site-packages/rclpy/_rclpy.cpython-36m-darwin.so, 2): Library not loaded: @rpath/librcl_interfaces__rosidl_typesupport_c.dylib
-  Referenced from: .../ros2_install/ros2-osx/lib/python3.6/site-packages/rclpy/_rclpy.cpython-36m-darwin.so
+ImportError: dlopen(.../ros2_install/ros2-osx/lib/python3.7/site-packages/rclpy/_rclpy.cpython-37m-darwin.so, 2): Library not loaded: @rpath/librcl_interfaces__rosidl_typesupport_c.dylib
+  Referenced from: .../ros2_install/ros2-osx/lib/python3.7/site-packages/rclpy/_rclpy.cpython-37m-darwin.so
   Reason: image not found
 ```
 
