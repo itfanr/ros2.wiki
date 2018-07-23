@@ -66,7 +66,7 @@ When filing an issue please make sure to:
 - Always build with tests enabled.
 - Always run tests locally after changes and before proposing them in a pull request.
   Besides using automated tests, also run the modified code path manually to ensure that the patch works as intended.
-- Always run CI jobs for all platforms for every pull request and include links to jobs the pull request.
+- Always run CI jobs for all platforms for every pull request and include links to the jobs in the pull request.
 
 ### kanban board (waffle.io)
 
