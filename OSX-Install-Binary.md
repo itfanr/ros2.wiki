@@ -39,7 +39,7 @@ You need the following things installed before installing ROS 2.
 
 - Install additional runtime dependencies for command-line tools:
 
-        python3 -m pip install argcomplete catkin_pkg colcon-common-extensions coverage empy flake8 flake8-blind-except flake8-builtins flake8-class-newline flake8-comprehensions flake8-deprecated flake8-docstrings flake8-import-order flake8-quotes mock nose pep8 pydocstyle pyparsing pyyaml setuptools vcstool
+        python3 -m pip install argcomplete catkin_pkg colcon-common-extensions coverage empy flake8 flake8-blind-except flake8-builtins flake8-class-newline flake8-comprehensions flake8-deprecated flake8-docstrings flake8-import-order flake8-quotes mock nose pep8 pydocstyle pyparsing pyyaml setuptools
 
         sudo pip install vcstool
 
