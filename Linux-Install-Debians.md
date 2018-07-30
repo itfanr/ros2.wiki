@@ -31,30 +31,20 @@ First set an environment variable for the ROS 2 release you want to install so i
 
 ```
 export ROS_DISTRO=bouncy  # or ardent
+sudo apt update
 ```
 
-The following commands install all ROS 2 packages with a few exceptions
-* `ros-$ROS_DISTRO-ros1-bridge` and `ros-$ROS_DISTRO-turtlebot2-*`.
-These packages will bring in ROS 1 dependencies.
-* `ros-$ROS_DISTRO-*connext*` and `ros-$ROS_DISTRO-*opensplice*`.
-These packages provide support for [[alternative RMW implementations|Working with multiple RMW implementations]] and are not required.
-Installing the connext packages requires agreeing the RTI non-commercial license.
-* `ros-$ROS_DISTRO-*-dbgsym`.
-These packages provide the debugging symbols stripped from binaries.
+Desktop Install (Recommended): ROS, RViz, demos, tutorials.
+```
+sudo apt install ros-$ROS_DISTRO-desktop
+```
+
+ROS-Base Install (Bare Bones): Communication libraries, message packages, command line tools. No GUI tools.
+```
+sudo apt install ros-$ROS_DISTRO-ros-base
+```
 
 See specific sections below for how to also install the ros1_bridge, TurtleBot packages, or alternative RMW packages.
-
-```
-sudo apt update
-sudo apt install `apt list "ros-$ROS_DISTRO-*" 2> /dev/null | \
-  grep '/' | awk -F/ '{print $1}' | \
-  grep -v -e ros-$ROS_DISTRO-ros1-bridge \
-  -e ros-$ROS_DISTRO-turtlebot2- \
-  -e "ros-$ROS_DISTRO.*-dbgsym" \
-  -e "ros-$ROS_DISTRO-.*opensplice" \
-  -e "ros-$ROS_DISTRO-.*connext" | tr '\n' ' '`
-```
-
 
 ## Environment setup
 
