@@ -48,24 +48,30 @@ See specific sections below for how to also install the ros1_bridge, TurtleBot p
 
 ## Environment setup
 
-Set up your environment by sourcing the following file (you may want to add this to your `.bashrc`).
+### (optional) Install argcomplete
+
+ROS 2 commadline tools use argcomplete to autocompletion. So if you want autocompletion, installing argcomplete is necessary.
+
+#### Ubuntu 18.04
+
 ```
-source /opt/ros/$ROS_DISTRO/setup.bash
+sudo apt install python3-argcomplete
 ```
 
-If you have installed the Python package `argcomplete` (version 0.8.5 or higher, see below for Xenial instructions) you can source the following file to get completion for command line tools like `ros2`:
+#### Ubuntu 16.04 (argcomplete >= 0.8.5)
 
-```
-source /opt/ros/$ROS_DISTRO/share/ros2cli/environment/ros2-argcomplete.bash
-```
-
-### (optional) Install argcomplete >= 0.8.5 on Ubuntu 16.04
-
-If you need to install `argcomplete` on Ubuntu 16.04 (Xenial), you'll need to use pip, because the version available through `apt` will not work due to a bug in that version of `argcomplete`:
+To install `argcomplete` on Ubuntu 16.04 (Xenial), you'll need to use pip, because the version available through `apt` will not work due to a bug in that version of `argcomplete`:
 
 ```
 sudo apt install python3-pip
 sudo pip3 install argcomplete
+```
+
+### Sourcing the setup script
+
+Set up your environment by sourcing the following file (you may want to add this to your `.bashrc`).
+```
+source /opt/ros/$ROS_DISTRO/setup.bash
 ```
 
 ## Installing additional RMW implementations
