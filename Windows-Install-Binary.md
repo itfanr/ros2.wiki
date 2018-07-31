@@ -162,7 +162,7 @@ python -m pip install -U catkin_pkg empy pyparsing pyyaml setuptools
     * there may be more than one binary download option which might cause the file name to differ.
     * [ROS Bouncy only] To download the ROS 2 debug libraries you'll need to download `ros2-bouncy-windows-Debug-AMD64.zip`
 * Unpack the zip file somewhere (we'll assume `C:\dev\ros2`).
-  * Note: There seems to be an issue where extracting the zip file with 7zip causes RViz to crash on startup. Extract the zip file using the Windows explorer to prevent this.
+  * Note (Ardent and earlier): There seems to be an issue where extracting the zip file with 7zip causes RViz to crash on startup. Extract the zip file using the Windows explorer to prevent this.
 
 ## Set up the ROS 2 environment
 
