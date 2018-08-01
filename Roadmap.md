@@ -89,12 +89,11 @@ The trailing stars indicate the rough effort: 1 star for small, 2 stars for medi
 - move_base
 - security improvements:
   - more granularity in security configuration (allow authentication only, authentication and encryption, etc)
-  - extend security to services, not only topics
+  - extend access control permission generation to support services
   - integrate DDS-Security logging plugin (unified way to aggregate security events and report them to the users through a ROS interface)
   - key storage security (right now, keys are just stored in the filesystem)
   - more user friendly interface (make it easier to specify security config). Maybe a Qt GUI? This GUI could also assist in distributing keys somehow.
   - A way to say "please secure this running system" with some UI that would auto-generate keys and policies for everything that is currently running.
-  - Map security features onto any other implementation that supports them.
   - If there are hardware-specific features for securing keys or accelerating encryption/signing messages, that could be interesting to add to DDS/RTPS implementations that don't use it already.
 
 #### Reducing Technical Debt
