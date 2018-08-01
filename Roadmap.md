@@ -106,8 +106,9 @@ The trailing stars indicate the rough effort: 1 star for small, 2 stars for medi
   - Needs Actions
   - Moveit Maintainers are tracking: https://discourse.ros.org/t/moveit-maintainer-meeting-recap-july-25th-2018/5504
 - Rqt
-  - `python_qy_binding` needs support for Python 3 (nothing ROS specific in this package)
-  - `rqt_gui` / `rqt_gui_cpp` need to be migrated to use ROS 2 API
+  - `python_qt_binding` needs support for Python 3 (nothing ROS specific in this package) [*]
+  - `rqt_gui` / `rqt_gui_cpp` need to be migrated to use ROS 2 API [*]
+  - convert each plugin [* each when dependencies are available]
   - User-friendly plugin registration
 - Diagnostics
 
