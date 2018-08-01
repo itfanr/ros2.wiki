@@ -85,8 +85,6 @@ The trailing stars indicate the rough effort: 1 star for small, 2 stars for medi
   - Connext dynamic [*]
   - RTI's micro implementation [*]
   - Eclipse Cyclone DDS (former ADLINK OpenSplice) [*]
-- robot_pose_ekf or robot_localization
-- move_base
 - security improvements:
   - more granularity in security configuration (allow authentication only, authentication and encryption, etc)
   - extend access control permission generation to support services
@@ -95,6 +93,23 @@ The trailing stars indicate the rough effort: 1 star for small, 2 stars for medi
   - more user friendly interface (make it easier to specify security config). Maybe a Qt GUI? This GUI could also assist in distributing keys somehow.
   - A way to say "please secure this running system" with some UI that would auto-generate keys and policies for everything that is currently running.
   - If there are hardware-specific features for securing keys or accelerating encryption/signing messages, that could be interesting to add to DDS/RTPS implementations that don't use it already.
+
+#### Port of existing ROS 1 functionality
+
+- Perception metapackage
+  - Image pipeline
+- Navigation
+  - `robot_pose_ekf` or `robot_localization`
+  - `move_base`
+  - Working group https://discourse.ros.org/t/ros2-navigation-working-group-kick-off/5559
+- MoveIt
+  - Needs Actions
+  - Moveit Maintainers are tracking: https://discourse.ros.org/t/moveit-maintainer-meeting-recap-july-25th-2018/5504
+- Rqt
+  - `python_qy_binding` needs support for Python 3 (nothing ROS specific in this package)
+  - `rqt_gui` / `rqt_gui_cpp` need to be migrated to use ROS 2 API
+  - User-friendly plugin registration
+- Diagnostics
 
 #### Reducing Technical Debt
 
