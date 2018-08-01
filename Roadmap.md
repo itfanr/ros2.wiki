@@ -98,6 +98,7 @@ The trailing stars indicate the rough effort: 1 star for small, 2 stars for medi
 
 - Perception metapackage
   - Image pipeline
+  - Improvements to the intra process comm. to reduce latency / overhead
 - Navigation
   - `robot_pose_ekf` or `robot_localization`
   - `move_base`
