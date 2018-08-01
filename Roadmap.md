@@ -55,34 +55,36 @@ The [meta ticket](https://github.com/ros2/ros2/issues/529) on GitHub contains an
 
 #### New features
 
-- Expose matched publisher / subscriber count (rather than only based on the topic name)
+The trailing stars indicate the rough effort: 1 star for small, 2 stars for medium, 3 stars for large.
+
+- Expose matched publisher / subscriber count (rather than only based on the topic name) [**]
   - E.g. a best effort publisher and a reliable subscriber, the current API returns 1 subscriber for the topic, so the publisher might do computational intensive work even though no subscriber needs the messages
-- Logging improvements
+- Logging improvements [* / **]
   - Configuration specified in a file
   - Log to file
   - Log to `rosout` topic
   - C++ stream operators
-- Additional Graph API features
+- Additional Graph API features [** / ***]
   - a la ROS 1 Master API: http://wiki.ros.org/ROS/Master_API
   - Event-based notification
-- Remapping
+- Remapping [** / ***]
   - Dynamic remapping and aliasing through a Service interface
-- Type masquerading
+- Type masquerading [***]
   - a la ROS 1's message traits: http://wiki.ros.org/roscpp/Overview/MessagesSerializationAndAdaptingTypes
-- Expand on real-time safety
+- Expand on real-time safety [***]
   - With FastRTPS
   - For services, clients, and parameters
   - Support deterministic ordering of executables in Executor (fair scheduling)
   - Expose more quality of service parameters related to real-time performance
   - Real-time-safe intra-process messaging
-- Multi-robot supporting features and demos
+- Multi-robot supporting features and demos [***]
   - Undesired that all nodes across all robots share the same domain (and discover each other)
   - Design how to “partition” the system
-- Implement C client library `rclc`
+- Implement C client library `rclc` [**]
 - Support more DDS / RTPS implementations:
-  - Connext dynamic
-  - RTI's micro implementation
-  - Eclipse Cyclone DDS (former ADLINK OpenSplice)
+  - Connext dynamic [*]
+  - RTI's micro implementation [*]
+  - Eclipse Cyclone DDS (former ADLINK OpenSplice) [*]
 - robot_pose_ekf or robot_localization
 - move_base
 - security improvements:
