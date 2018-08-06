@@ -25,6 +25,7 @@ First make sure you have the ROS 2 apt repositories added to your system, if not
 ```bash
 sudo apt update && sudo apt install -y \
   build-essential \
+  cmake \
   git \
   python3-colcon-common-extensions \
   python3-pip \
