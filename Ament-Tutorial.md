@@ -53,7 +53,7 @@ This is the directory structure of `~/ros2_ws` that you can expect at this point
 
 ## Add some sources
 
-To start off we need to setup an underlay without any of ROS2 installed.
+To start off we need to setup an underlay without any of ROS2 installed.  If you do not have `vcs` installed, instructions are [here](https://github.com/dirk-thomas/vcstool)
 
 ```bash
 wget https://raw.githubusercontent.com/ros2/ros2/master/ros2.repos
