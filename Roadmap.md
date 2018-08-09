@@ -59,18 +59,24 @@ The trailing stars indicate the rough effort: 1 star for small, 2 stars for medi
 
 - Expose matched publisher / subscriber count (rather than only based on the topic name) [**]
   - E.g. a best effort publisher and a reliable subscriber, the current API returns 1 subscriber for the topic, so the publisher might do computational intensive work even though no subscriber needs the messages
+  - Querying this information requires a publisher / subscriber handle (against which the matched count is determined)
+  - Requires knowledge of the rmw interface which needs to be extended
 - Logging improvements [* / **]
   - Configuration specified in a file
   - Log to file
   - Log to `rosout` topic
+  - The API has a single callback at the moment, a composition callback could implement the multiple additional "destinations"
+  - Most of the implementation should be done in `rcl`
   - C++ stream operators
 - Additional Graph API features [** / ***]
   - a la ROS 1 Master API: http://wiki.ros.org/ROS/Master_API
   - Event-based notification
+  - Requires knowledge of the rmw interface which needs to be extended
 - Remapping [** / ***]
   - Dynamic remapping and aliasing through a Service interface
 - Type masquerading [***]
   - a la ROS 1's message traits: http://wiki.ros.org/roscpp/Overview/MessagesSerializationAndAdaptingTypes
+  - Requires knowledge of the typesupport system
 - Expand on real-time safety [***]
   - With FastRTPS
   - For services, clients, and parameters
