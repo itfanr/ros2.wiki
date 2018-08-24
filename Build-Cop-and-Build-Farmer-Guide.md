@@ -213,8 +213,8 @@ Every so often the router reboots. The mac machines usually don’t reconnect to
 - How to setup Linux Jenkins nodes:
   - https://github.com/ros2/ros2/wiki/Set-up-a-new-Linux-CI-node
 - How to setup a macOS Jenkins node:
-  - https://docs.google.com/a/osrfoundation.org/document/d/1J_8O7Q7eiixC-axyjP_bVpZSALyhn67Y1K_-SAw5eh0/edit?usp=sharing
-  - TODO make this a wiki page
+  - https://github.com/ros2/ros2/wiki/Set-up-a-new-macOS-CI-node
+  - (old instructions) https://docs.google.com/a/osrfoundation.org/document/d/1J_8O7Q7eiixC-axyjP_bVpZSALyhn67Y1K_-SAw5eh0/edit?usp=sharing
 - How to setup a Windows Jenkins node:
   - https://docs.google.com/a/osrfoundation.org/document/d/1SmmWa7MVnwjmMw9XJF33-fsa0dtkYj2AeEXBa8BCsYs/edit?usp=sharing
   - TODO make this a wiki page
