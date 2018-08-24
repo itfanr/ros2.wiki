@@ -60,6 +60,8 @@ Ensure that the correct features will be installed:
 
 If you already have a paid version of Visual Studio 2017 (Professional, Enterprise), skip this step.
 
+:warning: Visual Studio 2017 v15.8 seems to have a compiler bug preventing from building some ROS 2 packages. Please try installing an older version of Visual Studio 2017.
+
 Microsoft provides a free of charge version of Visual Studio 2017, named Community, which can be used to build applications that use ROS 2:
 
 https://visualstudio.microsoft.com/downloads/
