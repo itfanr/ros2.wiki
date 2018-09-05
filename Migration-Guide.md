@@ -569,7 +569,7 @@ int main(int argc, char **argv)
 //    msg.data = ss.str();
     msg->data = ss.str();
 //    ROS_INFO("%s", msg.data.c_str());
-    RCLCPP_INFO(node->getLogger(), "%s\n", msg->data.c_str());
+    RCLCPP_INFO(node->get_logger(), "%s\n", msg->data.c_str());
 //    chatter_pub.publish(msg);
     chatter_pub->publish(msg);
 //    ros::spinOnce();
