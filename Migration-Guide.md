@@ -518,7 +518,7 @@ To print a console message, instead of using `ROS_INFO()`, we use `RCLCPP_INFO()
 
 ``` cpp
 //    ROS_INFO("%s", msg.data.c_str());
-    RCLCPP_INFO(node->getLogger(), "%s\n", msg->data.c_str());
+    RCLCPP_INFO(node->get_logger(), "%s\n", msg->data.c_str());
 ```
 
 Publishing the message is very similar, the only noticeable difference being
