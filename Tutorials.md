@@ -58,9 +58,9 @@ You can verify that your current setup allows multicast with the ROS 2 tool:
 
 In Terminal 1:
 ```
-ros2 multicast send
+ros2 multicast receive
 ```
 In Terminal 2:
 ```
-ros2 multicast receive
+ros2 multicast send
 ```
