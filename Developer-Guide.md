@@ -146,7 +146,7 @@ We can use the `pep7` python module for style checking:
 
 https://github.com/mike-perdide/pep7
 
-The editor integration seems slim, we may need to looking to automated checking for C in more detail.
+The editor integration seems slim, we may need to look into automated checking for C in more detail.
 
 ### C++
 
