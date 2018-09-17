@@ -50,7 +50,7 @@ See specific sections below for how to also install the ros1_bridge, TurtleBot p
 
 ### (optional) Install argcomplete
 
-ROS 2 commadline tools use argcomplete to autocompletion. So if you want autocompletion, installing argcomplete is necessary.
+ROS 2 command line tools use argcomplete to autocompletion. So if you want autocompletion, installing argcomplete is necessary.
 
 #### Ubuntu 18.04
 
