@@ -28,6 +28,26 @@ The [meta ticket](https://github.com/ros2/ros2/issues/529) on GitHub contains an
 - Buildfarm: keep non-latest .deb files, "incremental" CI job building of fat archive, CI jobs testing branches across repos, support nvidia-docker for testing with e.g. Gazebo
 - Documentation infrastructure: rosindex-like page to browse/search metadata of ROS 2 packages, support generating docs from e.g. `.rst` files
 - Performance testing
+- Logging (warnings, errors, etc.):
+  - Configuration for logging system (dynamic, file-based)
+  - Log to file
+  - Log to rosout topic
+  - C++ stream operators
+- Secure ROS services
+  - Design: Secure ROS services
+  - Design: Secure parameters service
+  - Changes to security yaml configuration
+  - RMW Updates (FastRTPS, Connext, OpenSplice)
+  - Secure key storage
+  - Nag script to check key storage and recommend setting
+- Support TurtleBot3 in Gazebo
+- ros2arduino (using RTPS supporting XRCE such as microRTPS; note that this approach uses a different wire protocol from ROS 2 atop a full DDS/RTPS system)
+  - supports TurtleBot3’s embedded system (OpenCR, it supports Arduino IDE)
+  - supports Arduino MEGA, ZERO and other compatible microcontrollers
+  - make message header and API generator
+  - provide tutorials (e.g., Arduino IDE Setup, custom message, LED/Servo/Sensors control, TF, simple robot)
+
+
 
 ### Future (in no specific order)
 
