@@ -28,6 +28,8 @@ The [meta ticket](https://github.com/ros2/ros2/issues/529) on GitHub contains an
 - Buildfarm: keep non-latest .deb files, "incremental" CI job building of fat archive, CI jobs testing branches across repos, support nvidia-docker for testing with e.g. Gazebo
 - Documentation infrastructure: rosindex-like page to browse/search metadata of ROS 2 packages, support generating docs from e.g. `.rst` files
 - Performance testing
+- Expose enhanced QoS settings: liveliness and deadline
+- CI / test framework improvements to support C/C++ code coverage and fuzz testing
 - Logging (warnings, errors, etc.):
   - Configuration for logging system (dynamic, file-based)
   - Log to file
