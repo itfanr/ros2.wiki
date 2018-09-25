@@ -36,6 +36,12 @@ Some practices are common to all ROS 2 development:
 When filing an issue please make sure to:
 
 - Include enough information for another person to understand the issue.
+  In ROS 2, the following points are needed for narrowing down the cause of an issue. Testing with as many alternatives in each category as feasible will be especially helpful.
+    - **The operating system and version.** Reasoning: ROS 2 supports multiple platforms, and some bugs are specific to particular versions of operating systems/compilers.
+    - **The installation method.** Reasoning: Some issues only manifest if ROS 2 has been installed from "fat archives" or from Debians. This can help us determine if the issue is with the packaging process.
+    - **The specific version of ROS 2.** Reasoning: Some bugs may be present in a particular ROS 2 release and later fixed. It is important to know if your installation includes these fixes.
+    - **The DDS/RMW implementation being used;** see [[this page|Working-with-multiple-RMW-implementations]] for how to determine which one. Reasoning: Communication issues may be specific to the underlying ROS middleware being used.
+    - **The ROS 2 client library being used.** Reasoning: This helps us narrow down the layer in the stack at which the issue might be.
 - In case of a bug consider to provide a [short, self contained, correct (compilable), example](http://sscce.org/).
 
 ### Pull requests
