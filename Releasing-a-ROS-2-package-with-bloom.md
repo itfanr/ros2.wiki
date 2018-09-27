@@ -33,3 +33,8 @@ export ROSDISTRO_INDEX_URL='https://raw.githubusercontent.com/ros2/rosdistro/ros
 ## Procedure
 
 Same as in ROS 1: [[Following this tutorial| http://wiki.ros.org/bloom/Tutorials/FirstTimeRelease]]
+
+## Build Status
+
+* Individual build details on the build farm [[Jenkins]]|http://build.ros2.org/]] frontend.
+* The [[ROS2 Package Status Pages|http://repo.ros2.org/status_page/]] (e.g. [[Bouncy-Default|http://repo.ros2.org/status_page/ros_bouncy_default.html]]).
