@@ -135,7 +135,7 @@ export RTI_LICENSE_FILE=path/to/rti_license.dat
 
 #### Debian packages provided in the ROS 2 apt repositories
 
-You can install a Debian package of RTI Connext availabel on the ROS 2 apt repositories.
+You can install a Debian package of RTI Connext available on the ROS 2 apt repositories.
 You will need to accept a license from RTI.
 
 ```
