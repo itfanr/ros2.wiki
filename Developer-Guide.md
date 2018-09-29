@@ -42,7 +42,11 @@ When filing an issue please make sure to:
     - **The specific version of ROS 2.** Reasoning: Some bugs may be present in a particular ROS 2 release and later fixed. It is important to know if your installation includes these fixes.
     - **The DDS/RMW implementation being used;** see [[this page|Working-with-multiple-RMW-implementations]] for how to determine which one. Reasoning: Communication issues may be specific to the underlying ROS middleware being used.
     - **The ROS 2 client library being used.** Reasoning: This helps us narrow down the layer in the stack at which the issue might be.
+- Include a list of steps to reproduce the issue.
 - In case of a bug consider to provide a [short, self contained, correct (compilable), example](http://sscce.org/). Issues are much more likely to be resolved if others can reproduce them easily.
+- Mention troubleshooting steps that have been tried already, including:
+    - Upgrading to the latest version of the code, which may include bug fixes that have not been released yet. Select "building from source" on [[this page|Installation#building-from-source]] and follow the instructions to get the "master" branches.
+    - Trying with a different RMW implementation. See [[this page|Working-with-multiple-RMW-implementations]] for how to do that.
 
 ### Pull requests
 
