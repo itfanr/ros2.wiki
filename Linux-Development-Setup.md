@@ -56,9 +56,6 @@ python3 -m pip install -U \
 sudo apt install --no-install-recommends -y \
   libasio-dev \
   libtinyxml2-dev
-# install rviz_ogre_vendor dependencies
-sudo apt install -y \
-  libxaw7-dev
 ```
 
 ### Get ROS 2.0 code
