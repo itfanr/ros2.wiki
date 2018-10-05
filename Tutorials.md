@@ -50,3 +50,18 @@
 
 ## Troubleshooting
 
+To test to see if multicast is enabled, install network tools first
+
+sudo apt-get install net-tools
+
+Then check to see if "MULTICAST" is associated with your network interface:
+
+ifconfig | grep MULTICAST
+
+If not present, enabled multicast with
+
+ifconfig <interfaceName> multicast
+
+For example, to add multicast to the loopback interface named "lo" use
+
+ifconfig lo multicast
