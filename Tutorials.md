@@ -60,7 +60,7 @@ ifconfig | grep MULTICAST
 
 If not present, enabled multicast with
 
-ifconfig <interfaceName> multicast
+ifconfig 'interfaceName' multicast
 
 For example, to add multicast to the loopback interface named "lo" use
 
