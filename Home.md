@@ -48,8 +48,8 @@ The following [ROSCon](http://roscon.ros.org) talks have been given on ROS 2 and
 
 | Title | Type | Links |
 | --- | --- | --- |
-|  Hands-on ROS 2: A Walkthrough | ROSCon 2018 presentation | [slides](https://roscon.ros.org/2018/presentations/ROSCon2018_ROS2HandsOn.pdf) / [video] (https://vimeo.com/292693129)|
-| Launch for ROS 2 |  ROSCon 2018 presentation | [slides](https://roscon.ros.org/2018/presentations/ROSCon2018_launch.pdf) | [video] (https://vimeo.com/292699162) |
+|  Hands-on ROS 2: A Walkthrough | ROSCon 2018 presentation | [slides](https://roscon.ros.org/2018/presentations/ROSCon2018_ROS2HandsOn.pdf) / [video](https://vimeo.com/292693129)|
+| Launch for ROS 2 |  ROSCon 2018 presentation | [slides](https://roscon.ros.org/2018/presentations/ROSCon2018_launch.pdf) /[video](https://vimeo.com/292699162) |
 | The ROS 2 vision for advancing the future of robotics development | ROSCon 2017 presentation | [slides](https://roscon.ros.org/2017/presentations/ROSCon%202017%20ROS2%20Vision.pdf) / [video](https://vimeo.com/236161417) |
 | ROS 2 Update - summary of alpha releases, architectural overview | ROSCon 2016 presentation | [slides](http://roscon.ros.org/2016/presentations/ROSCon%202016%20-%20ROS%202%20Update.pdf) / [video](https://vimeo.com/187696091) |
 | Evaluating the resilience of ROS2 communication layer | ROSCon 2016 presentation | [slides](http://roscon.ros.org/2016/presentations/rafal.kozik-ros2evaluation.pdf) / [video](https://vimeo.com/187705229) |
