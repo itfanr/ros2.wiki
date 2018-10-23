@@ -13,43 +13,7 @@ This is a list of the features targeted for development in the future.
 
 ### Next release - Crystal Clemmys (December 2018)
 
-The [meta ticket](https://github.com/ros2/ros2/issues/529) on GitHub contains an up-to-date state of the ongoing high level tasks as well as references specific tickets with more details.
-
-- Support parameters in rclpy
-- Time: support for simtime, clock / time in Python, rates / timers using specific clocks, using same clock in tf2
-- Port image_transport to ROS 2
-- Launch: support life cycle, support components, nesting, launch in containers, pass parameters
-- Rosbag: record / playback binary messages, C++ API, Python CLI
-- Port gazebo_ros_pkgs to ROS 2: the "main" plugins
-- Port robot_web_tools
-- Actions: code generation, server / client API
-- IDL format: using `IDL 4.2` to specify ROS interfaces (msgs, srvs, actions), leverage new features like grouping and various annotations (comments, units)
-- Improve MISRA compliance, audit memory management
-- Buildfarm: keep non-latest .deb files, "incremental" CI job building of fat archive, CI jobs testing branches across repos, support nvidia-docker for testing with e.g. Gazebo
-- Documentation infrastructure: rosindex-like page to browse/search metadata of ROS 2 packages, support generating docs from e.g. `.rst` files
-- Performance testing
-- Expose enhanced QoS settings: liveliness and deadline
-- CI / test framework improvements to support C/C++ code coverage and fuzz testing
-- Logging (warnings, errors, etc.):
-  - Configuration for logging system (dynamic, file-based)
-  - Log to file
-  - Log to rosout topic
-  - C++ stream operators
-- Secure ROS services
-  - Design: Secure ROS services
-  - Design: Secure parameters service
-  - Changes to security yaml configuration
-  - RMW Updates (FastRTPS, Connext, OpenSplice)
-  - Secure key storage
-  - Nag script to check key storage and recommend setting
-- Support TurtleBot3 in Gazebo
-- ros2arduino (using RTPS supporting XRCE such as microRTPS; note that this approach uses a different wire protocol from ROS 2 atop a full DDS/RTPS system)
-  - supports TurtleBot3’s embedded system (OpenCR, it supports Arduino IDE)
-  - supports Arduino MEGA, ZERO and other compatible microcontrollers
-  - make message header and API generator
-  - provide tutorials (e.g., Arduino IDE Setup, custom message, LED/Servo/Sensors control, TF, simple robot)
-
-
+The [Crystal meta ticket](https://github.com/ros2/ros2/issues/529) on GitHub contains an up-to-date state of the ongoing high level tasks as well as references specific tickets with more details.
 
 ### Future (in no specific order)
 
