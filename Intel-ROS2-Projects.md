@@ -3,7 +3,7 @@ Intel® Robotics Open Source Project (Intel® ROS Project) to enable the object 
 
 ## Key Projects
 We are working on below ROS2 projects and publish source code at https://github.com/intel/ gradually.
-*  [ROS2 OpenVINO] (https://github.com/intel/ros2_openvino_toolkit): ROS2 package for Intel® OpenVINO™ Toolkit to develope multiplatform computer vision solutions.
+*  [ROS2 OpenVINO](https://github.com/intel/ros2_openvino_toolkit): ROS2 package for Intel® Visual Inference and Neural Network Optimization Toolkit to develope multiplatform computer vision solutions.
 *  [ROS2 RealSense Camera](https://github.com/intel/ros2_intel_realsense): ROS2 package for Intel® RealSense™ D400 serial cameras
 *  [ROS2 Movidius NCS](https://github.com/intel/ros2_intel_movidius_ncs): ROS2 package for object detection with Intel® Movidius™ Neural Computing Stick (NCS).
 *  [ROS2 Object Messages](https://github.com/intel/ros2_object_msgs): ROS2 messages for object.
