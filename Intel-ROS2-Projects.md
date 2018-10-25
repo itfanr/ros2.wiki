@@ -1,5 +1,5 @@
 # Intel ROS2 Projects
-Intel® Robotics Open Source Project (Intel® ROS Project) to enable the object detection, 2D location, 3D location and tracking with GPU or [Intel® Movidius™ NCS](https://developer.movidius.com/) optimized deep learning backend, [Intel® OpenVINO™](https://software.intel.com/openvino-toolkit) and [Intel® RealSense™](http://www.intel.com/realsense) camera under ROS2 framework.
+Intel® Robotics Open Source Project (Intel® ROS Project) to enable object detection/location/tracking, people detection, vehicle detection, industry robot arm grasp point analysis with kinds of Intel technologies and platforms, including CPU, GPU, [Intel® Movidius™ NCS](https://developer.movidius.com/) optimized deep learning backend, FPGA, [Intel® OpenVINO™](https://software.intel.com/openvino-toolkit) and [Intel® RealSense™](http://www.intel.com/realsense) camera, etc.
 
 ## Key Projects
 We are working on below ROS2 projects and publish source code through https://github.com/intel/ or ROS2 github repo gradually.
