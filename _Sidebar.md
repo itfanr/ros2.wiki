@@ -1,14 +1,3 @@
-* [[Home]]
-* [[Bouncy Bolson Release Overview|Release-Bouncy-Bolson]]
-* [[Ardent Apalone Release Overview|Release-Ardent-Apalone]]
-* [[All Releases|Releases]]
-* [[Features]]
-* [[Installation]]
-* [[Tutorials]]
-* [[Roadmap]]
-* [[Contact]]
-* [[Contributing]]
-* [[Developer Guide|Developer-Guide]]
-* [[Design Guide|Design-Guide]]
-* [[Quality Guide|Quality-Guide]]
-* [[Migration Guide|Migration-guide]]
+The ROS 2 Wiki has moved to [https://index.ros.org/doc/ros2](https://index.ros.org/doc/ros2).
+
+This page now lives at [https://index.ros.org/doc/ros2/_Sidebar/](https://index.ros.org/doc/ros2/_Sidebar/).
